@@ -8,7 +8,7 @@ Datadog               392 open,   0 match
 MongoDB               424 open,   5 match
 Affirm                218 open,  11 match
 Spotify                98 open,   2 match
-Toast                 298 open,   2 match
+Toast                 297 open,   2 match
 Alloy                  34 open,   0 match
 Clay                   62 open,   4 match
 Paxos                  25 open,   0 match
@@ -24,11 +24,11 @@ Supabase               82 open,   8 match
 PostHog                 9 open,   0 match
 Cribl                  76 open,   1 match
 LaunchDarkly           35 open,   1 match
-Ethos                  71 open,   0 match
+Ethos                  72 open,   0 match
 Openly                  9 open,   0 match
 At-Bay                 20 open,   0 match
 Wealthfront            19 open,   2 match
-Brex                  266 open,   3 match
+Brex                  262 open,   3 match
 Chime                  76 open,   3 match
 Perplexity            150 open,  19 match
 Sierra                203 open,  10 match
@@ -39,9 +39,9 @@ Harvey                387 open,   2 match
 Vercel                 85 open,   4 match
 Grafana Labs          137 open,   0 match
 Airtable                7 open,   0 match
-Hinge Health           83 open,   9 match
+Hinge Health           82 open,   9 match
 Airbnb                200 open,   1 match
-Samsara               298 open,   6 match
+Samsara               316 open,   6 match
 Twilio                114 open,   1 match
 Asana                 107 open,   0 match
 Dropbox                51 open,   0 match
@@ -84,7 +84,7 @@ Mastercard            243 open,   0 match
 Adobe                 214 open,   1 match
 NVIDIA                642 open,   0 match
 Salesforce            401 open,   0 match
-Johnson & Johnson     213 open,   1 match
+Johnson & Johnson     211 open,   1 match
 Merck                 107 open,   1 match
 Bank of America        93 open,   6 match
 Fidelity Investments  166 open,   0 match
@@ -156,10 +156,10 @@ Watershed              42 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             22 open,   0 match
 Semgrep                16 open,   0 match
-Cisco                 442 open,   1 match
-Red Hat               105 open,   0 match
+Cisco                 441 open,   1 match
+Red Hat               104 open,   0 match
 Hewlett Packard Enterprise  422 open,   0 match
-Thomson Reuters       230 open,   3 match
+Thomson Reuters       229 open,   3 match
 Organon                 1 open,   0 match
 GSK                   135 open,   2 match
 Bayer                   0 open,   0 match
@@ -184,9 +184,9 @@ LogRocket               8 open,   0 match
 Morgan Stanley        150 open,   3 match
 Etsy                   20 open,   0 match
 Cockroach Labs         11 open,   1 match
-Zocdoc                 63 open,   0 match
+Zocdoc                 62 open,   0 match
 Capital One           354 open,  36 match
-Prudential             29 open,   0 match
+Prudential             28 open,   0 match
 Ramp                  183 open,  17 match
 Stripe                771 open,  10 match
 Squarespace            20 open,   0 match
