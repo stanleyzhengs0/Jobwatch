@@ -8,7 +8,7 @@ Datadog               392 open,   0 match
 MongoDB               424 open,   5 match
 Affirm                218 open,  11 match
 Spotify                98 open,   2 match
-Toast                 297 open,   2 match
+Toast                 296 open,   2 match
 Alloy                  34 open,   0 match
 Clay                   62 open,   4 match
 Paxos                  25 open,   0 match
@@ -41,7 +41,7 @@ Grafana Labs          137 open,   0 match
 Airtable                7 open,   0 match
 Hinge Health           82 open,   9 match
 Airbnb                200 open,   1 match
-Samsara               316 open,   6 match
+Samsara               310 open,   6 match
 Twilio                114 open,   1 match
 Asana                 107 open,   0 match
 Dropbox                51 open,   0 match
@@ -74,18 +74,18 @@ Apollo.io              45 open,   0 match
 Anyscale               24 open,   1 match
 Deepgram               40 open,   2 match
 Anthropic             634 open,   7 match
-OpenAI                876 open,  70 match
+OpenAI                877 open,  70 match
 Databricks            889 open,   1 match
 Upstart                74 open,   7 match
 Hippo                  19 open,   0 match
 Zapier                  9 open,   0 match
 Greenhouse Software    23 open,   0 match
-Mastercard            243 open,   0 match
+Mastercard            242 open,   0 match
 Adobe                 214 open,   1 match
 NVIDIA                642 open,   0 match
 Salesforce            401 open,   0 match
-Johnson & Johnson     211 open,   1 match
-Merck                 107 open,   1 match
+Johnson & Johnson     208 open,   1 match
+Merck                 102 open,   1 match
 Bank of America        93 open,   6 match
 Fidelity Investments  166 open,   0 match
 S&P Global            225 open,   0 match
@@ -102,7 +102,7 @@ Wiz                   100 open,   0 match
 Huntress               43 open,   0 match
 CrowdStrike           173 open,  11 match
 Motorola Solutions    421 open,   2 match
-Autodesk                4 open,   0 match
+Autodesk                5 open,   0 match
 DuckDuckGo              8 open,   0 match
 The Trade Desk        125 open,   1 match
 Moloco                 50 open,   0 match
@@ -120,7 +120,7 @@ Point72               200 open,   2 match
 Jump Trading           83 open,   0 match
 Fora Travel            26 open,   0 match
 Render                 39 open,   4 match
-Gong                   82 open,   0 match
+Gong                   81 open,   0 match
 DRW                   148 open,   3 match
 Dataiku                15 open,   0 match
 ServiceNow            968 open,   0 match
@@ -156,10 +156,10 @@ Watershed              42 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             22 open,   0 match
 Semgrep                16 open,   0 match
-Cisco                 441 open,   1 match
-Red Hat               104 open,   0 match
+Cisco                 442 open,   1 match
+Red Hat               102 open,   0 match
 Hewlett Packard Enterprise  422 open,   0 match
-Thomson Reuters       229 open,   3 match
+Thomson Reuters       226 open,   3 match
 Organon                 1 open,   0 match
 GSK                   135 open,   2 match
 Bayer                   0 open,   0 match
@@ -181,7 +181,7 @@ Stytch                  0 open,   0 match
 Harness                68 open,   0 match
 Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
-Morgan Stanley        150 open,   3 match
+Morgan Stanley        149 open,   3 match
 Etsy                   20 open,   0 match
 Cockroach Labs         11 open,   1 match
 Zocdoc                 62 open,   0 match
