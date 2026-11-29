@@ -41,12 +41,12 @@ Grafana Labs          137 open,   0 match
 Airtable                7 open,   0 match
 Hinge Health           83 open,   9 match
 Airbnb                200 open,   1 match
-Samsara               297 open,   6 match
+Samsara               298 open,   6 match
 Twilio                114 open,   1 match
 Asana                 107 open,   0 match
 Dropbox                51 open,   0 match
 Reddit                149 open,   5 match
-Elastic               371 open,   0 match
+Elastic               376 open,   0 match
 Lyft                  143 open,   0 match
 Roblox                257 open,   0 match
 LangChain             100 open,   6 match
@@ -75,7 +75,7 @@ Anyscale               24 open,   1 match
 Deepgram               40 open,   2 match
 Anthropic             634 open,   7 match
 OpenAI                876 open,  70 match
-Databricks            888 open,   1 match
+Databricks            889 open,   1 match
 Upstart                74 open,   7 match
 Hippo                  19 open,   0 match
 Zapier                  9 open,   0 match
@@ -85,7 +85,7 @@ Adobe                 214 open,   1 match
 NVIDIA                642 open,   0 match
 Salesforce            401 open,   0 match
 Johnson & Johnson     213 open,   1 match
-Merck                 108 open,   1 match
+Merck                 107 open,   1 match
 Bank of America        93 open,   6 match
 Fidelity Investments  166 open,   0 match
 S&P Global            225 open,   0 match
@@ -130,7 +130,7 @@ CME Group              26 open,   0 match
 Blackstone             25 open,   4 match
 Sanofi                 70 open,   0 match
 Novartis              245 open,   0 match
-BD (Becton Dickinson)  301 open,   2 match
+BD (Becton Dickinson)  300 open,   2 match
 Qualcomm                0 open,   0 match
 Booz Allen Hamilton   392 open,   2 match
 Markel                118 open,   0 match
@@ -156,12 +156,12 @@ Watershed              42 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             22 open,   0 match
 Semgrep                16 open,   0 match
-Cisco                 443 open,   1 match
+Cisco                 442 open,   1 match
 Red Hat               105 open,   0 match
 Hewlett Packard Enterprise  422 open,   0 match
 Thomson Reuters       230 open,   3 match
 Organon                 1 open,   0 match
-GSK                   140 open,   2 match
+GSK                   135 open,   2 match
 Bayer                   0 open,   0 match
 DTCC                  333 open,   4 match
 JPMorganChase         508 open,  12 match
@@ -185,13 +185,13 @@ Morgan Stanley        150 open,   3 match
 Etsy                   20 open,   0 match
 Cockroach Labs         11 open,   1 match
 Zocdoc                 63 open,   0 match
-Capital One           353 open,  36 match
+Capital One           354 open,  36 match
 Prudential             29 open,   0 match
 Ramp                  183 open,  17 match
 Stripe                771 open,  10 match
 Squarespace            20 open,   0 match
 Figma                 140 open,   5 match
-Pinterest             165 open,   2 match
+Pinterest             164 open,   2 match
 
 0 new match(es)  ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
