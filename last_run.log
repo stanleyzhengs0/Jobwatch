@@ -32,7 +32,7 @@ Brex                  262 open,   3 match
 Chime                  76 open,   3 match
 Perplexity            150 open,  19 match
 Sierra                203 open,  10 match
-ElevenLabs            109 open,   5 match
+ElevenLabs            107 open,   5 match
 Notion                174 open,   7 match
 Replit                 38 open,   1 match
 Harvey                387 open,   2 match
@@ -40,13 +40,13 @@ Vercel                 85 open,   4 match
 Grafana Labs          137 open,   0 match
 Airtable                7 open,   0 match
 Hinge Health           82 open,   9 match
-Airbnb                200 open,   1 match
-Samsara               310 open,   6 match
+Airbnb                199 open,   1 match
+Samsara               311 open,   6 match
 Twilio                114 open,   1 match
 Asana                 107 open,   0 match
 Dropbox                51 open,   0 match
 Reddit                149 open,   5 match
-Elastic               376 open,   0 match
+Elastic               375 open,   0 match
 Lyft                  143 open,   0 match
 Roblox                257 open,   0 match
 LangChain             100 open,   6 match
@@ -75,26 +75,26 @@ Anyscale               24 open,   1 match
 Deepgram               40 open,   2 match
 Anthropic             634 open,   7 match
 OpenAI                877 open,  70 match
-Databricks            889 open,   1 match
+Databricks            887 open,   1 match
 Upstart                74 open,   7 match
 Hippo                  19 open,   0 match
 Zapier                  9 open,   0 match
 Greenhouse Software    23 open,   0 match
-Mastercard            242 open,   0 match
-Adobe                 214 open,   1 match
+Mastercard            231 open,   0 match
+Adobe                 213 open,   1 match
 NVIDIA                642 open,   0 match
-Salesforce            401 open,   0 match
-Johnson & Johnson     208 open,   1 match
-Merck                 102 open,   1 match
+Salesforce            400 open,   0 match
+Johnson & Johnson     201 open,   1 match
+Merck                  84 open,   1 match
 Bank of America        93 open,   6 match
 Fidelity Investments  166 open,   0 match
 S&P Global            225 open,   0 match
 Disney                  4 open,   0 match
-Comcast                59 open,   2 match
+Comcast                58 open,   2 match
 Nasdaq                152 open,   1 match
 Zoetis                 12 open,   0 match
-Marsh McLennan        303 open,   0 match
-Guidewire             125 open,   4 match
+Marsh McLennan        304 open,   0 match
+Guidewire             124 open,   4 match
 Arch Capital Group     42 open,   0 match
 Nationwide            122 open,   0 match
 Insurify               15 open,   0 match
@@ -127,9 +127,9 @@ ServiceNow            968 open,   0 match
 Synchrony              21 open,   0 match
 FactSet                62 open,   0 match
 CME Group              26 open,   0 match
-Blackstone             25 open,   4 match
-Sanofi                 70 open,   0 match
-Novartis              245 open,   0 match
+Blackstone             24 open,   4 match
+Sanofi                 65 open,   0 match
+Novartis              244 open,   0 match
 BD (Becton Dickinson)  300 open,   2 match
 Qualcomm                0 open,   0 match
 Booz Allen Hamilton   392 open,   2 match
@@ -157,19 +157,19 @@ Codecademy              0 open,   0 match
 Astronomer             22 open,   0 match
 Semgrep                16 open,   0 match
 Cisco                 442 open,   1 match
-Red Hat               102 open,   0 match
+Red Hat                85 open,   0 match
 Hewlett Packard Enterprise  422 open,   0 match
-Thomson Reuters       226 open,   3 match
+Thomson Reuters       222 open,   3 match
 Organon                 1 open,   0 match
-GSK                   135 open,   2 match
+GSK                   130 open,   2 match
 Bayer                   0 open,   0 match
 DTCC                  333 open,   4 match
-JPMorganChase         508 open,  12 match
-Barclays              246 open,   1 match
-Nokia                 375 open,   0 match
+JPMorganChase         507 open,  12 match
+Barclays              242 open,   1 match
+Nokia                 367 open,   0 match
 Jefferies             152 open,   2 match
 Jefferies             204 open,   0 match
-Broadridge            211 open,   2 match
+Broadridge            209 open,   2 match
 DraftKings             14 open,   0 match
 FanDuel               109 open,   0 match
 Nourish                84 open,   2 match
@@ -184,8 +184,8 @@ LogRocket               8 open,   0 match
 Morgan Stanley        149 open,   3 match
 Etsy                   20 open,   0 match
 Cockroach Labs         11 open,   1 match
-Zocdoc                 62 open,   0 match
-Capital One           354 open,  36 match
+Zocdoc                 60 open,   0 match
+Capital One           353 open,  36 match
 Prudential             28 open,   0 match
 Ramp                  183 open,  17 match
 Stripe                771 open,  10 match
