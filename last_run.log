@@ -3,9 +3,9 @@ Mercury                66 open,   4 match
 Plaid                 143 open,   4 match
 Glean                 119 open,   2 match
 Duolingo               54 open,   0 match
-Braze                 358 open,   1 match
-Datadog               391 open,   0 match
-MongoDB               420 open,   5 match
+Braze                 362 open,   1 match
+Datadog               390 open,   0 match
+MongoDB               421 open,   5 match
 Affirm                214 open,  10 match
 Spotify               103 open,   2 match
 Toast                 286 open,   1 match
@@ -37,14 +37,14 @@ Notion                177 open,   6 match
 Replit                 39 open,   1 match
 Harvey                378 open,   2 match
 Vercel                 86 open,   4 match
-Grafana Labs          133 open,   0 match
+Grafana Labs          134 open,   0 match
 Airtable                8 open,   0 match
 Hinge Health           78 open,   9 match
-Airbnb                191 open,   2 match
-Samsara               307 open,   6 match
+Airbnb                192 open,   2 match
+Samsara               303 open,   6 match
 Twilio                114 open,   1 match
 Asana                 104 open,   0 match
-Dropbox                55 open,   0 match
+Dropbox                53 open,   0 match
 Reddit                150 open,   5 match
 Elastic               366 open,   0 match
 Lyft                  149 open,   0 match
@@ -61,7 +61,7 @@ Fireworks AI          104 open,   8 match
 Together AI            81 open,   0 match
 Cognition             119 open,   6 match
 Decagon                94 open,   2 match
-Suno                   55 open,   0 match
+Suno                   53 open,   0 match
 Exa                    77 open,   1 match
 Column                 23 open,   0 match
 Faire                  73 open,   0 match
@@ -69,80 +69,80 @@ Tailscale              85 open,   5 match
 Chainguard            106 open,   1 match
 WorkOS                 26 open,   1 match
 Ironclad               23 open,   0 match
-Cresta                 73 open,   1 match
+Cresta                 70 open,   1 match
 Apollo.io              41 open,   0 match
 Anyscale               24 open,   1 match
 Deepgram               40 open,   2 match
-Anthropic             631 open,   7 match
-OpenAI                862 open,  70 match
-Databricks            881 open,   1 match
+Anthropic             630 open,   7 match
+OpenAI                860 open,  70 match
+Databricks            884 open,   1 match
 Upstart                71 open,   7 match
 Hippo                  19 open,   0 match
 Zapier                  8 open,   0 match
 Greenhouse Software    21 open,   0 match
-Mastercard            185 open,   0 match
+Mastercard            189 open,   0 match
 Adobe                 211 open,   0 match
 NVIDIA                642 open,   0 match
-Salesforce            400 open,   0 match
-Johnson & Johnson     174 open,   1 match
-Merck                  79 open,   1 match
-Bank of America        89 open,   5 match
+Salesforce            397 open,   0 match
+Johnson & Johnson     175 open,   1 match
+Merck                  81 open,   1 match
+Bank of America        88 open,   5 match
 Fidelity Investments  165 open,   0 match
-S&P Global            229 open,   0 match
+S&P Global            228 open,   0 match
 Disney                  4 open,   0 match
-Comcast                68 open,   2 match
+Comcast                69 open,   2 match
 Nasdaq                148 open,   1 match
 Zoetis                 12 open,   0 match
 Marsh McLennan        302 open,   0 match
 Guidewire             128 open,   3 match
 Arch Capital Group     43 open,   0 match
-Nationwide            111 open,   0 match
+Nationwide            113 open,   0 match
 Insurify               16 open,   0 match
-Wiz                    98 open,   0 match
+Wiz                    99 open,   0 match
 Huntress               46 open,   0 match
-CrowdStrike           191 open,  10 match
-Motorola Solutions    421 open,   2 match
+CrowdStrike           194 open,  10 match
+Motorola Solutions    422 open,   2 match
 Autodesk                7 open,   0 match
 DuckDuckGo              8 open,   0 match
 The Trade Desk        130 open,   1 match
 Moloco                 51 open,   0 match
 EliseAI               107 open,   4 match
 Hightouch              84 open,   9 match
-Celonis               253 open,   1 match
-Box                   129 open,   0 match
+Celonis               252 open,   1 match
+Box                   131 open,   0 match
 The New York Times    121 open,   1 match
-Hudl                   39 open,   0 match
+Hudl                   37 open,   0 match
 Everlaw                39 open,   0 match
 Grow Therapy           29 open,   0 match
 Doximity               11 open,   0 match
 Thumbtack              43 open,   0 match
-Point72               202 open,   2 match
+Point72               203 open,   2 match
 Jump Trading           82 open,   0 match
 Fora Travel            23 open,   0 match
 Render                 39 open,   4 match
-Gong                   76 open,   0 match
+Gong                   77 open,   0 match
 DRW                   147 open,   3 match
 Dataiku                15 open,   0 match
-ServiceNow            964 open,   0 match
+ServiceNow            965 open,   0 match
 Synchrony              22 open,   0 match
-FactSet                58 open,   0 match
+FactSet                57 open,   0 match
 CME Group              26 open,   0 match
-Blackstone             25 open,   4 match
-Sanofi                 66 open,   0 match
+Blackstone             26 open,   4 match
+Sanofi                 65 open,   0 match
 Novartis              244 open,   0 match
-BD (Becton Dickinson)  277 open,   3 match
+BD (Becton Dickinson)  274 open,   3 match
 Qualcomm                0 open,   0 match
 Booz Allen Hamilton   392 open,   2 match
-Markel                118 open,   0 match
-Tokio Marine North America Services    5 open,   0 match
+Markel                116 open,   0 match
+Tokio Marine North America Services    6 open,   0 match
 Philadelphia Insurance Companies    0 open,   0 match
 Ladder                  3 open,   0 match
-AXIS Capital           64 open,   0 match
+AXIS Capital           65 open,   0 match
 Northwestern Mutual    12 open,   0 match
 Hudson River Trading   86 open,   7 match
 Tower Research Capital   92 open,   5 match
 AQR Capital Management   45 open,   0 match
-IMC Trading           148 open,   1 match
+IMC Trading           147 open,   1 match
 PDT Partners           15 open,   1 match
 Five Rings             22 open,   0 match
 Squarepoint Capital    88 open,   0 match
@@ -156,23 +156,23 @@ Watershed              42 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             22 open,   0 match
 Semgrep                14 open,   0 match
-Cisco                 445 open,   0 match
+Cisco                 448 open,   0 match
 Red Hat                90 open,   0 match
 Hewlett Packard Enterprise  418 open,   0 match
-Thomson Reuters       224 open,   3 match
+Thomson Reuters       226 open,   3 match
 Organon                 1 open,   0 match
-GSK                   135 open,   2 match
+GSK                   136 open,   2 match
 Bayer                   0 open,   0 match
-DTCC                  333 open,   4 match
-JPMorganChase         500 open,  11 match
+DTCC                  332 open,   4 match
+JPMorganChase         501 open,  12 match
 Barclays              238 open,   1 match
-Nokia                 371 open,   0 match
+Nokia                 372 open,   0 match
 Jefferies             152 open,   2 match
 Jefferies             198 open,   0 match
 Broadridge            208 open,   2 match
-DraftKings             14 open,   0 match
-FanDuel               108 open,   0 match
-Nourish                81 open,   2 match
+DraftKings             13 open,   0 match
+FanDuel               107 open,   0 match
+Nourish                83 open,   2 match
 Rho                    49 open,   0 match
 Middesk                17 open,   3 match
 Highnote                6 open,   0 match
@@ -181,19 +181,19 @@ Stytch                  0 open,   0 match
 Harness                69 open,   1 match
 Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
-Morgan Stanley        147 open,   3 match
+Morgan Stanley        150 open,   3 match
 Etsy                   20 open,   0 match
 Cockroach Labs          9 open,   1 match
 Zocdoc                 58 open,   0 match
-Capital One           356 open,  35 match
+Capital One           357 open,  35 match
 Prudential             28 open,   0 match
 Ramp                  181 open,  17 match
-Stripe                766 open,   9 match
-Squarespace            21 open,   0 match
+Stripe                765 open,   9 match
+Squarespace            20 open,   0 match
 Figma                 138 open,   5 match
 Pinterest             158 open,   2 match
 
-1 new match(es)  ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+2 new match(es)  ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
@@ -201,5 +201,7 @@ Pinterest             158 open,   2 match
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
 
-  + [large] Merck: Specialist Agentic AI Product Engineer | fit 12 | USA - New Jersey - Rahway / USA - Pennsylvania - Upper Gwynedd | $106K–$167K | asks 1+ yrs | posted 34h ago
-    https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/Specialist-Agentic-AI-Product-Engineer_R428198-1
+  + [growth] Addepar: Sr. Software Engineer - Customer Facing Full-Stack | fit 14 | Remote, USA | $188K–$235K | asks 2+ yrs (stretch: senior title) | posted 1h ago
+    https://job-boards.greenhouse.io/addepar1/jobs/8879328002
+  + [large] JPMorganChase: Software Engineer III-Full Stack Java Trading Platform | fit 11 | Jersey City, NJ, United States | asks 3+ yrs | posted 14h ago
+    https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810760
