@@ -32,7 +32,7 @@
   ! Qualcomm: HTTP 429
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
-  ! Tokio Marine North America Services: HTTP 429
+  ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
@@ -51,24 +51,23 @@
   ! Morgan Stanley: HTTP 429
   ! Etsy: HTTP 429
   ! Capital One: HTTP 429
-  ! Prudential: HTTP 429
 Hebbia                 22 open,   1 match
 Mercury                69 open,   4 match
 Plaid                 145 open,   4 match
 Glean                 113 open,   2 match
 Duolingo               58 open,   0 match
-Braze                 380 open,   1 match
+Braze                 379 open,   1 match
 Datadog               387 open,   0 match
 MongoDB               428 open,   5 match
 Affirm                214 open,  12 match
 Spotify               106 open,   2 match
-Toast                 292 open,   1 match
+Toast                 293 open,   1 match
 Alloy                  32 open,   0 match
 Clay                   63 open,   4 match
 Paxos                  26 open,   0 match
 iCapital              222 open,   0 match
 Bluevine                6 open,   0 match
-Addepar               115 open,   5 match
+Addepar               114 open,   5 match
 Persona                 9 open,   0 match
 Pinecone                9 open,   1 match
 Hex                    45 open,   4 match
@@ -85,25 +84,25 @@ Wealthfront            17 open,   2 match
 Brex                  267 open,   3 match
 Chime                  75 open,   3 match
 Perplexity            143 open,  19 match
-Sierra                200 open,  10 match
-ElevenLabs             96 open,   3 match
+Sierra                202 open,  10 match
+ElevenLabs             95 open,   3 match
 Notion                177 open,   7 match
 Replit                 38 open,   1 match
-Harvey                370 open,   2 match
+Harvey                372 open,   2 match
 Vercel                 82 open,   4 match
 Grafana Labs          143 open,   0 match
 Airtable                9 open,   0 match
 Hinge Health           76 open,   9 match
 Airbnb                189 open,   0 match
 Samsara               298 open,   4 match
-Twilio                108 open,   5 match
+Twilio                109 open,   5 match
 Asana                 106 open,   0 match
 Dropbox                73 open,   0 match
 Reddit                163 open,   7 match
-Elastic               367 open,   0 match
+Elastic               368 open,   0 match
 Lyft                  143 open,   0 match
 Roblox                258 open,   0 match
-LangChain             103 open,   6 match
+LangChain             104 open,   6 match
 Abridge                35 open,   0 match
 Fetch Pet Insurance    51 open,   0 match
 Runway                  3 open,   0 match
@@ -127,8 +126,8 @@ Cresta                 71 open,   1 match
 Anyscale               23 open,   0 match
 Deepgram               40 open,   2 match
 Anthropic             648 open,   7 match
-OpenAI                885 open,  70 match
-Databricks            856 open,   1 match
+OpenAI                884 open,  70 match
+Databricks            854 open,   1 match
 Upstart                73 open,   7 match
 Hippo                  18 open,   0 match
 Zapier                  7 open,   0 match
@@ -149,7 +148,7 @@ Everlaw                40 open,   0 match
 Grow Therapy           29 open,   0 match
 Doximity               12 open,   0 match
 Thumbtack              48 open,   1 match
-Point72               204 open,   2 match
+Point72               205 open,   2 match
 Jump Trading           82 open,   0 match
 Fora Travel            22 open,   0 match
 Render                 39 open,   4 match
@@ -157,7 +156,7 @@ Gong                   76 open,   0 match
 DRW                   149 open,   3 match
 Dataiku                17 open,   0 match
 ServiceNow              0 open,   0 match
-Philadelphia Insurance Companies    0 open,   0 match
+Tokio Marine North America Services    5 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   86 open,   7 match
 Tower Research Capital   92 open,   5 match
@@ -174,14 +173,14 @@ Discord                32 open,   0 match
 Sentry                 39 open,   1 match
 Watershed              42 open,   1 match
 Codecademy              0 open,   0 match
-Astronomer             22 open,   0 match
+Astronomer             23 open,   0 match
 Semgrep                13 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  334 open,   4 match
-JPMorganChase         514 open,   9 match
-Nokia                 377 open,   0 match
-Jefferies             152 open,   2 match
-Jefferies             201 open,   0 match
+JPMorganChase         513 open,  10 match
+Nokia                 379 open,   0 match
+Jefferies             153 open,   2 match
+Jefferies             202 open,   0 match
 FanDuel               107 open,   0 match
 Nourish                83 open,   2 match
 Rho                    49 open,   0 match
@@ -194,16 +193,11 @@ Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
 Cockroach Labs          8 open,   1 match
 Zocdoc                 65 open,   0 match
+Prudential             30 open,   0 match
 Ramp                  179 open,  17 match
 Stripe                761 open,   8 match
 Squarespace            20 open,   0 match
 Figma                 135 open,   5 match
-Pinterest             149 open,   2 match
+Pinterest             148 open,   2 match
 
-3 new match(es)
-  + [growth] Thumbtack: Full-Stack Engineer, AI Platform | fit 17 | Remote, United States | $178K–$230K | asks 3+ yrs | posted 10h ago
-    https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae
-  + [large] Perplexity: Member of Technical Staff (Software Engineer, Privacy) | fit 9 | Remote (United States) / San Francisco / New York City | $220K–$405K | asks 4+ yrs | posted 10h ago
-    https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44
-  + [large] Notion: Software Engineer, Trust & Safety | fit 13 | San Francisco, California / New York, New York | $170K–$230K | asks 3+ yrs | posted 7h ago
-    https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0
+0 new match(es)
