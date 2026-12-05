@@ -8,7 +8,6 @@
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
-  ! Disney: HTTP 429
   ! Comcast: HTTP 429
   ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
@@ -21,6 +20,7 @@
   ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Synchrony: HTTP 429
   ! CME Group: HTTP 429
   ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
@@ -29,16 +29,17 @@
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
   ! Tokio Marine North America Services: HTTP 429
+  ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
   ! Red Hat: HTTP 429
   ! Hewlett Packard Enterprise: HTTP 429
   ! Thomson Reuters: HTTP 429
-  ! Organon: HTTP 429
   ! GSK: HTTP 429
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
+  ! DraftKings: HTTP 429
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
@@ -54,7 +55,7 @@ Duolingo               58 open,   0 match
 Braze                 389 open,   1 match
 Datadog               392 open,   0 match
 MongoDB               432 open,   5 match
-Affirm                225 open,  13 match
+Affirm                226 open,  13 match
 Spotify               110 open,   2 match
 Toast                 293 open,   2 match
 Alloy                  32 open,   0 match
@@ -76,21 +77,21 @@ Ethos                  70 open,   0 match
 Openly                  7 open,   0 match
 At-Bay                 21 open,   0 match
 Wealthfront            17 open,   2 match
-Brex                  262 open,   3 match
+Brex                  260 open,   3 match
 Chime                  77 open,   3 match
 Perplexity            143 open,  19 match
 Sierra                203 open,  10 match
 ElevenLabs             95 open,   3 match
 Notion                177 open,   7 match
 Replit                 38 open,   1 match
-Harvey                367 open,   2 match
+Harvey                366 open,   2 match
 Vercel                 81 open,   4 match
 Grafana Labs          137 open,   0 match
 Airtable                9 open,   0 match
 Hinge Health           76 open,   9 match
 Airbnb                191 open,   0 match
-Samsara               292 open,   4 match
-Twilio                102 open,   3 match
+Samsara               291 open,   4 match
+Twilio                103 open,   3 match
 Asana                 111 open,   0 match
 Dropbox                78 open,   0 match
 Reddit                171 open,   7 match
@@ -120,7 +121,7 @@ Ironclad               22 open,   0 match
 Cresta                 68 open,   1 match
 Anyscale               24 open,   0 match
 Deepgram               39 open,   2 match
-Anthropic             668 open,   7 match
+Anthropic             667 open,   7 match
 OpenAI                884 open,  71 match
 Databricks            847 open,   1 match
 Upstart                74 open,   7 match
@@ -128,6 +129,7 @@ Hippo                  17 open,   0 match
 Zapier                  6 open,   0 match
 Greenhouse Software    18 open,   0 match
 Salesforce            395 open,   0 match
+Disney                  4 open,   0 match
 Insurify               18 open,   0 match
 Wiz                    96 open,   0 match
 Huntress               49 open,   0 match
@@ -152,10 +154,8 @@ Gong                   76 open,   0 match
 DRW                   148 open,   3 match
 Dataiku                17 open,   0 match
 ServiceNow              0 open,   0 match
-Synchrony              21 open,   0 match
-FactSet                64 open,   0 match
+FactSet                62 open,   0 match
 Qualcomm                0 open,   0 match
-Philadelphia Insurance Companies    0 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   86 open,   7 match
 Tower Research Capital   90 open,   5 match
@@ -174,13 +174,13 @@ Watershed              44 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             23 open,   0 match
 Semgrep                14 open,   0 match
+Organon                 1 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  336 open,   4 match
-JPMorganChase         514 open,  11 match
+JPMorganChase         515 open,  11 match
 Nokia                 382 open,   0 match
 Jefferies             151 open,   2 match
-Jefferies             193 open,   0 match
-DraftKings             12 open,   0 match
+Jefferies             194 open,   0 match
 FanDuel               108 open,   0 match
 Nourish                82 open,   2 match
 Rho                    49 open,   0 match
