@@ -2,52 +2,50 @@
   ! Apollo.io: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Mastercard: HTTP 429
   ! Adobe: HTTP 429
-  ! NVIDIA: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! NVIDIA: HTTP 429
   ! Johnson & Johnson: HTTP 429
   ! Merck: HTTP 429
   ! Bank of America: HTTP 429
-  ! Fidelity Investments: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
+  ! Comcast: HTTP 429
   ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
-  ! Marsh McLennan: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! Guidewire: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! Marsh McLennan: HTTP 429
+  ! Guidewire: HTTP 429
   ! Arch Capital Group: HTTP 429
-  ! Nationwide: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! Nationwide: HTTP 429
   ! CrowdStrike: HTTP 429
-  ! Motorola Solutions: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! Motorola Solutions: HTTP 429
   ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Synchrony: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! CME Group: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! CME Group: HTTP 429
   ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
-  ! Novartis: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! Novartis: HTTP 429
   ! BD (Becton Dickinson): HTTP 429
-  ! Booz Allen Hamilton: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! Markel: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! Tokio Marine North America Services: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! Philadelphia Insurance Companies: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! AXIS Capital: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! Booz Allen Hamilton: HTTP 429
+  ! Markel: HTTP 429
+  ! Tokio Marine North America Services: HTTP 429
+  ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
-  ! Red Hat: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! Hewlett Packard Enterprise: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! Thomson Reuters: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! Organon: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! GSK: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! Red Hat: HTTP 429
+  ! Hewlett Packard Enterprise: HTTP 429
+  ! Thomson Reuters: HTTP 429
+  ! Organon: HTTP 429
+  ! GSK: HTTP 429
   ! Barclays: HTTP 429
-  ! Broadridge: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! DraftKings: HTTP 429
+  ! Broadridge: HTTP 429
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
-  ! Etsy: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-  ! Prudential: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+  ! Etsy: HTTP 429
+  ! Prudential: HTTP 429
 Hebbia                 22 open,   1 match
 Mercury                67 open,   4 match
 Plaid                 140 open,   4 match
@@ -56,7 +54,7 @@ Duolingo               58 open,   0 match
 Braze                 389 open,   1 match
 Datadog               392 open,   0 match
 MongoDB               432 open,   5 match
-Affirm                226 open,  13 match
+Affirm                225 open,  13 match
 Spotify               110 open,   2 match
 Toast                 293 open,   2 match
 Alloy                  32 open,   0 match
@@ -74,7 +72,7 @@ Supabase               83 open,   9 match
 PostHog                10 open,   0 match
 Cribl                  73 open,   0 match
 LaunchDarkly           36 open,   0 match
-Ethos                  69 open,   0 match
+Ethos                  70 open,   0 match
 Openly                  7 open,   0 match
 At-Bay                 21 open,   0 match
 Wealthfront            17 open,   2 match
@@ -91,7 +89,7 @@ Grafana Labs          137 open,   0 match
 Airtable                9 open,   0 match
 Hinge Health           76 open,   9 match
 Airbnb                191 open,   0 match
-Samsara               298 open,   4 match
+Samsara               292 open,   4 match
 Twilio                102 open,   3 match
 Asana                 111 open,   0 match
 Dropbox                78 open,   0 match
@@ -129,8 +127,7 @@ Upstart                74 open,   7 match
 Hippo                  17 open,   0 match
 Zapier                  6 open,   0 match
 Greenhouse Software    18 open,   0 match
-Salesforce            397 open,   0 match
-Comcast                65 open,   5 match
+Salesforce            395 open,   0 match
 Insurify               18 open,   0 match
 Wiz                    96 open,   0 match
 Huntress               49 open,   0 match
@@ -155,8 +152,10 @@ Gong                   76 open,   0 match
 DRW                   148 open,   3 match
 Dataiku                17 open,   0 match
 ServiceNow              0 open,   0 match
+Synchrony              21 open,   0 match
 FactSet                64 open,   0 match
 Qualcomm                0 open,   0 match
+Philadelphia Insurance Companies    0 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   86 open,   7 match
 Tower Research Capital   90 open,   5 match
@@ -177,10 +176,11 @@ Astronomer             23 open,   0 match
 Semgrep                14 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  336 open,   4 match
-JPMorganChase         511 open,  11 match
-Nokia                 380 open,   0 match
-Jefferies             152 open,   2 match
+JPMorganChase         514 open,  11 match
+Nokia                 382 open,   0 match
+Jefferies             151 open,   2 match
 Jefferies             193 open,   0 match
+DraftKings             12 open,   0 match
 FanDuel               108 open,   0 match
 Nourish                82 open,   2 match
 Rho                    49 open,   0 match
@@ -193,17 +193,11 @@ Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 65 open,   0 match
-Capital One           365 open,  37 match
+Capital One           366 open,  37 match
 Ramp                  185 open,  17 match
 Stripe                750 open,   7 match
 Squarespace            21 open,   0 match
 Figma                 132 open,   5 match
-Pinterest             144 open,   2 match
+Pinterest             145 open,   2 match
 
-3 new match(es)
-  + [large] Comcast: Software Engineer 1 | fit 3 | NY - New York, 1407 Broadway Floor 12 | $92K–$137K | posted 31h ago
-    https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Software-Engineer-1_R450162
-  + [large] Comcast: Data Engineer 2 - Data Analytics & Business Intelligence | fit 8 | PA - Philadelphia, 1701 John F Kennedy Blvd | posted 31h ago
-    https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Data-Engineer-2---Data-Analytics---Business-Intelligence_R447169
-  + [large] Comcast: Data Engineer 3 - Data Analytics & Business Intelligence | fit 6 | PA - Philadelphia, 1701 John F Kennedy Blvd | posted 31h ago
-    https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Data-Engineer-3---Data-Analytics---Business-Intelligence_R447179
+0 new match(es)
