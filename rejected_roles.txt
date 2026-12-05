@@ -260,8 +260,8 @@
   - Director of Global Security Engineering | Gurugram | title excluded: Director
   - Engineering Manager, AI Builder Experience | Gurugram | title excluded: Manager
   - Engineering Manager, Customer Tools | Mexico City | title excluded: Manager
-  - Engineering Manager, Workload Resilience | British Columbia; Ontario | title excluded: Manager
   - Engineering Manager, Workload Resilience | United States | title excluded: Manager
+  - Engineering Manager, Workload Resilience | British Columbia; Ontario | title excluded: Manager
   - Forward Deployed Engineer, Industry Solutions | Toronto | experience: asks 5+ yrs
   - Forward Deployed Engineer, Industry Solutions | Gurugram | experience: asks 5+ yrs
   - Lead, Engineering Backup | New York | title excluded: Lead
@@ -278,15 +278,15 @@
   - Principal Software Engineer, Security | New York City; Seattle; United States | title excluded: Principal
   - Salesforce Developer III | Gurugram | title not in include list
   - Salesforce Engineer III, FedRAMP | United States | location
-  - Senior Consulting Engineer | California; Colorado; Illinois; Texas; Washington | title not in include list
-  - Senior Consulting Engineer | Paris | title not in include list
-  - Senior Consulting Engineer | Mumbai | title not in include list
   - Senior Consulting Engineer | Germany | title not in include list
   - Senior Consulting Engineer | Great Britain; London | title not in include list
+  - Senior Consulting Engineer | Mumbai | title not in include list
+  - Senior Consulting Engineer | Paris | title not in include list
+  - Senior Consulting Engineer | California; Colorado; Illinois; Texas; Washington | title not in include list
   - Senior Engineer - Enterprise Architecture | Gurugram | experience: asks 6+ yrs
   - Senior Engineer - GTM Tech | Gurugram | location
-  - Senior Engineering Manager, Storage Execution | Ontario | title excluded: Manager
   - Senior Engineering Manager, Storage Execution | United States | title excluded: Manager
+  - Senior Engineering Manager, Storage Execution | Ontario | title excluded: Manager
   - Senior Forward Deployment Engineer | Austin; Boston; Dallas; Denver; Houston; Los Angeles; Nashville; New York City; Palo Alto; Philadelphia; San Francisco; Seattle; United States | title not in include list
   - Senior Manager, Engineering | Dublin, Ireland | title excluded: Manager
   - Senior Network Engineer | Palo Alto | title not in include list
@@ -301,12 +301,12 @@
   - Senior Site Reliability Engineer, Agent Engine | Dublin | title excluded: Site Reliability
   - Senior Site Reliability Engineer, InfraSec | Dublin | title excluded: Site Reliability
   - Senior Site Reliability Engineer, Infrastructure Security | Austin; Boston; Chicago; Dallas; Denver; New York City; San Francisco; Seattle; United States; Washington DC | title excluded: Site Reliability
+  - Senior Software Engineer | Dublin; Dublin, Ireland | senior title, years not stated
   - Senior Software Engineer | New York City | senior title, years not stated
   - Senior Software Engineer | Dublin, Ireland | experience: asks 6+ yrs
-  - Senior Software Engineer | Dublin; Dublin, Ireland | senior title, years not stated
   - Senior Software Engineer | Gurugram | experience: asks 6+ yrs
+  - Senior Software Engineer | Dublin | experience: asks 5+ yrs
   - Senior Software Engineer | Dublin, Ireland | senior title, years not stated
-  - Senior Software Engineer | New York City | senior title, years not stated
   - Senior Software Engineer | Dublin | senior title, years not stated
 ## Affirm: 129 engineering roles rejected
   - IT Engineer Intern (Summer 2027), Early Career | San Francisco, California, United States | title excluded: Intern
@@ -1439,12 +1439,12 @@
   - Senior Security Engineer, Offensive Security | Remote - US: Select locations | title excluded: Security Engineer
   - Senior Security Engineer, Offensive Security | Remote - Mexico | title excluded: Security Engineer
   - Solutions Engineer | Remote - US: All locations | title excluded: Solutions Engineer
-## Reddit: 72 engineering roles rejected
+## Reddit: 71 engineering roles rejected
   - Analytics Engineer | Remote - United States | title not in include list
   - Engineering Manager | San Francisco, CA | title excluded: Manager
   - Engineering Manager, Ad Formats Foundation | Remote - United States | title excluded: Manager
-  - Engineering Manager, Ads Product Catalogs | Remote - The Netherlands | title excluded: Manager
   - Engineering Manager, Ads Product Catalogs | Remote - United Kingdom | title excluded: Manager
+  - Engineering Manager, Ads Product Catalogs | Remote - The Netherlands | title excluded: Manager
   - Engineering Manager, Brand Safety & Verification | Remote - United States | title excluded: Manager
   - Engineering Manager, Knowledge Graph Platform | Remote - United States | title excluded: Manager
   - Engineering Manager, Ranking Platform | Remote - United States | title excluded: Manager
@@ -1463,16 +1463,16 @@
   - Senior Frontend Engineer, Ads Creative | Remote - United States | experience: asks 5+ yrs
   - Senior Frontend Software Engineer, Consumer Engineering | Remote - United States | senior title, years not stated
   - Senior iOS Software Engineer, Consumer Engineering | San Francisco, CA | title excluded: iOS
-  - Senior Machine Learning Engineer | Remote - United States | title excluded: Machine Learning
   - Senior Machine Learning Engineer | Remote - Ontario, Canada | title excluded: Machine Learning
+  - Senior Machine Learning Engineer | Remote - United States | title excluded: Machine Learning
   - Senior Machine Learning Engineer, Ads Forecasting & Scenarios | Remote - United States | title excluded: Machine Learning
   - Senior Machine Learning Engineer, Ads ML Efficiency | Remote - United States | title excluded: Machine Learning
   - Senior Machine Learning Systems Engineer | Remote - United States | title excluded: Machine Learning
   - Senior Machine Learning Systems Engineer, ML Platform | Remote - United States | title excluded: Machine Learning
   - Senior Privacy Engineer, Compliance Engineering | Remote - United States | title not in include list
   - Senior Software Engineer | New York City, NY | senior title, years not stated
-  - Senior Software Engineer, Ads | Remote - United States | experience: asks 5+ yrs
   - Senior Software Engineer, Ads | Remote - Ontario, Canada | location
+  - Senior Software Engineer, Ads | Remote - United States | experience: asks 5+ yrs
   - Senior Software Engineer, Agentic Ads Experience | Remote - United States | experience: asks 5+ yrs
   - Senior Software Engineer, AI & Science Platform | Remote - United States | senior title, years not stated
   - Senior Software Engineer, Consumer Engineering | Remote - United States | experience: asks 5+ yrs
@@ -1489,17 +1489,17 @@
   - Software Engineer, Ads | Remote - Ontario, Canada | location
   - Software Engineer, Infrastructure Engineering | Remote - United States | title excluded: Infrastructure Engineer
   - Staff Android Engineer, Android Platform | Remote - United States | title excluded: Staff
-  - Staff Backend Engineer, Moderation Enforcement | Remote - United States | title excluded: Staff
   - Staff Backend Engineer, User Safety | Remote - United States | title excluded: Staff
   - Staff iOS Engineer, Media Foundation | Remote - United States | title excluded: Staff
   - Staff Machine Learning Engineer, Ads Creative Effectiveness | Remote - United States | title excluded: Staff
   - Staff Machine Learning Engineer, Ads Forecasting & Scenarios | Remote - United States | title excluded: Staff
-  - Staff Machine Learning Engineer, Ads Foundational Representations | Remote - The Netherlands | title excluded: Staff
-  - Staff Machine Learning Engineer, Ads Foundational Representations | Remote - United Kingdom | title excluded: Staff
   - Staff Machine Learning Engineer, Ads Foundational Representations | New York City, NY | title excluded: Staff
+  - Staff Machine Learning Engineer, Ads Foundational Representations | Remote - United Kingdom | title excluded: Staff
+  - Staff Machine Learning Engineer, Ads Foundational Representations | Remote - The Netherlands | title excluded: Staff
   - Staff Machine Learning Engineer, Ads ML Efficiency | Remote - United States | title excluded: Staff
   - Staff Machine Learning Engineer, AI Security | Remote - United States | title excluded: Staff
   - Staff Machine Learning Engineer, Consumer | Remote - United States | title excluded: Staff
+  - Staff Machine Learning Engineer, Retrieval | Remote - United States | title excluded: Staff
 ## Elastic: 194 engineering roles rejected
   - Analytics Engineer, HR Analytics | United States | title not in include list
   - Full Stack Engineer II - Observability | Greece | location
@@ -1561,8 +1561,7 @@
   - Principal Software Engineer - Search Infra - Elasticsearch | Norway | title excluded: Principal
   - Principal Software Engineer - Search Infra - Elasticsearch | Ireland | title excluded: Principal
   - Principal Software Engineer - Search Infra - Elasticsearch | Hungary | title excluded: Principal
-## Lyft: 46 engineering roles rejected
-  - Android Engineer, Luxury | Mexico City, Mexico | title excluded: Android
+## Lyft: 45 engineering roles rejected
   - Android Software Developer, Lyft Urban Solutions | Montreal, Canada | title excluded: Android
   - Android Software Engineer, Lyft Urban Solutions | Montreal, Canada | title excluded: Android
   - Business Systems Engineer, Intelligent Automation | Toronto, Canada | title not in include list
@@ -1582,8 +1581,8 @@
   - Machine Learning Engineer, Safety and Customer Care AI | Toronto, Canada | title excluded: Machine Learning
   - ML Engineer, Marketplace | Toronto, Canada | title excluded: ML
   - PhD Machine Learning Software Engineer Intern (Summer 2027) | San Francisco, CA | title excluded: Machine Learning
-  - Senior AI Software Engineer, Risk - Insurance Claims Management | Seattle, WA | experience: asks 6+ yrs
   - Senior AI Software Engineer, Risk - Insurance Claims Management | San Francisco, CA | experience: asks 6+ yrs
+  - Senior AI Software Engineer, Risk - Insurance Claims Management | Seattle, WA | experience: asks 6+ yrs
   - Senior Director, Infrastructure Engineering | San Francisco, CA | title excluded: Director
   - Senior Director, Infrastructure Engineering | Toronto, Canada | title excluded: Director
   - Senior Engineering Manager, Rider Loyalty, Partnerships, and Rider Pay | Toronto, Canada | title excluded: Manager
@@ -2016,9 +2015,9 @@
   - Partner Sales Engineer | Germany - Remote | title excluded: Sales
   - Partner Sales Engineer - UK | United Kingdom - Remote | title excluded: Sales
   - Partner Sales Engineer - West | United States - Remote | title excluded: Sales
-  - Principal Product Security Engineer | United Kingdom - Remote | title excluded: Principal
-  - Principal Product Security Engineer | Canada - Remote | title excluded: Principal
   - Principal Product Security Engineer | United States - Remote | title excluded: Principal
+  - Principal Product Security Engineer | Canada - Remote | title excluded: Principal
+  - Principal Product Security Engineer | United Kingdom - Remote | title excluded: Principal
   - Principal Software Engineer, Containers | United States - Remote | title excluded: Principal
   - Senior Enterprise Sales Engineer - New York | United States - Remote | title excluded: Sales
   - Senior Product Security Engineer | United States - Remote | title excluded: Security Engineer
@@ -2030,9 +2029,9 @@
   - Senior Technical Support Engineer, AMER - West | United States - Remote | title excluded: Support Engineer
   - Sr Lead, Developer Education & Engagement | Spain - Remote; United Kingdom - Remote; United States - Remote | title excluded: Lead
   - Staff Developer Relations Engineer | Europe - Remote; United States - Remote | title excluded: Staff
-  - Staff Product Security Engineer | United States - Remote | title excluded: Staff
-  - Staff Product Security Engineer | United Kingdom - Remote | title excluded: Staff
   - Staff Product Security Engineer | Canada - Remote | title excluded: Staff
+  - Staff Product Security Engineer | United Kingdom - Remote | title excluded: Staff
+  - Staff Product Security Engineer | United States - Remote | title excluded: Staff
   - Staff Software Engineer, Chainguard Harness | United States - Remote | title excluded: Staff
   - Staff Software Engineer, Developer Platform | United States - Remote | title excluded: Staff
   - Staff Technical Support Engineer - AMER | Canada - Remote; United States - Remote | title excluded: Staff
@@ -2129,7 +2128,7 @@
   - Research Engineer, Post-Training | USA - Remote / San Francisco, CA / New York City, NY | title excluded: Research
   - Director, GTM Engineering | USA - Remote | title excluded: Director
   - Software Engineer - Applied AI | San Francisco, CA | location
-## Anthropic: 235 engineering roles rejected
+## Anthropic: 234 engineering roles rejected
   - Accounting Analytics & BI Engineer | San Francisco, CA | New York City, NY | title not in include list
   - Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases) | London, UK | location
   - Applied AI Engineer, Beneficial Deployments (Lab Automation) | London, UK | location
@@ -2176,17 +2175,17 @@
   - Engineering Manager, Search | San Francisco, CA | New York City, NY | title excluded: Manager
   - [Expression of Interest] Research Engineer / Scientist, Alignment - London | London, UK | title excluded: Research
   - Field Engineer, Data Center Design and Engineering | Remote-Friendly, United States | title not in include list
+  - Forward Deployed Engineer | Munich, Germany | experience: asks 8+ yrs
   - Forward Deployed Engineer | Paris, France | experience: asks 8+ yrs
   - Forward Deployed Engineer | London, UK | location
-  - Forward Deployed Engineer | Munich, Germany | experience: asks 8+ yrs
   - Forward Deployed  Engineer | Tokyo, Japan | title not in include list
   - Frontend Chip Design Engineer | San Francisco, CA | location
   - Global Head of Renewals, Product & Engineering | San Francisco, CA | New York City, NY | title excluded: Head of
   - Incident Response Manager - Product & Engineering | Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | title excluded: Manager
   - IT Operations Engineer, Asset Management | San Francisco, CA | New York City, NY | title not in include list
   - IT Support Engineer | Tokyo, Japan | title excluded: Support Engineer
-  - IT Support Engineer | Sydney, Australia | title excluded: Support Engineer
   - IT Support Engineer | New York City, NY; San Francisco, CA; Seattle, WA | title excluded: Support Engineer
+  - IT Support Engineer | Sydney, Australia | title excluded: Support Engineer
   - IT Support Engineer, Executive Support | San Francisco, CA | title excluded: Support Engineer
   - IT Systems Engineer, M&A | Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC | title not in include list
   - IT Systems Engineer, Mobile Client Platform Engineer | Boston, MA; Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY; Washington, DC | title excluded: Mobile
@@ -2265,8 +2264,8 @@
   - Associate Forward Deployed Engineer | Mountain View, California | location
   - Associate Forward Deployed Engineer (FDE) | Remote - Brazil; Sao Paulo, Brazil | location
   - Customer Enablement Architect (Capability Engineering & AI Adoption) | Sydney, Australia | title excluded: Architect
-  - Director, Field Engineering | United Kingdom | title excluded: Director
   - Director, Field Engineering | Toronto, Canada | title excluded: Director
+  - Director, Field Engineering | United Kingdom | title excluded: Director
   - Director, Field Engineering Emerging Enterprises & Startups | San Francisco, California | title excluded: Director
   - Director of Engineering - Databricks Commercialization & Marketplace | Bellevue, Washington | title excluded: Director
   - Director of Engineering (Data Infrastructure) | Bengaluru, India | title excluded: Director
@@ -2296,8 +2295,8 @@
   - Manager, Field Engineering - Financial Services Industry | Toronto, Canada | title excluded: Manager
   - Manager, Field Engineering France | Paris, France | title excluded: Manager
   - Manager, Field Engineering France  - Specialist Solutions Architects | Paris, France | title excluded: Manager
-  - Manager, Field Engineering - Global Telecommunications | Remote - Texas | title excluded: Manager
   - Manager, Field Engineering - Global Telecommunications | Remote - Georgia | title excluded: Manager
+  - Manager, Field Engineering - Global Telecommunications | Remote - Texas | title excluded: Manager
   - Manager, Field Engineering (Greater China) | Singapore | title excluded: Manager
   - Manager, Field Engineering Italy | Milan, Italy | title excluded: Manager
   - Manager, Field Engineering (Launchpad Program) | Singapore | title excluded: Manager
@@ -2305,8 +2304,8 @@
   - Manager, Field Engineering (Specialist) - HCLS | Northeast - United States | title excluded: Manager
   - Manager, Field Engineering - Strategic Digital Native Business | San Francisco, California | title excluded: Manager
   - Manager, Forward Deployed Engineering | Sydney, Australia | title excluded: Manager
-  - Manager, Forward Deployed Engineering | Remote - India | title excluded: Manager
   - Manager, Forward Deployed Engineering | Munich, Germany | title excluded: Manager
+  - Manager, Forward Deployed Engineering | Remote - India | title excluded: Manager
   - Manager/Sr. Manager, AI Forward Deployed Engineering | Bengaluru, India | title excluded: Manager
   - Pre-sales Field Engineering Manager (Retail & CPG) | London, United Kingdom | title excluded: sales
   - Principal Engineer, Compute Fleet Management | Bellevue, Washington | title excluded: Principal
@@ -2344,144 +2343,119 @@
   - Software Engineer | British Columbia | location
   - Software Engineer | Ontario | location
   - Software Engineer | Argentina | location
-## Merck: 47 engineering roles rejected
-  - Associate Director, Infrastructure Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Director
-  - Specialist, Infrastructure Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Infrastructure Engineer
-  - Specialist, Infrastructure Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Infrastructure Engineer
-  - Specialist, Infrastructure Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Infrastructure Engineer
-  - Specialist, AI Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | experience: asks 5+ yrs
-  - Sr. Specialist, AI Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | experience: asks 5+ yrs
-  - Senior Process Engineering - Capital Projects | USA - Kansas - De Soto | title not in include list
-  - Senior. Specialist , Software Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | experience: asks 7+ yrs
-  - Specialist , Software Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | location
-  - Senior. Specialist , Software Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | experience: asks 7+ yrs
-  - Specialist , Software Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | location
-  - Junior Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg) | title not in include list
-  - Specialist, Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg) | title not in include list
-  - Lead Software Engineer | CZE - Central Bohemian - Prague (Five) | title excluded: Lead
-  - Associate Director, Automation Engineering | NLD - North Brabant - Boxmeer | title excluded: Director
-  - Lead Software Engineer | CZE - Central Bohemian - Prague (Five) | title excluded: Lead
-  - Senior Specialist, Inference Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title not in include list
-  - Specialist, Inference Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title not in include list
-  - Manager, Software Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Manager
-  - Senior Specialist, Process Data Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title not in include list
-  - Automation Engineer Packaging | USA - Pennsylvania - West Point | title not in include list
-  - Sr. Spclst , Infrastructure Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Infrastructure Engineer
-  - Spclst , Infrastructure Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Infrastructure Engineer
-  - ServiceNow Senior Developer, Manager | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Manager
-  - Spclst , Cloud Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title not in include list
-  - Spclst , Infrastructure Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Infrastructure Engineer
-  - Spclst , Software Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | location
-  - Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Lead
-  - Senior Specialist, AI Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | experience: asks 7+ yrs
-  - Spclst , AI Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | location
-  - Specialist, Software Engineering (FinOps) | IND - Telangana - Hyderabad (Hitec City Raidurg) | location
-  - Senior Specialist, Software Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | experience: asks 7+ yrs
-  - Specialist Software Engineering, Full-Stack | IND - Telangana - Hyderabad (Hitec City Raidurg) | location
-  - Senior System Engineer | 2 Locations | title not in include list
-  - Maintenance and Reliability Engineer | AUS - Queensland - Murarrie | title not in include list
-  - Facility/Utilities Engineer | USA - North Carolina - Wilson | title not in include list
-  - Director, Cybersecurity Engineering | IND - Telangana - Hyderabad (Hitec City Raidurg) | title excluded: Director
-  - AI Engineer | CZE - Central Bohemian - Prague (Five) | location
-  - Staff AI Engineer, Associate Director | CZE - Central Bohemian - Prague (Five) | title excluded: Staff
-  - Senior. Specialist, Software Engineering (MuleSoft Integration) | IND - Telangana - Hyderabad (Hitec City Raidurg) / CZE - Central Bohemian - Prague (Five) | experience: asks 4+ yrs
-  - Specialist, SQL Server Database Administrator (DBA) and Automation Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg) | title not in include list
-  - Senior Automation Engineer | CHN - Zhejiang - Ningbo | title not in include list
-  - Director, AI Platform & Agentic Engineering, AI & Genome Sciences | USA - Massachusetts - Cambridge (320 Bent Street) | title excluded: Director
-  - Process Engineer (WDA) | SGP - Singapore - Singapore (70 Tuas West Dr) | title not in include list
-  - Learning & Development Designer/Developer | CZE - Central Bohemian - Prague (Five) | title not in include list
-  - Principal Scientist – Device Technical and Engineering Lead – Inhalation Programs (Director Equivalent) | 2 Locations | title excluded: Principal
-  - Information Protection Analyst & Engineer | CZE - Central Bohemian - Prague (IT Riverview) | title not in include list
-## Bank of America: 48 engineering roles rejected
-  - Software Engineer III - Payments Platforms | Charlotte / Pennington | experience: asks 7+ yrs
-  - Assistant Vice President; Software Engineer III | Plano | location
-  - Senior Infrastructure Engineer | 3 Locations | title excluded: Infrastructure Engineer
-  - Software Engineer III- Java | Charlotte | experience: asks 7+ yrs
-  - Cryptography Inventory Developer - .Net Developer | 3 Locations | title not in include list
-  - Senior Engineer -AI Security, Systems Engineering & Developer Productivity | 2 Locations | senior title, years not stated
-  - Senior Engineer- AI Security, Systems Engineering & Developer Productivity | Charlotte / San Francisco | senior title, years not stated
-  - Infrastructure Management Platform Engineer | 3 Locations | location
-  - Infrastructure Engineer Lead - Network Automation | 3 Locations | title excluded: Infrastructure Engineer
-  - Infrastructure Engineer Lead - NonStop Software Engineer | 2 Locations | title excluded: Infrastructure Engineer
-  - – Senior Engineer - AMRS Non-Linear Fixed Income Trading. | Jersey City | title not in include list
-  - Principal Engineer | 2 Locations | title excluded: Principal
-  - Software Engineer III (AI/ML) | Plano | title excluded: ML
-  - Infrastructure Developer | 3 Locations | title not in include list
-  - Senior Engineer - Rates eTrading | 2 Locations | senior title, years not stated
-  - Senior Data Engineer - AI Infrastructure Integration, High Performance Compute | 3 Locations | title not in include list
-  - Mainframe Tape Storage Infrastructure Engineer | 4 Locations | title excluded: Mainframe
-  - Senior Engineer-AI & Full Stack Engineering Lead | Charlotte | title excluded: Lead
-  - Principal Engineer - Agentic AI Engineering | Charlotte | title excluded: Principal
-  - Platform Engineer - AI Guardrails (OpenShift) | Charlotte / Pennington / Plano / Richmond / Jersey City | experience: asks 10+ yrs
-  - Platform Engineer - AI Observability & Governance (OpenShift) | Charlotte / Pennington / Plano / Richmond / Jersey City | experience: asks 10+ yrs
-  - Senior Engineer - Enterprise GenAI Platform Architect | 4 Locations | title excluded: Architect
-  - Quality Engineer / Test Automation | 2 Locations | title not in include list
-  - Data Security Engineer | 3 Locations | title excluded: Security Engineer
-  - Middleware Administrator - Infrastructure Engineer II | 5 Locations | title excluded: Infrastructure Engineer
-  - Feature Lead - Lead Android Engineer | 3 Locations | title excluded: Lead
-  - Infrastructure Engineer II - Middleware Administrator | 4 Locations | title excluded: Infrastructure Engineer
-  - Software Engineer III-Generative AI Platform Engineering | Addison | experience: asks 6+ yrs
-  - Software Engineer III - Flutter Engineer | Charlotte / Chandler / Kennesaw | location
-  - Senior Site Reliability Engineer | 3 Locations | title excluded: Site Reliability
-  - Principal Engineer - GMI Next Gen | 2 Locations | title excluded: Principal
-  - Software Engineer III - Payments Platforms | Charlotte / Pennington | experience: asks 7+ yrs
-  - Software Engineer III - Java/C# | New York | experience: asks 7+ yrs
-  - Senior Data Streaming Engineer | 3 Locations | title not in include list
-  - Principal Engineer - DNA ARC Cloud Platform | New York | title excluded: Principal
-  - Senior Engineer - ESRI Developer | Plano | location
-  - Sr. Quantitative Engineer | Chicago | title excluded: Quantitative
-  - Python Developer III | Jersey City | title not in include list
-  - Senior Infrastructure Services Engineer (Vaulting Service / API / Some leadership exp. required) | 3 Locations | title not in include list
-  - Engineering Lead - Agentic AI Platform Engineering & Performance | Charlotte | title excluded: Lead
-  - Feature Lead - Lead Android Engineer | 3 Locations | title excluded: Lead
-  - Principal Engineer - Context Engineering & LLM Optimization | Charlotte | title excluded: Principal
-  - Principal Engineer - Agentic AI Framework and Harness | Charlotte | title excluded: Principal
-  - Principal Engineer - RAG Database & Embeddings Architect | Charlotte | title excluded: Principal
-  - Software Engineer III-IIDR - IBM InfoSphere Data Replication | 3 Locations | location
-  - Principal Engineer - Digital Asset Platform | New York | title excluded: Principal
-  - Test Developer | 8 Locations | title not in include list
-  - Market Information Specialist - Campaign Developer | 12 Locations | title not in include list
-## Disney: 5 engineering roles rejected
-  - Senior Quality Assurance Engineer | Bangalore, India | title not in include list
-  - Staff Content Security Engineer | Glendale, CA, USA | title excluded: Staff
-  - Lead Product Software Engineer | 2 Locations | title excluded: Lead
-  - Product Software Engineer II | Glendale, CA, USA / Bristol, CT, USA | location
-  - Sr Software Engineer - Content Platform Engineering | Glendale, CA, USA / Bristol, CT, USA | experience: asks 5+ yrs
-## Zoetis: 3 engineering roles rejected
-  - Sr. Engineer- Automation | Atlanta / Douglasville | experience: asks 6+ yrs
-  - Aseptic Formulation Engineer - Staff Engineer | Kalamazoo - Kilgore Road | title excluded: Staff
-  - Injectable Packaging Engineer - Senior Engineer | Kalamazoo - Portage Road | title not in include list
-## Arch Capital Group: 30 engineering roles rejected
-  - Software Engineer (Pooling) | PHL-Manila / PHL-Cebu | location
-  - VP, Software Engineering - Hybrid (Preferred, Raleigh or Jersey City) OR Remote | 2 Locations | title excluded: VP
-  - Infrastructure Cloud Engineer (Local Remote) - NJ or CT | 2 Locations | title not in include list
-  - Data Engineer III | 2 Locations | location
-  - End User Support Engineer, Desktop | London, United Kingdom | title excluded: Support Engineer
-  - Software Engineer - Level I (MS) | PHL-Manila | location
-  - Software Engineer - Level I (MS) | PHL-Manila | location
-  - Software Engineer - Level I (MS) | PHL-Manila | location
-  - Software Engineer - Level I (MS) | PHL-Manila | location
-  - Data Engineer - Level I (MS) | PHL-Manila | title not in include list
-  - Data Engineer - Mid | PHL-Manila | title not in include list
-  - Senior Application Security Engineer – AI & DevSecOps (Hybrid) | 4 Locations | title excluded: Security Engineer
-  - Software Engineer III | PHL-Manila | location
-  - Data Engineer - Level I (MS) | PHL-Manila | title not in include list
-  - Data Engineer - Level I (MS) | PHL-Manila | title not in include list
-  - Software Engineer – Level III  (Power Platform Developer) | PHL-Manila / PHL-Cebu | location
-  - Software Engineer I | PHL-Manila | location
-  - Software Engineer III | London, United Kingdom / Colchester, United Kingdom / Manchester, United Kingdom / Birmingham, United Kingdom | location
-  - Systems Engineer - Mid | PHL-Manila | title not in include list
-  - QA Engineer - Level II | 2 Locations | title not in include list
-  - Software Engineer II | PHL-Manila | location
-  - QA Engineer II (BENCH) | PHL-Manila / PHL-Cebu | experience: asks 5+ yrs
-  - Software Engineer - Level III (Full-Stack) | PHL-Manila / PHL-Cebu | experience: asks 5+ yrs
-  - End User Support Engineer I | Manchester, United Kingdom | title excluded: Support Engineer
-  - Systems Engineer II | Home Base, United Kingdom | location
-  - Lead Software Engineer | Manchester, United Kingdom | title excluded: Lead
-  - Senior Systems Engineer, User Support | 13 Locations | title not in include list
-  - Workday Integrations Developer / Support Analyst (Mid to Senior) | 2 Locations | title not in include list
-  - Lead Software Developer | 2 Locations | title excluded: Lead
-  - Data Engineer - Senior | PHL-Manila | title not in include list
+## Salesforce: 168 engineering roles rejected
+  - Software Engineering LMTS | 2 Locations | title excluded: LMTS
+  - Software Engineering PMTS | 2 Locations | title excluded: PMTS
+  - Sr. Agentic Developer | 11 Locations | title not in include list
+  - Principal Software Engineer (PMTS), Research & Insights | 2 Locations | title excluded: Principal
+  - Software Engineering MTS | California - San Francisco | location
+  - Software Engineer: Customer Centric Engineering | California - San Francisco / California - Palo Alto / Washington - Seattle / Indiana - Indianapolis | location
+  - Lead Software Engineer - Platform Services | 6 Locations | title excluded: Lead
+  - Forward Deployed Engineer | Switzerland - Zurich | experience: asks 7+ yrs
+  - Client Solution Engineer, Data Foundation | United Kingdom - London | title excluded: Solution Engineer
+  - Systems Engineering Sr. Associate, Workday | 2 Locations | title not in include list
+  - Systems Engineer / Level 6 or Level 7, Workday | 2 Locations | title excluded: Level 6
+  - Senior Staff Software Engineer, Android | 3 Locations | title excluded: Staff
+  - Senior Account Solution Engineer – Cross-Industry | Italy - Milan | title excluded: Solution Engineer
+  - Principal Solution Engineer, Tableau - Regulated Industries | Illinois - Chicago | title excluded: Principal
+  - Account Solution Engineer - Higher Education | 5 Locations | title excluded: Solution Engineer
+  - Account Solution Engineer - Higher Education | 7 Locations | title excluded: Solution Engineer
+  - Senior Software Engineer - Backup & Recover | Israel - Tel Aviv | experience: asks 5+ yrs
+  - Sr Account Solution Engineer | Italy - Milan | title excluded: Solution Engineer
+  - Principal Software Security Engineer, (Identity and Authentication) | California - San Francisco | title excluded: Principal
+  - Systems Engineer (Level 6 or 7), Workday | 3 Locations | title excluded: Level 6
+  - Software Engineering SMTS | 2 Locations | title excluded: SMTS
+  - Software Engineering PMTS | California - San Francisco | title excluded: PMTS
+  - Network Engineer | Virginia - Mclean | title not in include list
+  - Lead Software Engineer, AI Labs (Product and Customer Facing) - Cleared | 4 Locations | title excluded: Lead
+  - Lead Forward Deployed Engineer, Italian Speaking | 2 Locations | title excluded: Lead
+  - Software Engineering PMTS (Apache, Kafka, Terraform) | India - Hyderabad | title excluded: PMTS
+  - Principal Solution Engineer | Brazil - Sao Paulo | title excluded: Principal
+  - Lead Forward Deployed Engineer - Polish Speaking | Poland - Warsaw | title excluded: Lead
+  - Software Engineering MTS- Public Cloud | Washington - Bellevue | location
+  - Pre-Sales Data and AI Architect - Solution Engineering (United States) | 10 Locations | title excluded: Sales
+  - Staff & Senior Staff Software Engineer, Data Platform - Slack | 4 Locations | title excluded: Staff
+  - Lead Software Engineer – Identity Platform Services | 6 Locations | title excluded: Lead
+  - Software Engineering LMTS, Workday | 4 Locations | title excluded: LMTS
+  - Principal Software Engineer, Infrastructure & Service Mesh | 2 Locations | title excluded: Principal
+  - Solution Engineer (Pre-Sales) - All Levels | 10 Locations | title excluded: Solution Engineer
+  - Slack Solution Engineer - Consumer Business Services | 14 Locations | title excluded: Solution Engineer
+  - Senior Software Engineer - Trusted Services | New York - New York | senior title, years not stated
+  - Senior Software Engineer, Data Ingestion | Georgia - Atlanta / Washington - Seattle / Washington - Bellevue / California - San Francisco | experience: asks 7+ yrs
+  - Senior/Staff Software Engineer, Data Infrastructure | 4 Locations | title excluded: Staff
+  - Analytics Specialist SE (Commercial FINS & Canada) - Lead Solution Engineer | California - San Francisco | title excluded: Lead
+  - Senior Forward Deployed Engineer - Finland | Finland - Espoo | location
+  - Commercial Graduate Rotation Program - Solution Engineer Path - German Speaking Markets | Ireland - Dublin | title excluded: Solution Engineer
+  - LMTS - Lead AI/ML Engineer (LLM Post-Training) | 2 Locations | title excluded: LMTS
+  - Senior Technical Support Engineer | California - San Francisco | title excluded: Support Engineer
+  - Software Engineering PMTS (NodeJs, Javascript, Distributed Systems) | India - Hyderabad | title excluded: PMTS
+  - Forward Deployed Engineer - Norway | Norway - Oslo | experience: asks 6+ yrs
+  - Principal Forward Deployed Engineer | Portugal - Lisbon | title excluded: Principal
+  - Lead Forward Deployed Engineer | Italy - Milan | title excluded: Lead
+  - Forward Deployed Engineer | Austria - Vienna | location
+  - Forward Deployed Engineer | Germany - Munich / Germany - Frankfurt / Germany - Berlin / Germany - Dusseldorf / Germany - Stuttgart | location
+  - Specialist Solution Engineer, Data & Analytics | 2 Locations | title excluded: Solution Engineer
+  - Senior Solution Engineer - Nonprofits | 8 Locations | title excluded: Solution Engineer
+  - Specialist Solution Engineer - Field Service & Service Cloud | United Kingdom - London | title excluded: Solution Engineer
+  - Systems Engineer - Workday HCM | 2 Locations | title not in include list
+  - SRE Systems Engineer (TS/SCI with Polygraph Clearance) | Virginia - Herndon | title excluded: SRE
+  - Systems Analyst ( Engineer)- Procure To Pay | 3 Locations | title not in include list
+  - Forward Deployed Engineer | Switzerland - Zurich | location
+  - Forward Deployed Engineer - Voice | Spain - Madrid | location
+  - Senior Software Engineer (Agentic AI and Machine Learning) | Netherlands - Amsterdam | title excluded: Machine Learning
+  - Director, Software Engineering | Netherlands - Amsterdam | title excluded: Director
+## Comcast: 51 engineering roles rejected
+  - Software Engineer 2 - FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 | location
+  - Lead Solutions Engineer- DSP - FreeWheel -  NYC | NY - New York, 1407 Broadway Floor 12 | title excluded: Lead
+  - Agentic/AI Software Engineer (Python, Java, C++, or GoLang) - Chicago, IL- ONSITE 2X Week- FreeWheel | IL - Chicago, 350 N. Orleans St 1300N | location
+  - C++ Sr. Software Engineer | NY - New York, 1407 Broadway Floor 12 | senior title, years not stated
+  - Development Engineer 2 | India - Chennai, Comcast India Engineering Cent | location
+  - Development Engineer 3 | India - Chennai, Comcast India Engineering Cent | location
+  - Engineer 3 - Software Development Engineering | India - Chennai, Comcast India Engineering Cent | location
+  - Sr. Manager, Network Engineering | 3 Locations | title excluded: Manager
+  - Site Reliability Engineer - Infrastructure - (Reston, VA Hybrid) FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 | title excluded: Site Reliability
+  - Senior Backend Engineer (Python) - New York - ONSITE 4X Week | NY - New York, 1407 Broadway Floor 12 | experience: asks 4+ yrs
+  - Site Reliability Engineer 2 - Freewheel | 2 Locations | title excluded: Site Reliability
+  - Software Engineer 3 - FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 | location
+  - Development Engineer 3 | India - Chennai, Comcast India Engineering Cent | experience: asks 5+ yrs
+  - Development Engineer 3 | India - Chennai, Comcast India Engineering Cent | location
+  - Development Engineer 3 | India - Chennai, Comcast India Engineering Cent | location
+  - Engineer 2 - DevOps | India - Chennai, Comcast India Engineering Cent | location
+  - Sr. C++ Backend Engineer - FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 / IL - Chicago, 350 N. Orleans St 1300N | senior title, years not stated
+  - Software Engineer 3 - FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 | location
+  - Lead Data Site Reliability Engineer (SRE) | Big Data, Kafka, Kubernetes, Cloud | FreeWheel | 3 Locations | title excluded: Lead
+  - C++ Software Engineer - 2 Days ONSITE - Reston, VA - FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 | experience: asks 5+ yrs
+  - Backend C++ Software Engineer - 2 Days ONSITE - Chicago, IL - FreeWheel | IL - Chicago, 350 N. Orleans St 1300N | experience: asks 5+ yrs
+  - Network Implementation Engineer (Remote) | Philippines - Virtual | title not in include list
+  - Engineering Manager - RDK Device OS Development | India - Chennai, Comcast India Engineering Cent | title excluded: Manager
+  - Software Engineer (C++, Python, GoLang, or Java) - Onsite 4 Days - Reston, VA – FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 | location
+  - C/C++ Systems Engineer | PA - Philadelphia, 1800 Arch St | title not in include list
+  - Backend C++ Software Engineer - 2 Days ONSITE - Reston, VA - FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 | experience: asks 5+ yrs
+  - Lead Software Engineer (AdTech and Distributed Systems) - Reston, VA- ONSITE 2X Weely- FreeWheel | 2 Locations | title excluded: Lead
+  - Manager, Software Engineering (AdTech - Distributed Systems) - 2 Days Onsite - Reston, VA - FreeWheel | 2 Locations | title excluded: Manager
+  - Product Manager, API & Developer Experience | NY - New York, 1407 Broadway Floor 12 | title excluded: Manager
+  - Sr. Software Engineer -2 Days ONSITE- Reston, VA - FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 | experience: asks 4+ yrs
+  - Senior Manager, Backend Software Engineering - Distributed Systems (Python)- Chicago, IL or Reston, VA- ONSITE 2X Week- FreeWheel | 2 Locations | title excluded: Manager
+  - Principal Software Engineer - New York, NY - FreeWheel | NY - New York, 1407 Broadway Floor 12 | title excluded: Principal
+  - Senior Network Automation Engineer – Software Development | PA - Philadelphia, 1800 Arch St | title not in include list
+  - Development Engineer 3 | India - Chennai, Comcast India Engineering Cent | location
+  - Machine Learning Engineer 2 - Freewheel | 2 Locations | title excluded: Machine Learning
+  - DNS Platform & DevOps Engineer | 3 Locations | title not in include list
+  - Principal Product Development Engineer | 3 Locations | title excluded: Principal
+  - Senior Optical Transport Network Engineer | 2 Locations | title not in include list
+  - Senior Embedded Software Engineer | 2 Locations | title excluded: Embedded
+  - Senior Optical Transport Network Engineer | 2 Locations | title not in include list
+  - Sr. Software Engineer - Cloud Security | PA - Philadelphia, 1701 John F Kennedy Blvd | experience: asks 7+ yrs
+  - Principal Engineer, Xfinity Mobile Systems & Software Architecture | PA - Philadelphia, 1800 Arch St | title excluded: Principal
+  - Python Engineer (Django) - Chicago - ONSITE 2X Week- FreeWheel | IL - Chicago, 350 N. Orleans St 1300N | title not in include list
+  - Principal Software Development Engineer | 2 Locations | title excluded: Principal
+  - Site Reliability Engineer, Data - FreeWheel | VA - Reston, 11951 Freedom Dr Ste 900 | title excluded: Site Reliability
+  - Sr. Programmatic Solutions Engineer (DSP) - FreeWheel - NYC | NY - New York, 1407 Broadway Floor 12 | title excluded: Solutions Engineer
+  - Software Engineer (GoLang) - 2 Days ONSITE - Chicago, IL - FreeWheel | IL - Chicago, 350 N. Orleans St 1300N | location
+  - Development Engineer 2 | India - Chennai, Comcast India Engineering Cent | location
+  - Quality Assurance Engineer (Eng 3) | PA - Philadelphia, 1800 Arch St | title not in include list
+  - Engineer 3, Cyber Security | India - Chennai, Comcast India Engineering Cent | experience: asks 6+ yrs
+  - Client Solutions Engineer - FreeWheel | Great Britain - London, 1 St Giles High St | title excluded: Solutions Engineer
 ## Insurify: 8 engineering roles rejected
   - IT Security Engineer | Cambridge, MA - Hybrid | title excluded: Security Engineer
   - Machine Learning Engineer | Sofia, Bulgaria - Hybrid | title excluded: Machine Learning
@@ -2996,15 +2970,9 @@
   - Software Engineer Intern - France, Paris | France, Paris | title excluded: Intern
   - Sr Data Platform Engineer | France, Remote; Spain, Remote; United Kingdom, Remote | experience: asks 5+ yrs
 ## ServiceNow: 0 engineering roles rejected
-## Synchrony: 5 engineering roles rejected
-  - AVP, Principal Software Engineer (L11) | Hyderabad IN | title excluded: Principal
-  - AVP - Cloud Database Automation Engineer | Hyderabad IN | title not in include list
-  - AVP, Web Engineer III - Apply and Buy Digital Apps (L10) | Hyderabad IN | location
-  - Web Engineer II - Apply & Buy Digital Apps (L09) | Central Region Engagement Hub IN | location
-  - VP, Staff Security Engineer, AI | 12 Locations | title excluded: VP
-## FactSet: 38 engineering roles rejected
+## FactSet: 37 engineering roles rejected
   - Senior Product Manager, Context Engineering Platform | 7 Locations | title excluded: Manager
-  - Senior Software Engineer | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3) | senior title, years not stated
+  - Senior Software Engineer | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3) | experience: asks 5+ yrs
   - Senior Software Engineer – Agentic AI & Python | Hyderabad, IND | experience: asks 5+ yrs
   - Google Workspace & Gemini Enterprise Engineer - Hybrid | São Paulo, BRA | title not in include list
   - AI Product Transformation Engineer | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3) | title not in include list
@@ -3014,7 +2982,6 @@
   - Senior Systems Engineer - Network Engineering (On-Call Rotation & Hybrid) | Norwalk, CT, USA | title not in include list
   - Lead Systems Engineer (CI/CD pipelines, infrastructure as code, PowerShell) - Hybrid & On-Call | São Paulo, BRA | title excluded: Lead
   - Software Engineer III - Python Full Stack Developer | Hyderabad, IND | location
-  - Site Reliability Engineer | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3) | title excluded: Site Reliability
   - Software Engineer II - Python Full Stack Developer | Hyderabad, IND | location
   - Compute Platform Ops Engineer | 2 Locations | title not in include list
   - Sr. Platform Engineer - Streaming/Messaging Systems | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3) / Hyderabad, IND | experience: asks 5+ yrs
@@ -3041,34 +3008,9 @@
   - Lead Software Engineer- Java Fullstack | Hyderabad, IND | title excluded: Lead
   - Disaster Recovery Engineer | São Paulo, BRA | title not in include list
   - Senior Software Engineer - Python Fullstack Engineer | India, Hyderabad, DVS, SEZ-1 – Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3) | location
-## Blackstone: 15 engineering roles rejected
-  - Senior Software Engineer | Bangalore | experience: asks 10+ yrs
-  - BXTI - VP - Software Engineer | Bangalore | title excluded: VP
-  - VP – Senior Software Engineer | Singapore | title excluded: VP
-  - Full-Stack Developer, VP – Investor Portal | Miami | title excluded: VP
-  - Software Engineer, AVP - Business Finance Technology | New Jersey | experience: asks 5+ yrs
-  - Software Engineer, VP - Business Finance Technology | New Jersey | title excluded: VP
-  - Front-office Senior Software Engineer, VP - Liquid Credit | New York 601 Lex | title excluded: VP
-  - Software Engineering, AVP - Legal and Compliance Technology | Miami | experience: asks 5+ yrs
-  - BXTI - VP - Software Engineer | Bangalore | title excluded: VP
-  - Software Engineering Manager, SVP - Finance and Operations Technology | Miami | title excluded: Manager
-  - Security Operations Engineer, AVP - Security Operations Engineering | Miami | title not in include list
-  - Blackstone Credit & Insurance - AI Engineer, Principal | San Francisco | title excluded: Principal
-  - Blackstone Credit & Insurance - AI Engineer, Principal | New York | title excluded: Principal
-  - BXTI, Site Reliability Engineer - Data, Cloud & Developer Experience | London | title excluded: Site Reliability
-  - BXTI - Senior Quant Developer, Quantitative Research and Development  - AVP | London | title excluded: Quantitative
 ## Qualcomm: 0 engineering roles rejected
 ## Ladder: 1 engineering roles rejected
   - Applications Security Engineer | United States - Remote | title excluded: Security Engineer
-## Northwestern Mutual: 8 engineering roles rejected
-  - Innovation Engineer, Technical Strategy | New York, NY Corporate | title not in include list
-  - Detection & Automation Engineer III | Milwaukee, WI Corporate | location
-  - Software Engineer II | Milwaukee, WI Corporate | location
-  - Software Engineer III | Milwaukee, WI Corporate | location
-  - Data Engineer | Franklin, WI Corporate | title not in include list
-  - Senior Software Engineer | Milwaukee, WI Corporate | senior title, years not stated
-  - Assistant Director, Software Engineering-Real Estate | Milwaukee, WI Corporate | title excluded: Director
-  - Software Engineer IV (Senior) | Milwaukee, WI Corporate | title excluded: IV
 ## Hudson River Trading: 37 engineering roles rejected
   - AI Research Engineer | London, United Kingdom; New York, NY, United States | title excluded: Research
   - Algo Developer | New York, NY, United States; Singapore | title not in include list
@@ -3363,41 +3305,6 @@
   - Head of Field Engineering | San Francisco Office | title excluded: Head of
   - Sales Solutions Engineer - Digital Native | Remote - US | title excluded: Sales
   - Senior Solutions Engineer - APAC | Remote - International | title excluded: Solutions Engineer
-## Organon: 1 engineering roles rejected
-  - Co-Op – Medical Device Engineer | USA - Pennsylvania - Plymouth Meeting | title excluded: Co-Op
-## GSK: 32 engineering roles rejected
-  - Senior Platform Engineer | Bengaluru Luxor North Tower | experience: asks 15+ yrs
-  - Senior Lead, Forward Deployed Engineer | Bengaluru Luxor North Tower | title excluded: Lead
-  - AI/ML Engineer, Responsible AI - Causal Deep Learning | London The Stanley Building | title excluded: ML
-  - AI/ML Engineer, Responsible AI - Biological Foundation Models | London The Stanley Building | title excluded: ML
-  - Staff, Forward Deployed Engineer | Bengaluru Luxor North Tower | title excluded: Staff
-  - Principal Engineer - Product Lead | Bengaluru Luxor North Tower | title excluded: Principal
-  - Director - MES, Engineering, EHS & Sustainability | India - Telangana - Hyderabad | title excluded: Director
-  - Associate Director - Product Owner, Engineering, EHS & Sustainability | India - Telangana - Hyderabad | title excluded: Director
-  - Staff, Full Stack Engineer | Bengaluru Luxor North Tower | title excluded: Staff
-  - Principal Data Engineer | Bengaluru Luxor North Tower | title excluded: Principal
-  - Principal PAT Engineer | Bengaluru Luxor North Tower | title excluded: Principal
-  - Director, Forward Deployed Engineer | UK – London – New Oxford Street | title excluded: Director
-  - Staff Solution Support Engineer | Bengaluru Luxor North Tower | title excluded: Staff
-  - Senior Principal - Platform Engineer Voice | Hyderabad Wework Krishe Emerald | title excluded: Principal
-  - Senior Director, Head of forward deployed AI engineering | UK – London – New Oxford Street | title excluded: Director
-  - Principal Engineer - Veeva Vault | Bengaluru Luxor North Tower | title excluded: Principal
-  - Senior Solution Support Engineer | Bengaluru Luxor North Tower | title excluded: Support Engineer
-  - Engineering Graduate Programme, Pakistan, 2027 | Pakistan - Sindh - Karachi | title not in include list
-  - Principal Full Stack Engineer - R&D Technology | Bengaluru Luxor North Tower | title excluded: Principal
-  - AI/ML Engineer - AI for Strategic Decision-Making | London The Stanley Building | title excluded: ML
-  - Polytechnic Internship - Value Stream Engineer, Singapore (March to August 2027) | Singapore - Tuas | title excluded: Internship
-  - Cloud & Hosting - Senior Product Owner - Modern Engineering | 2 Locations | title not in include list
-  - Senior Engineer, IAM Advanced Authentication | Durham Blackwell Street | senior title, years not stated
-  - AI/ML Engineer (Agentic Engineering) - AI for Portfolio Strategy | London The Stanley Building | title excluded: ML
-  - Site Forward Deployed Engineer | USA - Pennsylvania - King of Prussia / Marietta PA | experience: asks 6+ yrs
-  - MSAT Engineer Product Specialist Trainee (Attach and Train Programme) | Singapore - Tuas | title not in include list
-  - Engineering Multidiscipline Graduate Programme, Spain, 2027 | GSK Aranda de Duero, Burgos | title not in include list
-  - Engineering Multidiscipline Graduate Programme, Italy, 2027 | Italy - Rosia | title not in include list
-  - Engineering Multidiscipline Graduate Programme, Belgium, 2027 | Belgium-Wavre | title not in include list
-  - Value Stream Engineer Trainee (Attach and Train Programme) | Singapore - Tuas | title not in include list
-  - AIML Engineer, AI for Science | 3 Locations | title not in include list
-  - Data Information Model Developer | 4 Locations | title not in include list
 ## Bayer: 0 engineering roles rejected
 ## DTCC: 142 engineering roles rejected
   - Software Development Engineering in Test Associate | Dallas, TX, United States / Tampa, FL, United States | location
@@ -3460,19 +3367,18 @@
   - Application Support Engineering Associate | Dallas, TX, United States | title excluded: Support Engineer
   - Principal Systems Engineer | Dallas, TX, United States / Tampa, FL, United States | title excluded: Principal
   - Automation Test Engineer | Tampa, FL, United States / Dallas, TX, United States | title not in include list
-## JPMorganChase: 189 engineering roles rejected
+## JPMorganChase: 187 engineering roles rejected
+  - Lead Software Engineer- DBA, PostgreSQL | Hyderabad, Telangana, India | title excluded: Lead
+  - Software Engineer III - Java, React, Cloud | Hyderabad, Telangana, India | location
   - Software Engineer III - React Developer | Hyderabad, Telangana, India | location
-  - Software Engineer II - Python | Mumbai, Maharashtra, India | location
   - Lead Software Engineer | Plano, TX, United States | title excluded: Lead
   - Lead Software Engineer | Plano, TX, United States | title excluded: Lead
   - Software Engineer III - Automation | Plano, TX, United States | location
   - Sr Manager of Software Engineering | Palo Alto, CA, United States | title excluded: Manager
-  - Software Engineer II - Python Backend | Mumbai, Maharashtra, India | location
   - Software Engineer III (Java/React) | NY, United States | location
   - Lead Software Engineer (Databricks & AWS) | Dublin, Ireland | title excluded: Lead
   - Lead Software Engineer- Java Full stack | Mumbai, Maharashtra, India | title excluded: Lead
   - Lead Software Engineer Java , React , AWS | Mumbai, Maharashtra, India | title excluded: Lead
-  - Software Engineer III - Java, React, Cloud | Hyderabad, Telangana, India | location
   - Director of Software Engineering - Backend ( Java, AWS, AI) | Bengaluru, Karnataka, India | title excluded: Director
   - Software Engineer III - Java / AI / Spark / SRE | Chicago, IL, United States / Plano, TX, United States / Tampa, FL, United States | title excluded: SRE
   - Lead Software Engineer - Python/PySpark/Databricks/AWS | Wilmington, DE, United States | title excluded: Lead
@@ -3521,6 +3427,7 @@
   - Lead Infrastructure Engineer - Storage | Columbus, OH, United States / Plano, TX, United States / Jersey City, NJ, United States / Houston, TX, United States | title excluded: Lead
   - Infrastructure Engineer III | Plano, TX, United States / Columbus, OH, United States | title excluded: Infrastructure Engineer
   - Lead Software Engineer | Bengaluru, Karnataka, India | title excluded: Lead
+  - Lead Software Engineer | Plano, TX, United States / Columbus, OH, United States | title excluded: Lead
 ## Nokia: 214 engineering roles rejected
   - Staff Hardware Development Engineer - High Speed Board Design | India | title excluded: Staff
   - Staff Industrial Engineer | United States | title excluded: Staff
@@ -3542,12 +3449,10 @@
   - Mechanical Design Engineer II | Thailand / Malaysia | location
   - Engineer -Digitalization | India | location
   - Senior Software Development Engineer | Greece | location
-  - Senior Software Engineer | India | location
   - IP TEC Engineer | India | title not in include list
   - Staff PIC Test Development Engineer | United States | title excluded: Staff
   - Care Engineer | India | title not in include list
   - Care Engineer | India | title not in include list
-  - Senior Firmware Development Engineer | India | title excluded: Firmware
   - Software Engineer | India | location
   - Software Engineer | India | location
   - Software Engineer | India | location
@@ -3582,6 +3487,8 @@
   - Senior Software Developer/Equipment Automation - SECS/GEM | United States | senior title, years not stated
   - Staff Optical Engineer | United States | title excluded: Staff
   - Software Engineer | United States / Canada | location
+  - Hardware Design Engineer | United States | title excluded: Hardware
+  - Embedded C/C++ SW Developer Co-op/Intern | Canada | title excluded: Embedded
 ## Jefferies: 46 engineering roles rejected
   - AVP - Data Engineer - Treasury Technology | Pune, India | title not in include list
   - VP - Python Microservices Engineer - Equity Tech | Pune, India | title excluded: VP
@@ -3690,79 +3597,29 @@
   - Senior Process Integration Engineer | Sherman, TX, United States | location
   - Senior Process Engineer | Newark, DE, United States | title not in include list
   - Principal Photonics Engineer – Laser & III-V Integration | Fremont, CA, United States | title excluded: Principal
-## Broadridge: 39 engineering roles rejected
-  - Lead Software Engineer | Newark, NJ | title excluded: Lead
-  - Senior Software Engineer | Newark, NJ | experience: asks 4+ yrs
-  - Software Engineering Manager | Newark, NJ | title excluded: Manager
-  - Senior Software Engineer | Toronto, ON | experience: asks 7+ yrs
-  - Senior Director Software Engineer | Markham, ON | title excluded: Director
-  - Senior Software Engineer – Oracle Developer | Toronto, ON | senior title, years not stated
-  - Senior Software Engineer - Java-Oracle | Toronto, ON | senior title, years not stated
-  - Sr R&D Software Engineer | Dublin, IE | experience: asks 10+ yrs
-  - Senior Backend Software Engineer — Python & Java | Dublin, IE | experience: asks 5+ yrs
-  - Principal Full Stack Software Engineer (Hybrid) | Boston - 99 High Street | title excluded: Principal
-  - Lead Software Engineer - Python (Hybrid - Newark, NJ) | Newark, NJ | title excluded: Lead
-  - Implementation Engineer | Hyderabad-Hi-Tec City | title not in include list
-  - Senior Software Engineer (Hybrid - Newark, NJ or NYC) | Newark, NJ / Edgewood, NY | experience: asks 5+ yrs
-  - Sr Lead Software Engineer, Python (Hybrid - Newark, NJ) | Newark, NJ | title excluded: Lead
-  - AVP - Principal Engineer & Architect | 2 Locations | title excluded: Principal
-  - Sr Software Engineer (Hybrid - Newark, NJ, NYC or Edgewood, NY) | Newark, NJ / New York, NY | experience: asks 5+ yrs
-  - Director Software Engineer for BRCC Inbound Communication (Hybrid - Newark, NJ or NYC) | 3 Locations | title excluded: Director
-  - Sr. Lead Software Engineer  (Hybrid- Newark, NJ, Edgewood, LI, Coppell TX or NYC) | Edgewood, NY | title excluded: Lead
-  - Full Stack Developer (Python and React) | London - 12 Arthur Street | location
-  - Generative AI Developer | Bengaluru-EPIP Industrial Area | title not in include list
-  - Sr. Full-Stack Developer (Python & React/Angular) | Dublin, IE | experience: asks 5+ yrs
-  - Senior SQL / ETL Developer (Hybrid) | Newark, NJ | title not in include list
-  - Lead Full Stack Java Developer | Cluj-Napoca - 3rd Emile Zola Street | title excluded: Lead
-  - Sr Full Stack Java Developer | Cluj-Napoca - 3rd Emile Zola Street | experience: asks 5+ yrs
-  - Oracle Fusion Developer | 2 Locations | title not in include list
-  - Lead .Net Developer (Hybrid - Flexible Options) | 5 Locations | title excluded: Lead
-  - AI Security Engineer | Manila - 6805 Ayala Ave | title excluded: Security Engineer
-  - Senior Site Reliability Engineer (AWS) | Manila - 6805 Ayala Ave | title excluded: Site Reliability
-  - DevOps Engineer | Toronto, ON | title not in include list
-  - Vice President, Forward Deployed Engineering | New York, NY | title excluded: Vice President
-  - Senior Cloud, DevOps, Site Reliability Engineer (For Pooling) | Manila - 6805 Ayala Ave | title excluded: Site Reliability
-  - Senior Trading Applications Engineer | Manila - 6805 Ayala Ave | title not in include list
-  - Director of Engineering Integrated Platform | Platform Engineering, SRE & DevOps | 3 Locations | title excluded: Director
-  - Senior FIX Onboarding Engineer (ON-SITE) | 2 Locations | title not in include list
-  - AWS DevOps Engineer | London - 12 Arthur Street | title not in include list
-  - Virtualization Engineer | Cluj-Napoca - 3rd Emile Zola Street | title not in include list
-  - Cisco Unified Communications Engineer | 2 Locations | title not in include list
-  - Implementation Engineer | 2 Locations | title not in include list
-  - Open Shift Engineer | Hyderabad-Hi-Tec City | title not in include list
-## DraftKings: 9 engineering roles rejected
-  - Senior Lead Software Engineer, Backend | Remote - US | title excluded: Lead
-  - Senior Software Engineer, Backend | Boston, MA | experience: asks 4+ yrs
-  - Senior Machine Learning Engineer | Remote - US | title excluded: Machine Learning
-  - Senior Lead Site Reliability Engineer, Database | Remote - US | title excluded: Lead
-  - Lead Android Engineer | Remote - US | title excluded: Lead
-  - Senior Machine Learning Engineer, FinTech | Boston, MA | title excluded: Machine Learning
-  - Senior Data Science Engineering Manager, Marketing | Remote - US | title excluded: Data Scien
-  - Senior Software Engineer, Backend | Remote - Canada | location
-  - Senior Software Engineer, iOS | Remote - US | title excluded: iOS
 ## FanDuel: 37 engineering roles rejected
+  - Analytics Engineer | New York City | title not in include list
+  - Analytics Engineer | New York City | title not in include list
   - Analytics Engineer | Jersey City, New Jersey, United States | title not in include list
-  - Analytics Engineer | New York City | title not in include list
-  - Analytics Engineer | New York City | title not in include list
   - Data API Engineer | Edinburgh, Scotland, United Kingdom | location
+  - Data Engineer | Atlanta, Georgia, United States | title not in include list
+  - Data Engineer | Atlanta, Georgia, United States | title not in include list
   - Data Engineer | Edinburgh, Scotland, United Kingdom | title not in include list
-  - Data Engineer | Atlanta, Georgia, United States | title not in include list
-  - Data Engineer | Atlanta, Georgia, United States | title not in include list
   - Data Engineering Manager | Edinburgh / Hybrid | title excluded: Manager
   - Data Engineering Senior Manager | Edinburgh, Scotland, United Kingdom | title excluded: Manager
   - Data Platform Engineer | Edinburgh, Scotland, United Kingdom | location
-  - Infrastructure Engineering Director | Atlanta, Georgia, United States | title excluded: Infrastructure Engineer
   - Infrastructure Engineering Director | New York City | title excluded: Infrastructure Engineer
+  - Infrastructure Engineering Director | Atlanta, Georgia, United States | title excluded: Infrastructure Engineer
   - Quantitative Software Engineer | Jersey City, New Jersey, United States | title excluded: Quantitative
   - Senior Data Engineer | Atlanta, Georgia, United States | title not in include list
-  - Senior Platform Engineering Manager | New York City | title excluded: Manager
   - Senior Platform Engineering Manager | Atlanta, Georgia, United States | title excluded: Manager
+  - Senior Platform Engineering Manager | New York City | title excluded: Manager
   - Senior Security Engineer | New York City | title excluded: Security Engineer
   - Senior Site Reliability Engineer | New York City | title excluded: Site Reliability
   - Senior Site Reliability Engineer | Atlanta, Georgia, United States | title excluded: Site Reliability
-  - Senior Software Engineer | Edinburgh, Scotland, United Kingdom | senior title, years not stated
-  - Senior Software Engineer | New York City | senior title, years not stated
   - Senior Software Engineer | Jersey City, New Jersey, United States | experience: asks 5+ yrs
+  - Senior Software Engineer | New York City | senior title, years not stated
+  - Senior Software Engineer | Edinburgh, Scotland, United Kingdom | senior title, years not stated
   - Senior Software Engineer - Core Marketing Platforms | Edinburgh, Scotland, United Kingdom | senior title, years not stated
   - Senior Software Engineer, Front-End | Edinburgh, Scotland, United Kingdom | experience: asks 5+ yrs
   - Senior Staff Security Engineer | Atlanta, Georgia, United States | title excluded: Staff
@@ -3775,8 +3632,8 @@
   - Software Engineer - Salesforce Tester | Los Angeles, California, United States | title excluded: Tester
   - Staff Infrastructure Engineer | Atlanta, Georgia, United States | title excluded: Staff
   - Staff Infrastructure Engineer | New York City | title excluded: Staff
-  - Staff Machine Learning Engineer - Search | Atlanta | title excluded: Staff
   - Staff Machine Learning Engineer - Search | New York City | title excluded: Staff
+  - Staff Machine Learning Engineer - Search | Atlanta | title excluded: Staff
   - Staff Software Engineer- Native | New York City | title excluded: Staff
 ## Nourish: 13 engineering roles rejected
   - Analytics Engineering Lead | New York, NY | title excluded: Lead
@@ -3915,6 +3772,67 @@
   - Staff Software Engineer, Marketplace Insurance | New York, NY | title excluded: Staff
   - Staff Software Engineer, Provider Engagement | New York, NY; Silicon Valley, CA | title excluded: Staff
   - Staff Software Engineer, Spend Management | New York, NY | title excluded: Staff
+## Capital One: 229 engineering roles rejected
+  - Sr. Manager, Full-stack Engineer (PL) | 2 Locations | title excluded: Manager
+  - Staff Software Engineer - Capital One Travel Tech - Full-stack | Toronto, ON | title excluded: Staff
+  - Full Stack Engineer 4 (Full Stack Engineer 4 (Angular, React, AI tools) | Richmond, VA | location
+  - Full-stack Engineer 4 | McLean, VA / Richmond, VA / Chicago, IL | location
+  - Director, Full- Stack Engineering (Security) | 3 Locations | title excluded: Director
+  - Full Stack Engineer 4 | Richmond, VA | location
+  - Integration Engineer 4 | Richmond, VA / McLean, VA / Chicago, IL | location
+  - Full-stack Engineer 5 (Go, AWS) | McLean, VA / Richmond, VA | location
+  - Full-stack Engineer 4 | Richmond, VA / McLean, VA | location
+  - Full Stack Engineer 4 | McLean, VA | location
+  - Data Engineer 4, Auto Data Platforms | Plano, TX | title not in include list
+  - Machine Learning Engineer 5, Senior Manager - Intelligent Foundations and Experiences (IFX) | 2 Locations | title excluded: Machine Learning
+  - Data Engineer 4 (Manager, IC) | Richmond, VA | title excluded: Manager
+  - Full-stack Engineer 5, Marketing and Messaging | Plano, TX | location
+  - Full Stack Engineer 5, Debit (Global Payment Network) | Riverwoods, IL / Plano, TX / McLean, VA | location
+  - Full-stack Engineer 4 | Plano, TX | location
+  - Senior Software Development Engineer | London, Eng | senior title, years not stated
+  - Full Stack Engineer 4 (AWS, Java, Python, Go) | Richmond, VA / McLean, VA | location
+  - Staff Software Engineer | Toronto, ON | title excluded: Staff
+  - Full-stack Engineer 4 (React, TypeScript, AWS) | McLean, VA | location
+  - Full-stack Software Engineer 5, Data Insights Platform (Global Payment Network) | Plano, TX / McLean, VA | location
+  - Senior Manager, Full-stack Engineer (Enterprise Platforms Technology) | McLean, VA | title excluded: Manager
+  - Full-stack Engineer 5 | McLean, VA | location
+  - Full Stack Engineer 4 (Global Payment Network) | Riverwoods, IL / McLean, VA / Chicago, IL | location
+  - Senior Manager, Product Management - Developer Experience, AI Coding Tools & Developer Research | 7 Locations | title excluded: Manager
+  - Full Stack Engineer 4 (Java, Python, AWS) | McLean, VA / Richmond, VA | location
+  - Security Engineer 4 - Akamai | 3 Locations | title excluded: Security Engineer
+  - Full-stack Engineer 4 | McLean, VA | location
+  - Network Engineer 5 | 2 Locations | title not in include list
+  - Staff Software Engineer - Back End | London, Eng | title excluded: Staff
+  - Lead Android Engineer | London, Eng | title excluded: Lead
+  - Lead Android Engineer | Nottingham,  Eng | title excluded: Lead
+  - Lead Software Development Engineer | London, Eng | title excluded: Lead
+  - Full-stack Engineer 4 (Manager, IC) (Java, Python, AWS) (Enterprise Platforms Technology) | 2 Locations | title excluded: Manager
+  - Full-Stack Engineer 4 | Plano, TX | location
+  - Full-stack Engineer 4 | McLean, VA / Plano, TX | location
+  - Manager, Product Manager, Audit Insights & Innovation, AI and Data Engineering | 2 Locations | title excluded: Manager
+  - Full-stack Engineer 4 (Manager, IC) | McLean, VA | title excluded: Manager
+  - Software Engineer - Full Stack | Mexico City, Mexico | location
+  - Machine Learning Engineer 4 (Manager, IC) | 5 Locations | title excluded: Machine Learning
+  - Front-end Engineer 4 (Manager, IC) | 5 Locations | title excluded: Manager
+  - Full-stack Engineer 4 (Java, Python, AWS) | Plano, TX / McLean, VA | location
+  - Staff Software Engineer - Capital One Travel Tech - Full-stack | Toronto, ON | title excluded: Staff
+  - Full-stack Engineer 4 | Richmond, VA / McLean, VA | location
+  - Network Engineer 4 - CORE Technologies - (AWS, Azure, Terraform, Ansible) | 2 Locations | title not in include list
+  - Full-stack Engineer 4 | Wilmington, DE | location
+  - Full-stack Engineer 4 | McLean, VA / Plano, TX / Richmond, VA | location
+  - Senior Software Engineer (Back-End) | Mexico City, Mexico | location
+  - Senior Software Engineer - Full Stack | Mexico City, Mexico | location
+  - Full-stack Engineer 4 (Java, Python, AWS) | Plano, TX | location
+  - Full-stack Engineer 4 (Java, Python, AWS) | Plano, TX | location
+  - Full-stack Engineer 4 (Backend)(Global Payment Network) | Riverwoods, IL | location
+  - Full-stack Engineer 5 | Richmond, VA / McLean, VA / Wilmington, DE | location
+  - Mobile Engineer 4 - Enterprise Technology - (Android, Kotlin) | McLean, VA | title excluded: Mobile
+  - Senior Manager, Full-stack Engineer (PL) (FINCORE) | McLean, VA | title excluded: Manager
+  - Full-stack Engineer 4 (Manager, IC) (FINCORE) | McLean, VA | title excluded: Manager
+  - Full-stack Engineer 4 | McLean, VA | location
+  - Full-Stack Engineer 4 (Java, Python, SRE, AWS, AI) (Cloud Operations Resilience Engineering) | 3 Locations | title excluded: SRE
+  - Full-stack Engineer 5 (Senior Manager, IC) (FINCORE) | McLean, VA | title excluded: Manager
+  - Full-Stack Engineer 5 (Java, Python, SRE, AWS, AI) (Cloud Operations Resilience Engineering) | 6 Locations | title excluded: SRE
 ## Ramp: 25 engineering roles rejected
   - Software Engineer, Android | New York, NY (HQ) / Remote (Canada) / San Francisco, CA / Remote (US) | title excluded: Android
   - Software Engineer, iOS | New York, NY (HQ) / Remote (Canada) / San Francisco, CA / Remote (US) | title excluded: iOS
@@ -4012,12 +3930,11 @@
   - Staff Software Engineer, Backend (Communications Platform) | New York City | title excluded: Staff
   - Staff Software Engineer, Domains | Aveiro | title excluded: Staff
   - Staff Software Engineer, Revenue Systems | New York City; Remote | title excluded: Staff
-## Figma: 30 engineering roles rejected
+## Figma: 29 engineering roles rejected
   - AI Engineer, Internal Tools | San Francisco, CA • New York, NY • United States | experience: asks 5+ yrs
   - Data Engineer Intern (2027) | San Francisco, CA • New York, NY | title excluded: Intern
   - Data & Integration Engineer, Business Systems | San Francisco, CA • New York, NY • United States | experience: asks 5+ yrs
   - Developer Advocate, Payload | San Francisco, CA • New York, NY • United States | title not in include list
-  - Director, People Partners - Product, Design & Engineering | San Francisco, CA; San Francisco, CA • United States | title excluded: Director
   - Executive Assistant, Engineering | San Francisco, CA • New York, NY • United States | title not in include list
   - Field Engineer | San Francisco, CA • New York, NY • United States | title not in include list
   - Manager, Recruiting - Engineering | San Francisco, CA • New York, NY • United States | title excluded: Manager
