@@ -8,6 +8,7 @@
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
+  ! Disney: HTTP 429
   ! Comcast: HTTP 429
   ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
@@ -36,6 +37,7 @@
   ! Red Hat: HTTP 429
   ! Hewlett Packard Enterprise: HTTP 429
   ! Thomson Reuters: HTTP 429
+  ! Organon: HTTP 429
   ! GSK: HTTP 429
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
@@ -57,7 +59,7 @@ Datadog               392 open,   0 match
 MongoDB               432 open,   5 match
 Affirm                226 open,  13 match
 Spotify               110 open,   2 match
-Toast                 293 open,   2 match
+Toast                 294 open,   2 match
 Alloy                  32 open,   0 match
 Clay                   62 open,   4 match
 Paxos                  25 open,   0 match
@@ -123,13 +125,12 @@ Anyscale               24 open,   0 match
 Deepgram               39 open,   2 match
 Anthropic             667 open,   7 match
 OpenAI                884 open,  71 match
-Databricks            847 open,   1 match
+Databricks            846 open,   1 match
 Upstart                74 open,   7 match
 Hippo                  17 open,   0 match
 Zapier                  6 open,   0 match
 Greenhouse Software    18 open,   0 match
 Salesforce            395 open,   0 match
-Disney                  4 open,   0 match
 Insurify               18 open,   0 match
 Wiz                    96 open,   0 match
 Huntress               49 open,   0 match
@@ -174,11 +175,10 @@ Watershed              44 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             23 open,   0 match
 Semgrep                14 open,   0 match
-Organon                 1 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  336 open,   4 match
-JPMorganChase         515 open,  11 match
-Nokia                 382 open,   0 match
+JPMorganChase         516 open,  11 match
+Nokia                 381 open,   0 match
 Jefferies             151 open,   2 match
 Jefferies             194 open,   0 match
 FanDuel               108 open,   0 match
@@ -193,7 +193,7 @@ Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 65 open,   0 match
-Capital One           366 open,  37 match
+Capital One           365 open,  38 match
 Ramp                  185 open,  17 match
 Stripe                750 open,   7 match
 Squarespace            21 open,   0 match
