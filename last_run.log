@@ -9,7 +9,6 @@
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
-  ! Comcast: HTTP 429
   ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
@@ -75,7 +74,7 @@ Supabase               83 open,   9 match
 PostHog                10 open,   0 match
 Cribl                  73 open,   0 match
 LaunchDarkly           36 open,   0 match
-Ethos                  70 open,   0 match
+Ethos                  71 open,   0 match
 Openly                  7 open,   0 match
 At-Bay                 21 open,   0 match
 Wealthfront            17 open,   2 match
@@ -97,7 +96,7 @@ Twilio                103 open,   3 match
 Asana                 111 open,   0 match
 Dropbox                78 open,   0 match
 Reddit                171 open,   7 match
-Elastic               364 open,   0 match
+Elastic               366 open,   0 match
 Lyft                  147 open,   0 match
 Roblox                257 open,   0 match
 LangChain             103 open,   6 match
@@ -131,6 +130,7 @@ Hippo                  17 open,   0 match
 Zapier                  6 open,   0 match
 Greenhouse Software    18 open,   0 match
 Salesforce            395 open,   0 match
+Comcast                65 open,   5 match
 Insurify               18 open,   0 match
 Wiz                    96 open,   0 match
 Huntress               49 open,   0 match
@@ -155,7 +155,7 @@ Gong                   76 open,   0 match
 DRW                   148 open,   3 match
 Dataiku                17 open,   0 match
 ServiceNow              0 open,   0 match
-FactSet                62 open,   0 match
+FactSet                63 open,   0 match
 Qualcomm                0 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   86 open,   7 match
