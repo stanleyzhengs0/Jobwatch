@@ -27,8 +27,6 @@
   ! Novartis: HTTP 429
   ! BD (Becton Dickinson): HTTP 429
   ! Booz Allen Hamilton: HTTP 429
-  ! Markel: HTTP 429
-  ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
@@ -64,7 +62,7 @@ Clay                   62 open,   4 match
 Paxos                  25 open,   0 match
 iCapital              224 open,   0 match
 Bluevine                6 open,   0 match
-Addepar               115 open,   5 match
+Addepar               116 open,   5 match
 Persona                 9 open,   0 match
 Pinecone                9 open,   1 match
 Hex                    45 open,   4 match
@@ -91,7 +89,7 @@ Grafana Labs          137 open,   0 match
 Airtable                9 open,   0 match
 Hinge Health           76 open,   9 match
 Airbnb                191 open,   0 match
-Samsara               291 open,   4 match
+Samsara               297 open,   4 match
 Twilio                103 open,   3 match
 Asana                 111 open,   0 match
 Dropbox                78 open,   0 match
@@ -124,7 +122,7 @@ Anyscale               24 open,   0 match
 Deepgram               39 open,   2 match
 Anthropic             667 open,   7 match
 OpenAI                884 open,  71 match
-Databricks            846 open,   1 match
+Databricks            845 open,   1 match
 Upstart                74 open,   7 match
 Hippo                  17 open,   0 match
 Zapier                  6 open,   0 match
@@ -139,7 +137,7 @@ The Trade Desk        143 open,   1 match
 Moloco                 52 open,   0 match
 EliseAI               112 open,   4 match
 Hightouch              86 open,   8 match
-Celonis               234 open,   1 match
+Celonis               236 open,   1 match
 Box                   144 open,   0 match
 The New York Times    118 open,   1 match
 Hudl                   36 open,   0 match
@@ -151,12 +149,14 @@ Point72               206 open,   2 match
 Jump Trading           80 open,   0 match
 Fora Travel            22 open,   0 match
 Render                 39 open,   4 match
-Gong                   76 open,   0 match
+Gong                   77 open,   0 match
 DRW                   148 open,   3 match
 Dataiku                17 open,   0 match
 ServiceNow              0 open,   0 match
-FactSet                63 open,   0 match
+FactSet                62 open,   0 match
 Qualcomm                0 open,   0 match
+Markel                118 open,   0 match
+Tokio Marine North America Services    4 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   86 open,   7 match
 Tower Research Capital   90 open,   5 match
@@ -177,7 +177,7 @@ Astronomer             23 open,   0 match
 Semgrep                14 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  336 open,   4 match
-JPMorganChase         516 open,  11 match
+JPMorganChase         515 open,  11 match
 Nokia                 381 open,   0 match
 Jefferies             151 open,   2 match
 Jefferies             194 open,   0 match
