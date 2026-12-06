@@ -11,7 +11,6 @@
   ! Disney: HTTP 429
   ! Comcast: HTTP 429
   ! Nasdaq: HTTP 429
-  ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
   ! Arch Capital Group: HTTP 429
@@ -21,14 +20,13 @@
   ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Synchrony: HTTP 429
   ! CME Group: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
   ! BD (Becton Dickinson): HTTP 429
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
-  ! Tokio Marine North America Services: HTTP 429
-  ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
@@ -46,18 +44,17 @@
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
   ! Etsy: HTTP 429
-  ! Prudential: HTTP 429
 Hebbia                 22 open,   1 match
 Mercury                67 open,   4 match
 Plaid                 140 open,   4 match
 Glean                 116 open,   2 match
 Duolingo               58 open,   0 match
-Braze                 389 open,   1 match
+Braze                 388 open,   1 match
 Datadog               392 open,   0 match
 MongoDB               432 open,   5 match
 Affirm                226 open,  13 match
 Spotify               110 open,   2 match
-Toast                 293 open,   2 match
+Toast                 292 open,   2 match
 Alloy                  32 open,   0 match
 Clay                   62 open,   4 match
 Paxos                  25 open,   0 match
@@ -80,17 +77,17 @@ Wealthfront            17 open,   2 match
 Brex                  260 open,   3 match
 Chime                  77 open,   3 match
 Perplexity            143 open,  19 match
-Sierra                203 open,  10 match
+Sierra                201 open,  10 match
 ElevenLabs             95 open,   3 match
 Notion                177 open,   7 match
 Replit                 38 open,   1 match
-Harvey                366 open,   2 match
+Harvey                368 open,   2 match
 Vercel                 81 open,   4 match
 Grafana Labs          137 open,   0 match
 Airtable                9 open,   0 match
 Hinge Health           76 open,   9 match
 Airbnb                191 open,   0 match
-Samsara               298 open,   4 match
+Samsara               299 open,   4 match
 Twilio                103 open,   3 match
 Asana                 111 open,   0 match
 Dropbox                78 open,   0 match
@@ -111,7 +108,7 @@ Together AI            82 open,   0 match
 Cognition             127 open,   6 match
 Decagon                90 open,   2 match
 Suno                   49 open,   0 match
-Exa                    78 open,   1 match
+Exa                    79 open,   1 match
 Column                 23 open,   0 match
 Faire                  73 open,   0 match
 Tailscale              90 open,   5 match
@@ -121,7 +118,7 @@ Ironclad               22 open,   0 match
 Cresta                 68 open,   1 match
 Anyscale               24 open,   0 match
 Deepgram               39 open,   2 match
-Anthropic             667 open,   7 match
+Anthropic             666 open,   7 match
 OpenAI                884 open,  71 match
 Databricks            845 open,   1 match
 Upstart                74 open,   7 match
@@ -129,6 +126,7 @@ Hippo                  17 open,   0 match
 Zapier                  6 open,   0 match
 Greenhouse Software    18 open,   0 match
 Salesforce            395 open,   0 match
+Zoetis                 14 open,   0 match
 Insurify               18 open,   0 match
 Wiz                    96 open,   0 match
 Huntress               49 open,   0 match
@@ -153,10 +151,11 @@ Gong                   77 open,   0 match
 DRW                   148 open,   3 match
 Dataiku                17 open,   0 match
 ServiceNow              0 open,   0 match
-Synchrony              20 open,   0 match
 FactSet                61 open,   0 match
-Blackstone             25 open,   5 match
+Blackstone             25 open,   4 match
 Qualcomm                0 open,   0 match
+Tokio Marine North America Services    4 open,   0 match
+Philadelphia Insurance Companies    0 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   86 open,   7 match
 Tower Research Capital   90 open,   5 match
@@ -177,13 +176,13 @@ Astronomer             23 open,   0 match
 Semgrep                14 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  336 open,   4 match
-JPMorganChase         516 open,  11 match
+JPMorganChase         515 open,  11 match
 Nokia                 382 open,   0 match
 Jefferies             151 open,   2 match
 Jefferies             194 open,   0 match
 FanDuel               108 open,   0 match
 Nourish                82 open,   2 match
-Rho                    49 open,   0 match
+Rho                    48 open,   0 match
 Middesk                18 open,   3 match
 Highnote                6 open,   0 match
 Kong                  120 open,   1 match
@@ -194,12 +193,11 @@ LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 65 open,   0 match
 Capital One           364 open,  38 match
+Prudential             30 open,   0 match
 Ramp                  185 open,  17 match
 Stripe                750 open,   7 match
 Squarespace            21 open,   0 match
 Figma                 132 open,   5 match
 Pinterest             145 open,   2 match
 
-1 new match(es)
-  + [large] Blackstone: Software Engineer, AVP - Business Finance Technology | New Jersey | posting date unknown
-    https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-Jersey/Business-Finance-Technology-Product-Manager--AVP---Corporate-and-Finance-Technology_43892-1
+0 new match(es)
