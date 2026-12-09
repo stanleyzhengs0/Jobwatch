@@ -103,7 +103,7 @@ non_us_markers = [
 ]
 
 # Place names that contain a local keyword but aren't commutable (e.g. "Rochester, New York").
-locations_exclude = ['rochester', 'buffalo', 'syracuse', 'albany', 'ithaca', 'binghamton', 'utica',
+locations_exclude = ['newark, de', 'delaware', 'rochester', 'buffalo', 'syracuse', 'albany', 'ithaca', 'binghamton', 'utica',
   'schenectady', 'poughkeepsie', 'pittsburgh', 'harrisburg', 'allentown']
 
 # --------------------------------------------------------------------------- companies
