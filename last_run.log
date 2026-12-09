@@ -23,7 +23,6 @@
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synchrony: HTTP 429
-  ! CME Group: HTTP 429
   ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
@@ -38,11 +37,10 @@
   ! Red Hat: HTTP 429
   ! Hewlett Packard Enterprise: HTTP 429
   ! Thomson Reuters: HTTP 429
-  ! Organon: HTTP 429
   ! GSK: HTTP 429
+  ! JPMorganChase: HTTP 302
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
-  ! DraftKings: HTTP 429
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
@@ -52,19 +50,19 @@
   ! Prudential: HTTP 429
 Hebbia                 21 open,   1 match
 Mercury                64 open,   4 match
-Plaid                 142 open,   4 match
-Glean                 116 open,   2 match
+Plaid                 139 open,   4 match
+Glean                 115 open,   2 match
 Duolingo               62 open,   0 match
-Braze                 374 open,   1 match
-Datadog               395 open,   0 match
-MongoDB               434 open,   5 match
-Affirm                227 open,  13 match
-Spotify               104 open,   1 match
+Braze                 382 open,   1 match
+Datadog               396 open,   0 match
+MongoDB               435 open,   5 match
+Affirm                224 open,  12 match
+Spotify                34 open,   0 match
 Toast                 274 open,   1 match
 Alloy                  31 open,   0 match
 Clay                   61 open,   4 match
 Paxos                  25 open,   0 match
-iCapital              227 open,   0 match
+iCapital              228 open,   0 match
 Bluevine                6 open,   0 match
 Addepar               116 open,   5 match
 Persona                 9 open,   0 match
@@ -72,31 +70,31 @@ Pinecone                9 open,   1 match
 Hex                    46 open,   4 match
 Linear                 31 open,   1 match
 Temporal               98 open,   4 match
-Supabase               81 open,   9 match
+Supabase               79 open,   9 match
 PostHog                11 open,   0 match
 LaunchDarkly           35 open,   0 match
 Ethos                  70 open,   0 match
-Openly                  7 open,   0 match
+Openly                  9 open,   0 match
 At-Bay                 21 open,   0 match
-Wealthfront            17 open,   2 match
-Brex                  261 open,   3 match
-Chime                  77 open,   3 match
-Perplexity            145 open,  20 match
-Sierra                199 open,  10 match
-ElevenLabs             91 open,   3 match
-Notion                174 open,   8 match
+Wealthfront            16 open,   2 match
+Brex                  264 open,   3 match
+Chime                  78 open,   3 match
+Perplexity            146 open,  20 match
+Sierra                200 open,  10 match
+ElevenLabs             86 open,   3 match
+Notion                172 open,   8 match
 Replit                 37 open,   1 match
-Harvey                352 open,   2 match
-Vercel                 83 open,   4 match
-Grafana Labs          119 open,   0 match
+Harvey                349 open,   2 match
+Vercel                 81 open,   4 match
+Grafana Labs          121 open,   0 match
 Airtable                9 open,   0 match
-Hinge Health           75 open,  10 match
-Airbnb                186 open,   0 match
-Samsara               307 open,   4 match
-Twilio                 98 open,   2 match
-Asana                 106 open,   0 match
+Hinge Health           73 open,  10 match
+Airbnb                184 open,   0 match
+Samsara               308 open,   4 match
+Twilio                 99 open,   2 match
+Asana                 105 open,   0 match
 Dropbox                83 open,   0 match
-Reddit                180 open,   7 match
+Reddit                175 open,   7 match
 Elastic               364 open,   0 match
 Lyft                  140 open,   0 match
 Roblox                259 open,   0 match
@@ -109,39 +107,39 @@ Kalshi                 28 open,   4 match
 Public.com              7 open,   0 match
 Baseten               114 open,  27 match
 Fireworks AI          104 open,   8 match
-Together AI            87 open,   0 match
-Cognition             126 open,   6 match
+Together AI            86 open,   0 match
+Cognition             129 open,   6 match
 Decagon                90 open,   2 match
 Suno                   51 open,   0 match
-Exa                    79 open,   2 match
+Exa                    75 open,   1 match
 Column                 25 open,   0 match
-Faire                  78 open,   0 match
+Faire                  80 open,   0 match
 Tailscale              89 open,   5 match
-Chainguard            102 open,   1 match
+Chainguard            102 open,   2 match
 WorkOS                 26 open,   0 match
-Ironclad               22 open,   0 match
+Ironclad               21 open,   0 match
 Cresta                 67 open,   1 match
 Anyscale               24 open,   0 match
 Deepgram               38 open,   2 match
-Anthropic             674 open,   9 match
-OpenAI                883 open,  71 match
-Databricks            822 open,   0 match
+Anthropic             681 open,  10 match
+OpenAI                881 open,  70 match
+Databricks            819 open,   0 match
 Upstart                75 open,   7 match
 Hippo                  17 open,   0 match
 Zapier                  6 open,   0 match
 Greenhouse Software    14 open,   0 match
-Salesforce            399 open,   0 match
+Salesforce            396 open,   0 match
 Insurify               18 open,   0 match
-Wiz                    91 open,   0 match
-Huntress               48 open,   0 match
+Wiz                    87 open,   0 match
+Huntress               47 open,   0 match
 DuckDuckGo              8 open,   0 match
-The Trade Desk        145 open,   1 match
+The Trade Desk        144 open,   1 match
 Moloco                 49 open,   0 match
 EliseAI               117 open,   4 match
 Hightouch              85 open,   8 match
-Celonis               243 open,   1 match
-Box                   141 open,   0 match
-The New York Times    123 open,   1 match
+Celonis               244 open,   1 match
+Box                   137 open,   0 match
+The New York Times    122 open,   1 match
 Hudl                   36 open,   0 match
 Everlaw                40 open,   0 match
 Grow Therapy           26 open,   0 match
@@ -156,6 +154,7 @@ DRW                   146 open,   3 match
 Dataiku                22 open,   0 match
 ServiceNow              0 open,   0 match
 FactSet                63 open,   0 match
+CME Group              21 open,   0 match
 Qualcomm                0 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   84 open,   7 match
@@ -167,47 +166,48 @@ Five Rings             22 open,   0 match
 Squarepoint Capital    86 open,   0 match
 Engineers Gate          9 open,   0 match
 Graham Capital Management   12 open,   1 match
-Arcesium               41 open,   1 match
+Arcesium               40 open,   1 match
 Monarch Money           5 open,   0 match
-Discord                31 open,   0 match
+Discord                29 open,   0 match
 Sentry                 39 open,   1 match
-Watershed              45 open,   1 match
+Watershed              44 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             22 open,   0 match
 Semgrep                14 open,   0 match
+Organon                 0 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  336 open,   5 match
-JPMorganChase         507 open,  11 match
-Nokia                 384 open,   0 match
-Jefferies             150 open,   1 match
-Jefferies             195 open,   0 match
-FanDuel               111 open,   0 match
+Nokia                 383 open,   0 match
+Jefferies             149 open,   1 match
+Jefferies             196 open,   0 match
+DraftKings             11 open,   0 match
+FanDuel               110 open,   0 match
 Nourish                84 open,   2 match
 Rho                    46 open,   0 match
-Middesk                18 open,   3 match
+Middesk                17 open,   2 match
 Highnote                9 open,   0 match
 Kong                  121 open,   1 match
 Stytch                  0 open,   0 match
-Harness                63 open,   1 match
+Harness                62 open,   1 match
 Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
-Zocdoc                 64 open,   0 match
-Capital One           363 open,  39 match
-Ramp                  184 open,  17 match
-Stripe                737 open,   7 match
+Zocdoc                 62 open,   0 match
+Capital One           361 open,  45 match
+Ramp                  187 open,  17 match
+Stripe                738 open,   7 match
 Squarespace            22 open,   0 match
-Figma                 139 open,   5 match
-Pinterest             140 open,   3 match
+Figma                 143 open,   5 match
+Pinterest             137 open,   3 match
 
 5 new match(es)
-  + [startup] Exa: Internal Platform Engineer | fit 9 | San Francisco / New York | $180K–$350K | asks 4+ yrs | posted 5h ago
-    https://jobs.ashbyhq.com/exa/eb9377c8-d553-4cc1-9964-a96e36012c30
-  + [large] Pinterest: Sr. Software Engineer, Big Data, tvScientific | fit 8 | San Francisco, CA, US; Remote, US | $183K–$320K | asks 3+ yrs (stretch: senior title) | posted <1h ago
-    https://www.pinterestcareers.com/jobs/?gh_jid=8402429
-  + [large] Capital One: Full-Stack Engineer 5 (Risk Tech) | fit 14 | McLean, VA / Cambridge, MA / Richmond, VA / New York, NY | $230K–$262K | asks 1+ yrs | posted 20h ago
-    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-5--Risk-Tech-_R1007080-1
-  + [large] Capital One: Full Stack Engineer 4 (Python, React, Networking) | fit 19 | McLean, VA / Richmond, VA / San Francisco,  CA / Plano, TX / New York, NY | $179K–$205K | asks 1+ yrs | posted 20h ago
-    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--React--Networking-_R1003849-1
-  + [large] JPMorganChase: Software Engineer III (Full Stack) | fit 19 | Jersey City, NJ, United States | asks 3+ yrs | posted 20h ago
-    https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809736
+  + [growth] Chainguard: Software Engineer, Sustaining (Temp Employee) | fit 9 | United States - Remote | asks 2+ yrs | posted 7h ago
+    https://job-boards.greenhouse.io/chainguard/jobs/4733975006
+  + [large] Capital One: Full-Stack Engineer 5 (Java, Python, Docker, AI) (Enterprise Platforms Technology) | fit 16 | New York, NY | $251K–$286K | asks 1+ yrs | posted 29h ago
+    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-5--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001646-1
+  + [large] Capital One: Full-stack Engineer 4 (Java, Python, Docker, AI) (Enterprise Platforms Technology) | fit 19 | New York, NY | $215K–$246K | asks 1+ yrs | posted 29h ago
+    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001749-1
+  + [large] Capital One: Full-Stack Engineer 4 (Risk Tech) | fit 17 | McLean, VA / Cambridge, MA / Richmond, VA / New York, NY | $197K–$225K | asks 1+ yrs | posted 29h ago
+    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Risk-Tech-_R1007121-1
+  + [large] Capital One: Full-stack Engineer 4 (Risk Tech) | fit 17 | McLean, VA / New York, NY / Cambridge, MA | $197K–$225K | asks 1+ yrs | posted 29h ago
+    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Risk-Tech-_R1007248-1
