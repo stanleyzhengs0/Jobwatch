@@ -1,10 +1,58 @@
+  ! Cribl: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Apollo.io: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Mastercard: HTTP 429
+  ! NVIDIA: HTTP 429
+  ! Johnson & Johnson: HTTP 429
+  ! Merck: HTTP 429
+  ! Bank of America: HTTP 429
+  ! Fidelity Investments: HTTP 429
+  ! S&P Global: HTTP 429
+  ! Disney: HTTP 429
+  ! Comcast: HTTP 429
+  ! Nasdaq: HTTP 429
+  ! Zoetis: HTTP 429
+  ! Marsh McLennan: HTTP 429
+  ! Guidewire: HTTP 429
+  ! Nationwide: HTTP 429
+  ! CrowdStrike: HTTP 429
+  ! Motorola Solutions: HTTP 429
+  ! Autodesk: HTTP 429
+  ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Synchrony: HTTP 429
+  ! CME Group: HTTP 429
+  ! Blackstone: HTTP 429
+  ! Sanofi: HTTP 429
+  ! Novartis: HTTP 429
+  ! BD (Becton Dickinson): HTTP 429
+  ! Booz Allen Hamilton: HTTP 429
+  ! Markel: HTTP 429
+  ! Tokio Marine North America Services: HTTP 429
+  ! Philadelphia Insurance Companies: HTTP 429
+  ! AXIS Capital: HTTP 429
+  ! Cisco: HTTP 429
+  ! Red Hat: HTTP 429
+  ! Hewlett Packard Enterprise: HTTP 429
+  ! Thomson Reuters: HTTP 429
+  ! Organon: HTTP 429
+  ! GSK: HTTP 429
+  ! Barclays: HTTP 429
+  ! Broadridge: HTTP 429
+  ! DraftKings: HTTP 429
+  ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Morgan Stanley: HTTP 429
+  ! Prudential: HTTP 429
 Hebbia                 23 open,   1 match
 Mercury                64 open,   4 match
 Plaid                 142 open,   4 match
 Glean                 109 open,   2 match
 Duolingo               64 open,   0 match
-Braze                 387 open,   0 match
-Datadog               386 open,   0 match
+Braze                 386 open,   0 match
+Datadog               385 open,   0 match
 MongoDB               440 open,   6 match
 Affirm                220 open,  10 match
 Spotify                 0 open,   0 match
@@ -17,7 +65,7 @@ Bluevine                6 open,   0 match
 Addepar               108 open,   5 match
 Persona                 9 open,   0 match
 Pinecone                9 open,   1 match
-Hex                    45 open,   4 match
+Hex                    44 open,   4 match
 Linear                 31 open,   1 match
 Temporal               98 open,   5 match
 Supabase               80 open,   9 match
@@ -27,7 +75,7 @@ Ethos                  71 open,   0 match
 Openly                 10 open,   0 match
 At-Bay                 22 open,   0 match
 Wealthfront            16 open,   2 match
-Brex                  277 open,   4 match
+Brex                  278 open,   4 match
 Chime                  75 open,   3 match
 Perplexity            146 open,  20 match
 Sierra                198 open,  10 match
@@ -67,33 +115,30 @@ Faire                  74 open,   0 match
 Tailscale              88 open,   5 match
 Chainguard             99 open,   2 match
 WorkOS                 26 open,   0 match
-Ironclad               21 open,   0 match
+Ironclad               22 open,   0 match
 Cresta                 63 open,   1 match
 Anyscale               24 open,   0 match
 Deepgram               41 open,   2 match
-Anthropic             704 open,  10 match
-OpenAI                899 open,  68 match
+Anthropic             705 open,  10 match
+OpenAI                902 open,  68 match
 Databricks            818 open,   0 match
 Upstart                72 open,   7 match
 Hippo                  17 open,   0 match
 Zapier                  6 open,   0 match
 Greenhouse Software    15 open,   0 match
-Mastercard            149 open,   0 match
+Adobe                 212 open,   0 match
 Salesforce            404 open,   0 match
-Merck                  97 open,   1 match
-Nasdaq                  2 open,   0 match
-Zoetis                 15 open,   0 match
+Arch Capital Group     47 open,   0 match
 Insurify               18 open,   0 match
 Wiz                    87 open,   0 match
 Huntress               46 open,   0 match
-Autodesk                4 open,   0 match
 DuckDuckGo              7 open,   0 match
 The Trade Desk        145 open,   2 match
 Moloco                 49 open,   0 match
 EliseAI               116 open,   4 match
 Hightouch              80 open,   8 match
 Celonis               245 open,   0 match
-Box                   136 open,   0 match
+Box                   132 open,   0 match
 The New York Times    118 open,   1 match
 Hudl                   37 open,   0 match
 Everlaw                39 open,   0 match
@@ -108,12 +153,9 @@ Gong                   72 open,   0 match
 DRW                   143 open,   4 match
 Dataiku                29 open,   0 match
 ServiceNow              2 open,   0 match
-Synchrony              17 open,   0 match
 FactSet                64 open,   0 match
-BD (Becton Dickinson)  287 open,   2 match
 Qualcomm                0 open,   0 match
 Ladder                  3 open,   0 match
-AXIS Capital           68 open,   0 match
 Northwestern Mutual     9 open,   0 match
 Hudson River Trading   83 open,   7 match
 Tower Research Capital   89 open,   5 match
@@ -126,20 +168,18 @@ Engineers Gate          9 open,   0 match
 Graham Capital Management   12 open,   1 match
 Arcesium               40 open,   1 match
 Monarch Money           6 open,   0 match
-Discord                29 open,   0 match
+Discord                31 open,   0 match
 Sentry                 39 open,   1 match
 Watershed              44 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             21 open,   1 match
 Semgrep                14 open,   0 match
-Organon                 0 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  334 open,   5 match
 JPMorganChase         505 open,  12 match
 Nokia                 376 open,   0 match
 Jefferies             148 open,   0 match
 Jefferies             196 open,   0 match
-DraftKings              8 open,   0 match
 FanDuel               111 open,   0 match
 Nourish                87 open,   2 match
 Rho                    47 open,   0 match
@@ -150,68 +190,14 @@ Stytch                  0 open,   0 match
 Harness                62 open,   1 match
 Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
+Etsy                   24 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 65 open,   0 match
-Capital One           363 open,  40 match
+Capital One           362 open,  40 match
 Ramp                  185 open,  18 match
 Stripe                726 open,   7 match
 Squarespace            23 open,   0 match
 Figma                 149 open,   5 match
 Pinterest             131 open,   3 match
 
-7 new match(es)
-  + [growth] Astronomer: Software Engineer, AI Orchestration (OSS) - Bay Area | fit 7 | Bay Area | $190K–$205K | asks 3+ yrs | posted 8h ago
-    https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58
-  + [growth] Temporal: Software Engineer II, SDK (Language Runtime) | fit 7 | United States (Remote) | $118K–$194K | posted 2h ago
-    https://jobs.ashbyhq.com/temporal/91660191-6142-4910-82f0-3ec16dc40519
-  + [large] Capital One: AI Engineer 5 (FM Hosting, LLM Inference) | fit 4 | San Jose, CA / San Francisco,  CA / McLean, VA / Cambridge, MA / New York, NY | $230K–$262K | asks 4+ yrs | posted 25h ago
-    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/AI-Engineer-5--FM-Hosting--LLM-Inference-_R1007467-1
-  + [large] Capital One: Full-stack Engineer 4 | fit 17 | McLean, VA / Cambridge, MA / Richmond, VA / New York, NY | $197K–$225K | asks 1+ yrs | posted 25h ago
-    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1001762-1
-  + [large] Twilio: Software Engineer (L3) | fit 20 | Remote - US | $145K–$181K | posted 3h ago
-    https://job-boards.greenhouse.io/twilio/jobs/8470849
-  + [large] Capital One: Integration Engineer 4, Shopping Tech (Remote- Eligible) | fit 15 | McLean, VA / US Remote | $150K–$171K | asks 3+ yrs | posted 25h ago
-    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Integration-Engineer-4--Shopping-Tech--Remote--Eligible-_R1007358  ! Cribl: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Apollo.io: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Adobe: HTTP 429
-  ! NVIDIA: HTTP 429
-  ! Johnson & Johnson: HTTP 429
-  ! Bank of America: HTTP 429
-  ! Fidelity Investments: HTTP 429
-  ! S&P Global: HTTP 429
-  ! Disney: HTTP 429
-  ! Comcast: HTTP 429
-  ! Marsh McLennan: HTTP 429
-  ! Guidewire: HTTP 429
-  ! Arch Capital Group: HTTP 429
-  ! Nationwide: HTTP 429
-  ! CrowdStrike: HTTP 429
-  ! Motorola Solutions: HTTP 429
-  ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! CME Group: HTTP 429
-  ! Blackstone: HTTP 429
-  ! Sanofi: HTTP 429
-  ! Novartis: HTTP 429
-  ! Booz Allen Hamilton: HTTP 429
-  ! Markel: HTTP 429
-  ! Tokio Marine North America Services: HTTP 429
-  ! Philadelphia Insurance Companies: HTTP 429
-  ! Cisco: HTTP 429
-  ! Red Hat: HTTP 429
-  ! Hewlett Packard Enterprise: HTTP 429
-  ! Thomson Reuters: HTTP 429
-  ! GSK: HTTP 429
-  ! Barclays: HTTP 429
-  ! Broadridge: HTTP 429
-  ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Morgan Stanley: HTTP 429
-  ! Etsy: HTTP 429
-  ! Prudential: HTTP 429
-
-  + [large] JPMorganChase: Software Engineer Associate III - Databricks | fit 10 | New York, NY, United States / Jersey City, NJ, United States / Seattle, WA, United States | asks 3+ yrs | posted 25h ago
-    https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210767184
+0 new match(es)
