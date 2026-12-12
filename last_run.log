@@ -9,9 +9,7 @@
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
-  ! Disney: HTTP 429
   ! Comcast: HTTP 429
-  ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
@@ -23,7 +21,6 @@
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synchrony: HTTP 429
-  ! CME Group: HTTP 429
   ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
@@ -39,7 +36,6 @@
   ! Hewlett Packard Enterprise: HTTP 429
   ! Thomson Reuters: HTTP 429
   ! GSK: HTTP 429
-  ! JPMorganChase: HTTP 302
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
   ! DraftKings: HTTP 429
@@ -48,7 +44,6 @@
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
-  ! Etsy: HTTP 429
   ! Prudential: HTTP 429
 Hebbia                 23 open,   1 match
 Mercury                65 open,   4 match
@@ -131,6 +126,8 @@ Hippo                  17 open,   0 match
 Zapier                  6 open,   0 match
 Greenhouse Software    18 open,   0 match
 Salesforce            406 open,   0 match
+Disney                  3 open,   0 match
+Nasdaq                  2 open,   0 match
 Insurify               18 open,   0 match
 Wiz                    86 open,   0 match
 Huntress               49 open,   0 match
@@ -156,6 +153,7 @@ DRW                   144 open,   4 match
 Dataiku                31 open,   0 match
 ServiceNow              2 open,   0 match
 FactSet                60 open,   0 match
+CME Group              21 open,   0 match
 Qualcomm                0 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   84 open,   7 match
@@ -178,6 +176,7 @@ Semgrep                17 open,   0 match
 Organon                 0 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  334 open,   5 match
+JPMorganChase         494 open,  13 match
 Nokia                 379 open,   0 match
 Jefferies             147 open,   0 match
 Jefferies             197 open,   0 match
@@ -191,17 +190,14 @@ Stytch                  0 open,   0 match
 Harness                60 open,   1 match
 Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
+Etsy                   24 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 66 open,   0 match
 Capital One           363 open,  45 match
 Ramp                  185 open,  17 match
-Stripe                733 open,   7 match
+Stripe                734 open,   7 match
 Squarespace            22 open,   0 match
 Figma                 147 open,   5 match
 Pinterest             131 open,   3 match
 
-2 new match(es)
-  + [growth] Grow Therapy: Software Engineer, Benefit Platform | fit 14 | New York City | $149K–$167K | asks 3+ yrs | posted 3h ago
-    https://jobs.ashbyhq.com/grow-therapy/880f535d-064c-4957-854b-5fde93ba9fd3
-  + [large] Capital One: Full-stack Engineer 4 | fit 17 | Philadelphia, PA | $179K–$205K | asks 1+ yrs | posted 27h ago
-    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Philadelphia-PA/Full-stack-Engineer-4_R1001922-1
+0 new match(es)

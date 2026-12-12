@@ -2267,7 +2267,9 @@
   - Software Engineer | Argentina | location
   - Software Engineer | British Columbia | location
   - Software Engineer | Ontario | location
-## Salesforce: 166 engineering roles rejected
+## Salesforce: 167 engineering roles rejected
+  - Software Engineering AMTS | 2 Locations | title excluded: AMTS
+  - Software Engineering AMTS | 2 Locations | title excluded: AMTS
   - Lead UX Engineer, Design Systems | 4 Locations | title excluded: Lead
   - Director, Software Engineering | Netherlands - Amsterdam | title excluded: Director
   - Principal Design Engineer | California - San Francisco | title excluded: Principal
@@ -2326,8 +2328,12 @@
   - Senior Staff Software Engineer, Android | 3 Locations | title excluded: Staff
   - Senior Account Solution Engineer – Cross-Industry | Italy - Milan | title excluded: Solution Engineer
   - Principal Solution Engineer, Tableau - Regulated Industries | Illinois - Chicago | title excluded: Principal
-  - Account Solution Engineer - Higher Education | 5 Locations | title excluded: Solution Engineer
-  - Account Solution Engineer - Higher Education | 7 Locations | title excluded: Solution Engineer
+## Disney: 3 engineering roles rejected
+  - Senior Quality Assurance Engineer | Bangalore, India | title not in include list
+  - Product Software Engineer II | Glendale, CA, USA / Bristol, CT, USA | location
+  - Sr Software Engineer - Content Platform Engineering | Glendale, CA, USA / Bristol, CT, USA | experience: asks 5+ yrs
+## Nasdaq: 1 engineering roles rejected
+  - Sr. Specialist, Data & AI Forward Deployed Engineer | India - Bangalore - Karnataka | experience: asks 6+ yrs
 ## Insurify: 8 engineering roles rejected
   - IT Security Engineer | Cambridge, MA - Hybrid | title excluded: Security Engineer
   - Machine Learning Engineer | Sofia, Bulgaria - Hybrid | title excluded: Machine Learning
@@ -2869,6 +2875,22 @@
   - LiquidityBook Lead Software Engineer – Market Data and Integrations (Backend, Java) | 2 Locations | title excluded: Lead
   - Lead Software Engineer- Java Fullstack | Hyderabad, IND | title excluded: Lead
   - Disaster Recovery Engineer | São Paulo, BRA | title not in include list
+## CME Group: 15 engineering roles rejected
+  - Site Reliability Engineer III | Belfast - Millennium House | title excluded: Site Reliability
+  - Sr Software Engineer(c# &.Net) | Chicago - 20 S. Wacker | senior title, years not stated
+  - Google Workspace Developer I | Bangalore - Bagmane Tridib | title not in include list
+  - Cloud Security Engineer - DevSecOps | Belfast - Millennium House | title excluded: Security Engineer
+  - Senior Network Operations Engineer | Chicago - 20 S. Wacker | title not in include list
+  - Senior Workday developer | Chicago - 20 S. Wacker | title not in include list
+  - Network Ops Engineer III- India | Bangalore - Bagmane Tridib | location
+  - Lead Security Engineer - DevSecOps | Chicago - 20 S. Wacker | title excluded: Lead
+  - Senior Cloud Platform Engineer — Architecture Foundry | Chicago - 20 S. Wacker | experience: asks 8+ yrs
+  - Staff Data Centre Engineer | Tokyo - Tokiwabashi Tower | title excluded: Staff
+  - Cyber Defense Monitoring Engineer – Automation & AI | Bangalore - Bagmane Tridib | title not in include list
+  - Site Reliability Engineer III - India | Bangalore - Bagmane Tridib | title excluded: Site Reliability
+  - Network Ops Engineer | Bangalore - Bagmane Tridib | title not in include list
+  - Site Reliability Engineer III | Belfast - Millennium House | title excluded: Site Reliability
+  - Platform Engineer II - India | Bangalore - Bagmane Tridib | location
 ## Qualcomm: 0 engineering roles rejected
 ## Ladder: 1 engineering roles rejected
   - Applications Security Engineer | United States - Remote | title excluded: Security Engineer
@@ -3214,6 +3236,67 @@
   - Software Engineer | Hyderabad, India | location
   - Lead Software Development Engineer in Test | Tampa, FL, United States / Jersey City, NJ, United States | title excluded: Lead
   - Systems Engineering Senior Associate | Hyderabad, India / Chennai, India | title not in include list
+## JPMorganChase: 204 engineering roles rejected
+  - Lead Software Engineer | Plano, TX, United States | title excluded: Lead
+  - Software Engineer III - Java | Bengaluru, Karnataka, India | experience: asks 5+ yrs
+  - Lead Software Engineer - Java | GLASGOW, LANARKSHIRE, United Kingdom | title excluded: Lead
+  - Software Engineer II - Java/DevOps | Bengaluru, Karnataka, India | experience: asks 5+ yrs
+  - Lead Software Engineer- Architect (Java) | Bengaluru, Karnataka, India | title excluded: Lead
+  - Lead Software Engineer - Python/Django | Plano, TX, United States | title excluded: Lead
+  - Senior Lead Software Engineer - AI/ML Engineering, GPU ML Serving | Seattle, WA, United States / Palo Alto, CA, United States | title excluded: Lead
+  - Lead Software Engineer - Java Fullstack, ReactJS | Mumbai, Maharashtra, India | title excluded: Lead
+  - Lead Software Engineer Java AWS Kafka | Bengaluru, Karnataka, India | title excluded: Lead
+  - Lead Software Engineer - Java, Observability, AI | Mumbai, Maharashtra, India | title excluded: Lead
+  - Software Engineer III - Python/Java/Django | Plano, TX, United States | location
+  - Lead Software Engineer - Data, AI, ML | Plano, TX, United States | title excluded: Lead
+  - Director of Software Engineering, Data Publishing and Analytics | Plano, TX, United States / Jersey City, NJ, United States | title excluded: Director
+  - Sr Lead Software Engineer AWS Kubernetes | Wilmington, DE, United States | title excluded: Lead
+  - Lead Software Engineer - Java, Spring, Kafka | Plano, TX, United States | title excluded: Lead
+  - Senior Director of Software Engineering - API Marketplace | Seattle, WA, United States | title excluded: Director
+  - Software Engineer III - Python & Java, AWS, Terraform | Chicago, IL, United States | location
+  - Software Engineer III- React, Micro frontend,  AWS and Java | Hyderabad, Telangana, India | experience: asks 5+ yrs
+  - Sr Lead Software Engineer- Back-end Engineer - Chase UK | Bengaluru, Karnataka, India | title excluded: Lead
+  - Sr Lead Infrastructure Engineer – Wireless & Enterprise Connectivity | Palo Alto, CA, United States / Plano, TX, United States | title excluded: Lead
+  - Lead Infrastructure Engineer - AWS Cloud Support Engineering | GLASGOW, LANARKSHIRE, United Kingdom | title excluded: Lead
+  - Infrastructure Engineer III | LONDON, United Kingdom | title excluded: Infrastructure Engineer
+  - Creative Technology Engineer-Wealth Management Marketing, Senior Associate | Columbus, OH, United States | title not in include list
+  - Senior Manager of Software Engineering - Enterprise Technology | Chicago, IL, United States | title excluded: Manager
+  - Lead Software Engineer | Wilmington, DE, United States | title excluded: Lead
+  - Director of Software Engineering | OH, United States | title excluded: Director
+  - Java Software Engineer III | Seattle, WA, United States | location
+  - Senior Lead Software Engineer | Dublin, Ireland | title excluded: Lead
+  - Lead Software Engineer - Enterprise Technology | Chicago, IL, United States | title excluded: Lead
+  - Software Engineer III – Data & AI | Plano, TX, United States / Wilmington, DE, United States | location
+  - Lead Software Engineer – Full Stack | Dublin, Ireland | title excluded: Lead
+  - Software Engineer III - Fullstack, AWS | Hyderabad, Telangana, India | location
+  - Software Engineer III-Java Full Stack | Mumbai, Maharashtra, India | location
+  - Software Engineer III – Data, AI, ML | Plano, TX, United States | title excluded: ML
+  - Lead Software Engineer - Java/Python/Cloud | Houston, TX, United States | title excluded: Lead
+  - Lead Software Engineer - Java/Python Full stack | Hyderabad, Telangana, India | title excluded: Lead
+  - Lead Software Engineer- Java, Kafka, AWS, AI | Hyderabad, Telangana, India | title excluded: Lead
+  - Lead Software Engineer - Fullstack Java & JavaScript, Payments Technology | Chicago, IL, United States | title excluded: Lead
+  - Senior Lead Software Engineer - Java, Spring Boot, Python, PySpark, Databricks, AWS | Plano, TX, United States | title excluded: Lead
+  - Security Engineer III – React, Java/Python | Hyderabad, Telangana, India | title excluded: Security Engineer
+  - Security Engineer III - React, Typescript, NodeJS, Python | Hyderabad, Telangana, India | title excluded: Security Engineer
+  - Infrastructure Engineer III | Plano, TX, United States | title excluded: Infrastructure Engineer
+  - Lead Software Engineer | GLASGOW, LANARKSHIRE, United Kingdom | title excluded: Lead
+  - Lead Software Engineer - Android Lead | Plano, TX, United States | title excluded: Lead
+  - Director of Software Engineering-Data Protection & Recovery | Plano, TX, United States / Houston, TX, United States | title excluded: Director
+  - Software Engineer II - Java, React, AI | Tampa, FL, United States | location
+  - Director of Software Engineering - Data Engineering & Transformation | Bengaluru, Karnataka, India | title excluded: Director
+  - Software Engineer III - Databricks/Snowflake/AWS | Plano, TX, United States | location
+  - Lead Software Engineer - Java/Full Stack | Plano, TX, United States | title excluded: Lead
+  - Software Engineer III - Cloud Platform Engineering | LONDON, LONDON, United Kingdom | location
+  - Lead Software Engineer - Cloud Platform Engineering | LONDON, LONDON, United Kingdom | title excluded: Lead
+  - Lead Software Engineer - Python, Flask, PostgreSQL | Bengaluru, Karnataka, India | title excluded: Lead
+  - Senior Lead Software Engineer - Cloud Platform Engineering | LONDON, LONDON, United Kingdom | title excluded: Lead
+  - Lead Software Engineer - Agentic Data Quality Platform | Plano, TX, United States | title excluded: Lead
+  - Senior Lead Software Engineer - AI/ML/Databricks/Python | GA, United States / Plano, TX, United States | title excluded: Lead
+  - Software Engineer III - AWS, Java, Angular/React, Camunda | Hyderabad, Telangana, India | location
+  - Senior Manager of Software Engineering - Fullstack, Python, Flask, or Django, JavaScript | Plano, TX, United States | title excluded: Manager
+  - Lead Software Engineer - Fullstack Java, AWS, Python, Flask, Django | Plano, TX, United States | title excluded: Lead
+  - Senior Lead Platform Engineer - Python | LONDON, United Kingdom | title excluded: Lead
+  - Lead Site Reliability Engineer | Buenos Aires, Argentina | title excluded: Lead
 ## Nokia: 200 engineering roles rejected
   - Lead Software Developer | India | title excluded: Lead
   - Principal Hardware Development Engineer | United States | title excluded: Principal
@@ -3537,6 +3620,26 @@
   - Developer Relations | Boston or NYC | title not in include list
   - Lead Software Engineer | Boston or NYC | title excluded: Lead
   - Sr. Software Engineer | Boston or NYC | experience: asks 4+ yrs
+## Etsy: 19 engineering roles rejected
+  - Staff Machine Learning Engineer I | Brooklyn, New York | title excluded: Staff
+  - Software Engineer II | Ciudad de México, CDMX, Mexico | location
+  - Software Engineer II | Ciudad de México, CDMX, Mexico | location
+  - Software Engineer II | Ciudad de México, CDMX, Mexico | location
+  - Senior iOS Engineer | Mexico City, Mexico | title excluded: iOS
+  - Staff Software Engineer, Privacy & Safety Regulations | Brooklyn, New York | title excluded: Staff
+  - Senior Machine Learning Infrastructure Engineer, Search Systems | Dublin, Ireland | title excluded: Machine Learning
+  - Senior Machine Learning Infrastructure Engineer, ML Enablement | Brooklyn, New York | title excluded: Machine Learning
+  - Senior Machine Learning Engineer I, Search Ranking | Brooklyn, New York | title excluded: Machine Learning
+  - Senior Staff Machine Learning Engineer Search, Recommendations, and Ads | Brooklyn, New York | title excluded: Staff
+  - Scala Senior Machine Learning Infrastructure Engineer, ML Enablement | Brooklyn, New York | title excluded: Machine Learning
+  - Engineering Manager, UX AI Enablement | Brooklyn, New York | title excluded: Manager
+  - Site Reliability Engineer II | Brooklyn, New York | title excluded: Site Reliability
+  - Senior Software Engineer I , Observability | Brooklyn, New York | senior title, years not stated
+  - Senior Software Engineer I, Data Storage | Brooklyn, New York | senior title, years not stated
+  - Machine Learning Engineer, Search, Ads & Recommendations | Brooklyn, New York | title excluded: Machine Learning
+  - Senior Staff Machine Learning Engineer | Brooklyn, New York | title excluded: Staff
+  - Director of Engineering, Machine Learning Recommendations | Brooklyn, New York | title excluded: Director
+  - Senior Machine Learning Engineer I, Inventory | Brooklyn, New York | title excluded: Machine Learning
 ## Cockroach Labs: 2 engineering roles rejected
   - Sr. Corporate Security Engineer | New York, NY | title excluded: Security Engineer
   - Staff Product Marketing Manager, Developer Experience | New York, NY | title excluded: Staff
