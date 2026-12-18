@@ -635,6 +635,8 @@ def _fetch_company(c: dict, filters: Filters):
         return c, fetch(c["name"], c["slug"], filters=filters), None
     except urllib.error.HTTPError as e:
         hint = " (board slug is probably wrong; check the company's careers page URL)" if e.code == 404 else ""
+        if 300 <= e.code < 400:
+            hint = f" (redirects to {e.headers.get('Location', '?')[:150]})"
         return c, None, f"{c['name']}: HTTP {e.code}{hint}"
     except Exception as e:  # network blips shouldn't kill the whole run
         return c, None, f"{c['name']}: {type(e).__name__}: {e}"
