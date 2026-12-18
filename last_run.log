@@ -9,12 +9,10 @@
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
-  ! Disney: HTTP 429
+  ! Comcast: HTTP 429
   ! Nasdaq: HTTP 429
-  ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
-  ! Arch Capital Group: HTTP 429
   ! Nationwide: HTTP 429
   ! CrowdStrike: HTTP 429
   ! Motorola Solutions: HTTP 429
@@ -31,7 +29,6 @@
   ! Markel: HTTP 429
   ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
-  ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
   ! Red Hat: HTTP 429
@@ -60,7 +57,7 @@ Datadog               404 open,   0 match
 MongoDB               450 open,   7 match
 Affirm                215 open,   9 match
 Spotify                 0 open,   0 match
-Toast                 305 open,   0 match
+Toast                 306 open,   0 match
 Alloy                  30 open,   0 match
 Clay                   55 open,   4 match
 Paxos                  26 open,   0 match
@@ -83,15 +80,15 @@ Brex                  274 open,   4 match
 Chime                  77 open,   3 match
 Perplexity            151 open,  20 match
 Sierra                197 open,  10 match
-ElevenLabs             91 open,   3 match
+ElevenLabs             90 open,   3 match
 Notion                172 open,   8 match
 Replit                 33 open,   1 match
 Harvey                319 open,   2 match
 Vercel                 83 open,   5 match
 Grafana Labs          121 open,   0 match
 Airtable               11 open,   0 match
-Hinge Health           79 open,  10 match
-Airbnb                179 open,   0 match
+Hinge Health           77 open,  10 match
+Airbnb                181 open,   0 match
 Samsara               310 open,   5 match
 Twilio                108 open,   4 match
 Asana                 116 open,   0 match
@@ -114,7 +111,7 @@ Cognition             176 open,   5 match
 Decagon                89 open,   2 match
 Suno                   42 open,   0 match
 Exa                    73 open,   1 match
-Column                 28 open,   0 match
+Column                 26 open,   0 match
 Faire                  64 open,   0 match
 Tailscale             104 open,   5 match
 Chainguard             97 open,   1 match
@@ -124,14 +121,16 @@ Cresta                 58 open,   1 match
 Anyscale               25 open,   0 match
 Deepgram               38 open,   2 match
 Anthropic             721 open,   8 match
-OpenAI                886 open,  66 match
-Databricks            762 open,   0 match
+OpenAI                890 open,  66 match
+Databricks            754 open,   0 match
 Upstart                59 open,   5 match
 Hippo                  21 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    19 open,   0 match
 Salesforce            398 open,   0 match
-Comcast                73 open,   3 match
+Disney                  3 open,   0 match
+Zoetis                 13 open,   0 match
+Arch Capital Group     49 open,   0 match
 Insurify               17 open,   0 match
 Wiz                    86 open,   0 match
 Huntress               56 open,   0 match
@@ -141,7 +140,7 @@ Moloco                 49 open,   0 match
 EliseAI               122 open,   4 match
 Hightouch              83 open,   8 match
 Celonis               253 open,   0 match
-Box                   139 open,   0 match
+Box                   138 open,   0 match
 The New York Times    122 open,   1 match
 Hudl                   47 open,   0 match
 Everlaw                35 open,   0 match
@@ -159,10 +158,11 @@ ServiceNow              1 open,   0 match
 FactSet                68 open,   0 match
 Qualcomm                0 open,   0 match
 Ladder                  3 open,   0 match
+AXIS Capital           60 open,   0 match
 Hudson River Trading   81 open,   7 match
 Tower Research Capital   89 open,   5 match
 AQR Capital Management   48 open,   0 match
-IMC Trading           136 open,   1 match
+IMC Trading           135 open,   1 match
 PDT Partners           16 open,   1 match
 Five Rings             22 open,   0 match
 Squarepoint Capital    85 open,   0 match
@@ -178,7 +178,7 @@ Astronomer             17 open,   1 match
 Semgrep                16 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  332 open,   5 match
-Nokia                 388 open,   0 match
+Nokia                 389 open,   0 match
 Jefferies             138 open,   0 match
 Jefferies             205 open,   0 match
 FanDuel               110 open,   0 match
