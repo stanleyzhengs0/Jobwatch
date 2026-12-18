@@ -10,6 +10,8 @@
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
+  ! Comcast: HTTP 429
+  ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
@@ -21,6 +23,7 @@
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synchrony: HTTP 429
+  ! CME Group: HTTP 429
   ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
@@ -40,63 +43,63 @@
   ! JPMorganChase: HTTP 302 (redirects to ?)
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
-  ! DraftKings: HTTP 429
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
+  ! Etsy: HTTP 429
   ! Prudential: HTTP 429
 Hebbia                 25 open,   1 match
-Mercury                63 open,   4 match
-Plaid                 130 open,   4 match
-Glean                 113 open,   2 match
+Mercury                61 open,   4 match
+Plaid                 129 open,   4 match
+Glean                 112 open,   2 match
 Duolingo               61 open,   0 match
-Braze                 384 open,   0 match
-Datadog               393 open,   0 match
+Braze                 377 open,   0 match
+Datadog               392 open,   0 match
 MongoDB               455 open,   7 match
-Affirm                217 open,   9 match
+Affirm                219 open,   9 match
 Spotify                 0 open,   0 match
-Toast                 302 open,   0 match
-Alloy                  30 open,   0 match
+Toast                 305 open,   0 match
+Alloy                  31 open,   0 match
 Clay                   54 open,   4 match
 Paxos                  26 open,   0 match
 iCapital              219 open,   0 match
-Bluevine                3 open,   0 match
-Addepar               105 open,   5 match
+Bluevine                2 open,   0 match
+Addepar               106 open,   5 match
 Persona                 9 open,   0 match
 Pinecone                9 open,   1 match
 Hex                    41 open,   4 match
 Linear                 32 open,   1 match
 Temporal              103 open,   4 match
-Supabase               81 open,   9 match
+Supabase               82 open,   9 match
 PostHog                 6 open,   0 match
-LaunchDarkly           31 open,   0 match
+LaunchDarkly           32 open,   0 match
 Ethos                  74 open,   0 match
-Openly                  9 open,   0 match
+Openly                 10 open,   0 match
 At-Bay                 22 open,   0 match
-Wealthfront            13 open,   2 match
-Brex                  274 open,   4 match
-Chime                  76 open,   3 match
+Wealthfront            12 open,   2 match
+Brex                  283 open,   4 match
+Chime                  79 open,   3 match
 Perplexity            153 open,  20 match
-Sierra                195 open,  10 match
-ElevenLabs             92 open,   5 match
+Sierra                191 open,  10 match
+ElevenLabs             91 open,   5 match
 Notion                173 open,   8 match
 Replit                 33 open,   1 match
-Harvey                318 open,   2 match
-Vercel                 83 open,   5 match
+Harvey                317 open,   2 match
+Vercel                 82 open,   5 match
 Grafana Labs          111 open,   0 match
 Airtable               11 open,   0 match
-Hinge Health           76 open,  10 match
-Airbnb                184 open,   0 match
-Samsara               309 open,   5 match
-Twilio                102 open,   3 match
+Hinge Health           77 open,  10 match
+Airbnb                188 open,   0 match
+Samsara               311 open,   5 match
+Twilio                103 open,   3 match
 Asana                 116 open,   0 match
-Dropbox                82 open,   0 match
+Dropbox                80 open,   0 match
 Reddit                176 open,   8 match
-Elastic               317 open,   0 match
-Lyft                  143 open,   0 match
-Roblox                256 open,   0 match
+Elastic               324 open,   0 match
+Lyft                  141 open,   0 match
+Roblox                260 open,   0 match
 LangChain             102 open,   6 match
 Abridge                36 open,   0 match
 Fetch Pet Insurance    46 open,   0 match
@@ -104,58 +107,55 @@ Runway                  3 open,   0 match
 Rogo                  100 open,   4 match
 Kalshi                 28 open,   4 match
 Public.com              6 open,   0 match
-Baseten               111 open,  26 match
+Baseten               112 open,  26 match
 Fireworks AI          102 open,   9 match
 Together AI            81 open,   0 match
-Cognition             182 open,   5 match
+Cognition             181 open,   5 match
 Decagon                87 open,   2 match
-Suno                   43 open,   0 match
+Suno                   44 open,   0 match
 Exa                    73 open,   1 match
-Column                 26 open,   0 match
-Faire                  63 open,   0 match
+Column                 27 open,   0 match
+Faire                  69 open,   0 match
 Tailscale              96 open,   5 match
-Chainguard             96 open,   1 match
+Chainguard             95 open,   1 match
 WorkOS                 27 open,   0 match
 Ironclad               27 open,   0 match
-Cresta                 58 open,   1 match
-Anyscale               25 open,   0 match
+Cresta                 59 open,   1 match
+Anyscale               21 open,   0 match
 Deepgram               36 open,   1 match
-Anthropic             721 open,   8 match
-OpenAI                904 open,  66 match
-Databricks            749 open,   0 match
-Upstart                58 open,   5 match
-Hippo                  22 open,   0 match
-Zapier                  1 open,   0 match
-Greenhouse Software    20 open,   0 match
-Salesforce            398 open,   0 match
-Comcast                77 open,   4 match
-Nasdaq                  3 open,   0 match
-Insurify               17 open,   0 match
+Anthropic             726 open,   8 match
+OpenAI                909 open,  66 match
+Databricks            748 open,   0 match
+Upstart                59 open,   5 match
+Hippo                  24 open,   0 match
+Zapier                  2 open,   0 match
+Greenhouse Software    22 open,   0 match
+Salesforce            401 open,   0 match
+Insurify               16 open,   0 match
 Wiz                    84 open,   0 match
 Huntress               53 open,   0 match
 DuckDuckGo              6 open,   0 match
-The Trade Desk        154 open,   2 match
+The Trade Desk        155 open,   2 match
 Moloco                 47 open,   0 match
 EliseAI               122 open,   4 match
-Hightouch              82 open,   7 match
+Hightouch              81 open,   7 match
 Celonis               251 open,   0 match
-Box                   134 open,   0 match
-The New York Times    120 open,   1 match
-Hudl                   49 open,   0 match
-Everlaw                35 open,   0 match
+Box                   130 open,   0 match
+The New York Times    123 open,   1 match
+Hudl                   48 open,   0 match
+Everlaw                34 open,   0 match
 Grow Therapy           24 open,   1 match
 Doximity               14 open,   0 match
-Thumbtack              36 open,   0 match
+Thumbtack              40 open,   0 match
 Point72               200 open,   2 match
 Jump Trading           57 open,   0 match
 Fora Travel            18 open,   0 match
 Render                 40 open,   4 match
-Gong                   66 open,   0 match
+Gong                   65 open,   0 match
 DRW                   144 open,   4 match
-Dataiku                34 open,   0 match
+Dataiku                35 open,   0 match
 ServiceNow              1 open,   0 match
 FactSet                71 open,   0 match
-CME Group              21 open,   0 match
 Qualcomm                0 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   81 open,   7 match
@@ -179,9 +179,10 @@ Bayer                   0 open,   0 match
 DTCC                  332 open,   5 match
 Nokia                 393 open,   0 match
 Jefferies             141 open,   0 match
-Jefferies             202 open,   0 match
-FanDuel               107 open,   0 match
-Nourish                83 open,   2 match
+Jefferies             201 open,   0 match
+DraftKings              6 open,   0 match
+FanDuel               104 open,   0 match
+Nourish                84 open,   2 match
 Rho                    48 open,   0 match
 Middesk                15 open,   2 match
 Highnote                8 open,   0 match
@@ -190,14 +191,15 @@ Stytch                  0 open,   0 match
 Harness                58 open,   1 match
 Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
-Etsy                   20 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 59 open,   0 match
-Capital One           366 open,  36 match
+Capital One           367 open,  37 match
 Ramp                  179 open,  16 match
-Stripe                744 open,   7 match
-Squarespace            21 open,   0 match
-Figma                 153 open,   5 match
-Pinterest             131 open,   3 match
+Stripe                742 open,   7 match
+Squarespace            20 open,   0 match
+Figma                 152 open,   5 match
+Pinterest             130 open,   3 match
 
-0 new match(es)
+1 new match(es)
+  + [large] Capital One: Full-stack Engineer 5 - People Tech | fit 14 | New York, NY / Plano, TX / McLean, VA | $230K–$262K | asks 1+ yrs | posted 23h ago
+    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-5---Intelligent-Foundations-and-Experiences--IFX-_R1005018-1
