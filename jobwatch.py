@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import http.cookiejar
 import json
 import os
 import re
@@ -92,13 +93,19 @@ class Job:
 # --------------------------------------------------------------------------- fetching
 
 
+# Some boards (e.g. Oracle Recruiting Cloud) now answer the first request with a
+# 302 that sets a session cookie and redirects back to the same URL. Plain urlopen
+# drops the cookie and gives up on the loop, so keep cookies per host.
+_OPENER = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+
 def _open_json(req: urllib.request.Request, retries: int = 3):
     """Open a request and parse JSON; retry timeouts, 5xx, and 429 rate limits with backoff."""
     for attempt in range(retries + 1):
         if time.time() > DEADLINE:
             raise TimeoutError("run time budget used up; skipping the rest of this board")
         try:
-            with urllib.request.urlopen(req, timeout=25) as resp:
+            with _OPENER.open(req, timeout=25) as resp:
                 return json.load(resp)
         except urllib.error.HTTPError as e:
             if attempt == retries or not (e.code == 429 or e.code >= 500):
