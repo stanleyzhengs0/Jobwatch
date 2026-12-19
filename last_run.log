@@ -4,11 +4,14 @@
   ! Mastercard: HTTP 429
   ! Adobe: HTTP 429
   ! NVIDIA: HTTP 429
+  ! Johnson & Johnson: HTTP 429
   ! Merck: HTTP 429
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
+  ! Disney: HTTP 429
   ! Comcast: HTTP 429
+  ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
@@ -27,13 +30,14 @@
   ! BD (Becton Dickinson): HTTP 429
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
+  ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
-  ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
   ! Red Hat: HTTP 429
   ! Hewlett Packard Enterprise: HTTP 429
   ! Thomson Reuters: HTTP 429
+  ! Organon: HTTP 429
   ! GSK: HTTP 429
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
@@ -42,7 +46,6 @@
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
-  ! Prudential: HTTP 429
 Hebbia                 25 open,   1 match
 Mercury                60 open,   4 match
 Plaid                 129 open,   4 match
@@ -51,7 +54,7 @@ Duolingo               61 open,   0 match
 Braze                 377 open,   0 match
 Datadog               392 open,   0 match
 MongoDB               455 open,   7 match
-Affirm                219 open,   9 match
+Affirm                218 open,   9 match
 Spotify                 0 open,   0 match
 Toast                 306 open,   0 match
 Alloy                  31 open,   0 match
@@ -106,7 +109,7 @@ Together AI            81 open,   0 match
 Cognition             181 open,   5 match
 Decagon                87 open,   2 match
 Suno                   44 open,   0 match
-Exa                    73 open,   1 match
+Exa                    70 open,   1 match
 Column                 27 open,   0 match
 Faire                  69 open,   0 match
 Tailscale              98 open,   5 match
@@ -116,7 +119,7 @@ Ironclad               27 open,   0 match
 Cresta                 59 open,   1 match
 Anyscale               21 open,   0 match
 Deepgram               36 open,   1 match
-Anthropic             726 open,   8 match
+Anthropic             727 open,   8 match
 OpenAI                906 open,  66 match
 Databricks            745 open,   0 match
 Upstart                59 open,   5 match
@@ -124,9 +127,6 @@ Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    19 open,   0 match
 Salesforce            402 open,   0 match
-Johnson & Johnson     174 open,   2 match
-Disney                  3 open,   0 match
-Nasdaq                  3 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    84 open,   0 match
 Huntress               53 open,   0 match
@@ -153,8 +153,8 @@ Dataiku                35 open,   0 match
 ServiceNow              1 open,   0 match
 FactSet                71 open,   0 match
 Qualcomm                0 open,   0 match
-Tokio Marine North America Services    6 open,   0 match
 Ladder                  3 open,   0 match
+AXIS Capital           58 open,   0 match
 Hudson River Trading   81 open,   7 match
 Tower Research Capital   89 open,   5 match
 AQR Capital Management   48 open,   0 match
@@ -172,7 +172,6 @@ Watershed              41 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             17 open,   1 match
 Semgrep                16 open,   0 match
-Organon                 0 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  332 open,   5 match
 JPMorganChase         513 open,  10 match
@@ -194,12 +193,11 @@ Etsy                   20 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 59 open,   0 match
 Capital One           367 open,  37 match
+Prudential             25 open,   0 match
 Ramp                  183 open,  16 match
 Stripe                741 open,   7 match
 Squarespace            20 open,   0 match
 Figma                 152 open,   5 match
 Pinterest             129 open,   3 match
 
-1 new match(es)
-  + [large] Johnson & Johnson: Senior Engineer, Analytics & Productivity Solutions | fit 8 | Spring House, Pennsylvania, United States of America / La Jolla, California, United States of America / Raritan, New Jersey, United States of America / Titusville, New Jersey, United States of America | $112K–$181K | asks 2+ yrs (stretch: senior title) | posted 2d ago
-    https://jj.wd5.myworkdayjobs.com/JJ/job/Spring-House-Pennsylvania-United-States-of-America/Senior-Engineer--Analytics---Productivity-Solutions_R-113300-1
+0 new match(es)
