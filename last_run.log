@@ -11,7 +11,6 @@
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
   ! Comcast: HTTP 429
-  ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
@@ -19,7 +18,6 @@
   ! Nationwide: HTTP 429
   ! CrowdStrike: HTTP 429
   ! Motorola Solutions: HTTP 429
-  ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synchrony: HTTP 429
@@ -32,6 +30,7 @@
   ! Markel: HTTP 429
   ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
+  ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
   ! Red Hat: HTTP 429
@@ -46,6 +45,8 @@
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
+  ! Etsy: HTTP 429
+  ! Prudential: HTTP 429
 Hebbia                 25 open,   1 match
 Mercury                60 open,   4 match
 Plaid                 129 open,   4 match
@@ -80,7 +81,7 @@ Chime                  76 open,   3 match
 Perplexity            152 open,  20 match
 Sierra                192 open,  10 match
 ElevenLabs             87 open,   5 match
-Notion                173 open,   8 match
+Notion                172 open,   8 match
 Replit                 33 open,   1 match
 Harvey                317 open,   2 match
 Vercel                 82 open,   5 match
@@ -88,14 +89,14 @@ Grafana Labs          104 open,   0 match
 Airtable               11 open,   0 match
 Hinge Health           77 open,  10 match
 Airbnb                189 open,   0 match
-Samsara               313 open,   5 match
+Samsara               312 open,   5 match
 Twilio                103 open,   3 match
 Asana                 116 open,   0 match
 Dropbox                78 open,   0 match
 Reddit                175 open,   7 match
 Elastic               324 open,   0 match
 Lyft                  141 open,   0 match
-Roblox                256 open,   0 match
+Roblox                257 open,   0 match
 LangChain             101 open,   6 match
 Abridge                36 open,   0 match
 Fetch Pet Insurance    46 open,   0 match
@@ -127,9 +128,11 @@ Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    19 open,   0 match
 Salesforce            402 open,   0 match
+Nasdaq                  3 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    84 open,   0 match
 Huntress               53 open,   0 match
+Autodesk                2 open,   0 match
 DuckDuckGo              8 open,   0 match
 The Trade Desk        154 open,   2 match
 Moloco                 47 open,   0 match
@@ -154,7 +157,6 @@ ServiceNow              1 open,   0 match
 FactSet                71 open,   0 match
 Qualcomm                0 open,   0 match
 Ladder                  3 open,   0 match
-AXIS Capital           58 open,   0 match
 Hudson River Trading   81 open,   7 match
 Tower Research Capital   89 open,   5 match
 AQR Capital Management   48 open,   0 match
@@ -189,11 +191,9 @@ Stytch                  0 open,   0 match
 Harness                58 open,   1 match
 Warp                    5 open,   1 match
 LogRocket               8 open,   0 match
-Etsy                   20 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 59 open,   0 match
 Capital One           367 open,  37 match
-Prudential             25 open,   0 match
 Ramp                  183 open,  16 match
 Stripe                741 open,   7 match
 Squarespace            20 open,   0 match
