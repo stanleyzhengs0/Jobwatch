@@ -506,6 +506,8 @@ class Filters:
         self.max_age = timedelta(days=f.get("max_age_days", 3))
         self.stretch_title = compile_any(f.get("stretch_titles", []))
         self.stretch_max_years = f.get("stretch_max_years", 3)
+        # Senior titles that don't say how many years they want: keep them as stretches.
+        self.stretch_allow_unstated = f.get("stretch_allow_unstated", False)
         self.max_years = f.get("max_years_required", 4)
 
     def title_candidate(self, job: Job) -> bool:
@@ -525,7 +527,8 @@ class Filters:
             return False
         yrs = job.years
         if self.stretch_title and self.stretch_title.search(job.title):
-            job.stretch = yrs is not None and yrs <= self.stretch_max_years
+            job.stretch = (yrs is None and self.stretch_allow_unstated) or (
+                yrs is not None and yrs <= self.stretch_max_years)
             return job.stretch
         return yrs is None or yrs <= self.max_years
 

@@ -40,6 +40,8 @@ title_include = [
   '^((senior|sr\.?) )?engineer\b', '\bengineer (i{1,3}|[123])\b',
   # coding roles at AI companies (agents, applied AI, deployed engineering)
   '\bai engineer', 'applied ai', 'deployed engineer', 'agent (deployment )?engineer',
+  # full-stack work under other names
+  'growth engineer', 'design engineer', 'application (engineer|developer)',
 ]
 
 # ...and none of these (seniority you're not targeting yet, or a different job family).
@@ -62,6 +64,7 @@ title_exclude = [
 # "Senior" titles are allowed only when the posting asks for at most this many years.
 stretch_titles = ['\bsenior\b', '\bsr\.?\b']
 stretch_max_years = 3
+stretch_allow_unstated = true   # senior roles that list no years count as stretches
 # Non-senior titles are dropped when the posting asks for more than this many years.
 max_years_required = 4
 

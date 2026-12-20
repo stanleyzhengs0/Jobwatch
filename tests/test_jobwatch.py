@@ -69,6 +69,8 @@ def fake_fetch(url):
 
 
 CFG = tomllib.loads((Path(jw.__file__).parent / "config.toml").read_text())
+# The pipeline tests below expect the strict level rule; the relaxed one has its own test.
+CFG["filters"]["stretch_allow_unstated"] = False
 CFG["companies"] = [
     {"name": "GH Co", "ats": "greenhouse", "slug": "ghco", "rating": 4.0, "size": "large"},
     {"name": "Lever Co", "ats": "lever", "slug": "leverco", "rating": 4.0, "size": "growth"},
@@ -182,6 +184,10 @@ class LevelTest(unittest.TestCase):
         self.assertTrue(f.matches(stretch) and stretch.stretch)
         self.assertFalse(f.matches(J("Senior Software Engineer", "6+ years of experience")))
         self.assertFalse(f.matches(J("Senior Software Engineer", "no years stated")))
+        relaxed = jw.Filters({**CFG, "filters": {**CFG["filters"], "stretch_allow_unstated": True}})
+        unstated = J("Senior Software Engineer", "no years stated")
+        self.assertTrue(relaxed.matches(unstated) and unstated.stretch)
+        self.assertFalse(relaxed.matches(J("Senior Software Engineer", "6+ years of experience")))
         self.assertFalse(f.matches(J("Software Engineer, Platform", "7+ years of industry experience")))
         self.assertTrue(f.matches(J("Software Engineer II", "1.5+ years of experience")))
         self.assertTrue(f.matches(J("Software Engineer II", "")))
