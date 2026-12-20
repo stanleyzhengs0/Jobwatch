@@ -1,17 +1,12 @@
   ! Cribl: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Apollo.io: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Mastercard: HTTP 429
-  ! Adobe: HTTP 429
-  ! NVIDIA: HTTP 429
   ! Johnson & Johnson: HTTP 429
   ! Merck: HTTP 429
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
-  ! Comcast: HTTP 429
-  ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
@@ -87,11 +82,11 @@ ElevenLabs             87 open,   5 match
 Notion                172 open,   8 match
 Replit                 33 open,   1 match
 Harvey                317 open,   2 match
-Vercel                 82 open,   5 match
+Vercel                 81 open,   5 match
 Grafana Labs          104 open,   0 match
 Airtable               11 open,   0 match
 Hinge Health           77 open,  10 match
-Airbnb                189 open,   0 match
+Airbnb                190 open,   0 match
 Samsara               312 open,   5 match
 Twilio                103 open,   3 match
 Asana                 116 open,   0 match
@@ -123,16 +118,21 @@ Ironclad               27 open,   0 match
 Cresta                 59 open,   1 match
 Anyscale               21 open,   0 match
 Deepgram               36 open,   1 match
-Anthropic             727 open,   8 match
-OpenAI                906 open,  66 match
-Databricks            745 open,   0 match
+Anthropic             725 open,   8 match
+OpenAI                904 open,  66 match
+Databricks            744 open,   0 match
 Upstart                59 open,   5 match
 Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    19 open,   0 match
+Mastercard            119 open,   0 match
+Adobe                 211 open,   0 match
+NVIDIA                645 open,   0 match
 Salesforce            402 open,   0 match
+Comcast                79 open,   4 match
+Nasdaq                  3 open,   0 match
 Insurify               16 open,   0 match
-Wiz                    84 open,   0 match
+Wiz                    83 open,   0 match
 Huntress               53 open,   0 match
 DuckDuckGo              8 open,   0 match
 The Trade Desk        154 open,   2 match
@@ -176,7 +176,7 @@ Codecademy              0 open,   0 match
 Astronomer             17 open,   1 match
 Semgrep                16 open,   0 match
 Bayer                   0 open,   0 match
-DTCC                  332 open,   5 match
+DTCC                  325 open,   5 match
 JPMorganChase         513 open,  10 match
 Nokia                 392 open,   0 match
 Jefferies             141 open,   0 match
