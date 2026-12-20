@@ -11,7 +11,6 @@
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
   ! Comcast: HTTP 429
-  ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
@@ -24,13 +23,11 @@
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synchrony: HTTP 429
   ! CME Group: HTTP 429
-  ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
   ! BD (Becton Dickinson): HTTP 429
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
-  ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
@@ -130,6 +127,7 @@ Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    19 open,   0 match
 Salesforce            402 open,   2 match
+Nasdaq                  3 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    83 open,   0 match
 Huntress               53 open,   0 match
@@ -155,7 +153,9 @@ DRW                   144 open,   5 match
 Dataiku                35 open,   0 match
 ServiceNow              1 open,   0 match
 FactSet                69 open,   0 match
+Blackstone             23 open,   4 match
 Qualcomm                0 open,   0 match
+Tokio Marine North America Services    6 open,   0 match
 Ladder                  3 open,   0 match
 Hudson River Trading   81 open,   8 match
 Tower Research Capital   89 open,   5 match
@@ -175,7 +175,7 @@ Codecademy              0 open,   0 match
 Astronomer             17 open,   1 match
 Semgrep                16 open,   0 match
 Bayer                   0 open,   0 match
-DTCC                  325 open,   6 match
+DTCC                  325 open,   5 match
 JPMorganChase         513 open,  10 match
 Nokia                 392 open,   0 match
 Jefferies             141 open,   0 match
@@ -200,8 +200,4 @@ Squarespace            20 open,   0 match
 Figma                 152 open,   5 match
 Pinterest             129 open,   3 match
 
-2 new match(es)
-  + [large] OpenAI: Analog Design Engineer, AI for Chip Design | fit 3 | San Francisco | $287K–$485K | posted 2d ago
-    https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a
-  + [large] Affirm: Senior Software Engineer, Backend (Code Standards) | fit 5 | Remote US | $195K–$255K | posted 45h ago
-    https://job-boards.greenhouse.io/affirm/jobs/8230078003
+0 new match(es)
