@@ -11,6 +11,7 @@
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
   ! Comcast: HTTP 429
+  ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
@@ -18,6 +19,7 @@
   ! Nationwide: HTTP 429
   ! CrowdStrike: HTTP 429
   ! Motorola Solutions: HTTP 429
+  ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synchrony: HTTP 429
@@ -40,6 +42,7 @@
   ! GSK: HTTP 429
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
+  ! DraftKings: HTTP 429
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
@@ -94,7 +97,7 @@ Twilio                103 open,   3 match
 Asana                 116 open,   0 match
 Dropbox                78 open,   0 match
 Reddit                175 open,   7 match
-Elastic               324 open,   0 match
+Elastic               323 open,   0 match
 Lyft                  141 open,   0 match
 Roblox                257 open,   0 match
 LangChain             101 open,   6 match
@@ -128,11 +131,9 @@ Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    19 open,   0 match
 Salesforce            402 open,   0 match
-Nasdaq                  3 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    84 open,   0 match
 Huntress               53 open,   0 match
-Autodesk                2 open,   0 match
 DuckDuckGo              8 open,   0 match
 The Trade Desk        154 open,   2 match
 Moloco                 47 open,   0 match
@@ -180,7 +181,6 @@ JPMorganChase         513 open,  10 match
 Nokia                 392 open,   0 match
 Jefferies             141 open,   0 match
 Jefferies             201 open,   0 match
-DraftKings              6 open,   0 match
 FanDuel               105 open,   0 match
 Nourish                85 open,   2 match
 Rho                    48 open,   0 match
