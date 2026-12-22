@@ -77,7 +77,7 @@ locations_local = [
   'florham park', 'bridgewater', 'raritan', 'secaucus', 'weehawken', 'holmdel', 'red bank',
   'mount laurel', 'trenton', 'summit',
   # Wider commute: Philadelphia area, Westchester NY, Fairfield County CT
-  'philadelphia', 'exton', 'king of prussia', 'conshohocken', 'malvern', 'radnor', 'horsham',
+  'philadelphia', 'exton', 'bala cynwyd', 'oaks, pa', 'plymouth meeting', 'blue bell', 'cherry hill', 'camden', 'wilmington, pa', 'king of prussia', 'conshohocken', 'malvern', 'radnor', 'horsham',
   'fort washington', 'wayne, pa', 'westchester', 'white plains', 'purchase', 'rye brook',
   'tarrytown', 'armonk', 'stamford', 'greenwich', 'norwalk',
 ]
