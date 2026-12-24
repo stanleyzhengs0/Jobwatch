@@ -1,96 +1,59 @@
   ! Cribl: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Apollo.io: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Johnson & Johnson: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Merck: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Bank of America: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Comcast: TimeoutError: run time budget used up; skipping the rest of this board
-  ! CrowdStrike: TimeoutError: run time budget used up; skipping the rest of this board
+  ! Adobe: HTTP 429
+  ! NVIDIA: HTTP 429
+  ! Merck: HTTP 429
+  ! Bank of America: HTTP 429
+  ! S&P Global: HTTP 429
+  ! Zoetis: HTTP 429
+  ! Marsh McLennan: HTTP 429
+  ! Arch Capital Group: HTTP 429
+  ! Nationwide: HTTP 429
+  ! CrowdStrike: HTTP 429
+  ! Motorola Solutions: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Synchrony: HTTP 429
+  ! CME Group: HTTP 429
   ! Sanofi: HTTP 429
-  ! Novartis: TimeoutError: run time budget used up; skipping the rest of this board
+  ! Novartis: HTTP 429
   ! BD (Becton Dickinson): HTTP 429
-  ! Qualcomm: TimeoutError: run time budget used up; skipping the rest of this board
   ! Booz Allen Hamilton: HTTP 429
-  ! Markel: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Tokio Marine North America Services: TimeoutError: run time budget used up; skipping the rest of this board
+  ! Markel: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
-  ! AXIS Capital: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Northwestern Mutual: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Hudson River Trading: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Tower Research Capital: TimeoutError: run time budget used up; skipping the rest of this board
-  ! AQR Capital Management: TimeoutError: run time budget used up; skipping the rest of this board
-  ! IMC Trading: TimeoutError: run time budget used up; skipping the rest of this board
-  ! PDT Partners: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Five Rings: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Squarepoint Capital: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Engineers Gate: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Graham Capital Management: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Arcesium: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Monarch Money: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Discord: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Sentry: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Watershed: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Codecademy: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Astronomer: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Semgrep: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Cisco: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Red Hat: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Hewlett Packard Enterprise: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Thomson Reuters: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Organon: TimeoutError: run time budget used up; skipping the rest of this board
-  ! GSK: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Bayer: TimeoutError: run time budget used up; skipping the rest of this board
-  ! DTCC: TimeoutError: run time budget used up; skipping the rest of this board
-  ! JPMorganChase: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Barclays: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Nokia: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Jefferies: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Jefferies: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Broadridge: TimeoutError: run time budget used up; skipping the rest of this board
-  ! DraftKings: TimeoutError: run time budget used up; skipping the rest of this board
-  ! FanDuel: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Substack: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Nourish: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Rho: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Middesk: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Boost Insurance: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Highnote: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Synctera: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Mux: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Kong: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Stytch: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Harness: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Warp: TimeoutError: run time budget used up; skipping the rest of this board
-  ! LogRocket: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Morgan Stanley: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Etsy: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Cockroach Labs: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Zocdoc: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Capital One: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Prudential: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Ramp: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Stripe: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Squarespace: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Figma: TimeoutError: run time budget used up; skipping the rest of this board
-  ! Pinterest: TimeoutError: run time budget used up; skipping the rest of this board
+  ! AXIS Capital: HTTP 429
+  ! Northwestern Mutual: HTTP 429
+  ! Red Hat: HTTP 429
+  ! Hewlett Packard Enterprise: HTTP 429
+  ! Thomson Reuters: HTTP 429
+  ! Organon: HTTP 429
+  ! GSK: HTTP 429
+  ! JPMorganChase: HTTP 302 (redirects to ?)
+  ! Barclays: HTTP 429
+  ! Broadridge: HTTP 429
+  ! DraftKings: HTTP 429
+  ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Morgan Stanley: HTTP 429
+  ! Etsy: HTTP 429
+  ! Prudential: HTTP 429
 Hebbia                 25 open,   1 match
 Mercury                54 open,   3 match
 Plaid                 126 open,   4 match
 Glean                 111 open,   2 match
 Duolingo               61 open,   1 match
 Braze                 387 open,   3 match
-Datadog               379 open,   1 match
-MongoDB               444 open,   8 match
-Affirm                203 open,   9 match
+Datadog               378 open,   1 match
+MongoDB               443 open,   8 match
+Affirm                202 open,   9 match
 Spotify                 0 open,   0 match
-Toast                 308 open,   0 match
+Toast                 307 open,   0 match
 Alloy                  28 open,   0 match
 Clay                   54 open,   4 match
-Paxos                  25 open,   1 match
-iCapital              214 open,   0 match
+Paxos                  23 open,   1 match
+iCapital              213 open,   0 match
 Bluevine                2 open,   0 match
 Addepar               106 open,   5 match
 Persona                 9 open,   0 match
@@ -102,14 +65,14 @@ Supabase               78 open,   8 match
 PostHog                 6 open,   0 match
 LaunchDarkly           29 open,   0 match
 Ethos                  75 open,   0 match
-Openly                 10 open,   0 match
+Openly                  9 open,   0 match
 At-Bay                 23 open,   0 match
 Wealthfront            12 open,   2 match
-Brex                  278 open,   5 match
+Brex                  282 open,   5 match
 Chime                  75 open,   2 match
 Perplexity            152 open,  20 match
 Sierra                195 open,  10 match
-ElevenLabs             70 open,   6 match
+ElevenLabs             69 open,   6 match
 Notion                174 open,   9 match
 Replit                 31 open,   2 match
 Harvey                329 open,   2 match
@@ -118,8 +81,8 @@ Grafana Labs           97 open,   5 match
 Airtable               10 open,   0 match
 Hinge Health           75 open,   8 match
 Airbnb                198 open,   0 match
-Samsara               310 open,   6 match
-Twilio                110 open,   5 match
+Samsara               308 open,   6 match
+Twilio                111 open,   5 match
 Asana                 118 open,   0 match
 Dropbox                82 open,   2 match
 Reddit                170 open,  10 match
@@ -148,34 +111,28 @@ WorkOS                 29 open,   0 match
 Ironclad               27 open,   0 match
 Cresta                 57 open,   3 match
 Anyscale               21 open,   0 match
-Deepgram               35 open,   2 match
+Deepgram               36 open,   2 match
 Anthropic             736 open,  10 match
-OpenAI                885 open,  70 match
-Databricks            724 open,   0 match
+OpenAI                884 open,  70 match
+Databricks            721 open,   0 match
 Upstart                55 open,   5 match
 Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    23 open,   0 match
-Mastercard            109 open,   0 match
-Adobe                 211 open,   0 match
-NVIDIA                633 open,   3 match
-Salesforce            383 open,   3 match
-Fidelity Investments  164 open,   2 match
-S&P Global            233 open,   1 match
+Mastercard            112 open,   0 match
+Salesforce            382 open,   3 match
+Johnson & Johnson     182 open,   3 match
+Fidelity Investments  162 open,   2 match
 Disney                  3 open,   0 match
+Comcast                82 open,   5 match
 Nasdaq                  3 open,   0 match
-Zoetis                 11 open,   0 match
-Marsh McLennan        308 open,   0 match
-Guidewire             122 open,   3 match
-Arch Capital Group     47 open,   0 match
-Nationwide            115 open,   0 match
+Guidewire             122 open,   2 match
 Insurify               16 open,   0 match
 Wiz                    80 open,   0 match
 Huntress               45 open,   0 match
-Motorola Solutions    409 open,   3 match
 Autodesk                2 open,   0 match
 DuckDuckGo              7 open,   0 match
-The Trade Desk        160 open,   3 match
+The Trade Desk        159 open,   3 match
 Moloco                 45 open,   0 match
 EliseAI               120 open,   4 match
 Hightouch              82 open,   7 match
@@ -191,17 +148,56 @@ Point72               197 open,   2 match
 Jump Trading           57 open,   0 match
 Fora Travel            18 open,   0 match
 Render                 48 open,   4 match
-Gong                   65 open,   0 match
+Gong                   64 open,   0 match
 DRW                   138 open,   5 match
-Dataiku                32 open,   0 match
+Dataiku                33 open,   0 match
 ServiceNow              1 open,   0 match
-FactSet                68 open,   0 match
-CME Group              23 open,   0 match
+Synchrony              10 open,   0 match
+FactSet                67 open,   0 match
 Blackstone             23 open,   4 match
+Qualcomm                0 open,   0 match
+Tokio Marine North America Services    2 open,   1 match
 Ladder                  4 open,   0 match
+Hudson River Trading   80 open,   8 match
+Tower Research Capital   89 open,   5 match
+AQR Capital Management   42 open,   0 match
+IMC Trading           141 open,   1 match
+PDT Partners           16 open,   1 match
+Five Rings             22 open,   0 match
+Squarepoint Capital    84 open,   0 match
+Engineers Gate          7 open,   0 match
+Graham Capital Management   13 open,   1 match
+Arcesium               42 open,   1 match
+Monarch Money           7 open,   0 match
+Discord                27 open,   0 match
+Sentry                 32 open,   3 match
+Watershed              39 open,   1 match
+Codecademy              0 open,   0 match
+Astronomer             19 open,   1 match
+Semgrep                16 open,   0 match
+Cisco                 428 open,   0 match
+Bayer                   0 open,   0 match
+DTCC                  322 open,   5 match
+Nokia                 406 open,   0 match
+Jefferies             138 open,   0 match
+Jefferies             205 open,   1 match
+FanDuel               102 open,   1 match
+Nourish                79 open,   4 match
+Rho                    44 open,   1 match
+Middesk                15 open,   3 match
+Highnote                8 open,   0 match
+Kong                  138 open,   1 match
+Stytch                  0 open,   0 match
+Harness                59 open,   1 match
+Warp                    3 open,   1 match
+LogRocket               8 open,   0 match
+Cockroach Labs          7 open,   1 match
+Zocdoc                 63 open,   0 match
+Capital One           359 open,  39 match
+Ramp                  178 open,  19 match
+Stripe                724 open,   7 match
+Squarespace            28 open,   0 match
+Figma                 152 open,   5 match
+Pinterest             134 open,   2 match
 
-2 new match(es)
-  + [growth] LangChain: Senior Software Engineer, Database Reliability | fit 1 | Remote - Europe / New York, NY | $185K–$250K | posted 3h ago
-    https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3
-  + [large] Motorola Solutions: Sr Software Engineer, AI Agent Platform | fit 2 | Illinois Remote Work, More... | posted 3d ago
-    https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Illinois-Remote-Work/Sr-Software-Engineer--AI-Agent-Platform_R68335
+0 new match(es)
