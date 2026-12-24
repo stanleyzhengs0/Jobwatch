@@ -4,16 +4,15 @@
   ! Mastercard: HTTP 429
   ! Adobe: HTTP 429
   ! NVIDIA: HTTP 429
+  ! Merck: HTTP 429
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
-  ! Comcast: HTTP 429
+  ! Disney: HTTP 429
   ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
-  ! Arch Capital Group: HTTP 429
-  ! Nationwide: HTTP 429
   ! CrowdStrike: HTTP 429
   ! Motorola Solutions: HTTP 429
   ! Autodesk: HTTP 429
@@ -21,6 +20,7 @@
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synchrony: HTTP 429
   ! CME Group: HTTP 429
+  ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
   ! BD (Becton Dickinson): HTTP 429
@@ -35,6 +35,7 @@
   ! GSK: HTTP 429
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
+  ! DraftKings: HTTP 429
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
@@ -43,16 +44,16 @@
   ! Etsy: HTTP 429
   ! Prudential: HTTP 429
 Hebbia                 25 open,   1 match
-Mercury                55 open,   3 match
-Plaid                 125 open,   4 match
+Mercury                54 open,   3 match
+Plaid                 126 open,   4 match
 Glean                 110 open,   2 match
 Duolingo               61 open,   1 match
-Braze                 389 open,   3 match
-Datadog               380 open,   1 match
+Braze                 387 open,   3 match
+Datadog               379 open,   1 match
 MongoDB               445 open,   8 match
 Affirm                203 open,   9 match
 Spotify                 0 open,   0 match
-Toast                 311 open,   0 match
+Toast                 310 open,   0 match
 Alloy                  28 open,   0 match
 Clay                   54 open,   4 match
 Paxos                  25 open,   1 match
@@ -71,35 +72,35 @@ Ethos                  75 open,   0 match
 Openly                 10 open,   0 match
 At-Bay                 23 open,   0 match
 Wealthfront            12 open,   2 match
-Brex                  281 open,   5 match
-Chime                  74 open,   2 match
+Brex                  278 open,   5 match
+Chime                  75 open,   2 match
 Perplexity            152 open,  20 match
-Sierra                194 open,  10 match
-ElevenLabs             74 open,   6 match
-Notion                175 open,   9 match
+Sierra                195 open,  10 match
+ElevenLabs             70 open,   6 match
+Notion                174 open,   9 match
 Replit                 31 open,   2 match
-Harvey                323 open,   2 match
+Harvey                329 open,   2 match
 Vercel                 81 open,   4 match
 Grafana Labs           97 open,   5 match
-Airtable               11 open,   0 match
-Hinge Health           76 open,   9 match
+Airtable               10 open,   0 match
+Hinge Health           75 open,   8 match
 Airbnb                198 open,   0 match
-Samsara               307 open,   6 match
+Samsara               309 open,   6 match
 Twilio                110 open,   5 match
-Asana                 114 open,   0 match
+Asana                 115 open,   0 match
 Dropbox                82 open,   2 match
 Reddit                170 open,  10 match
 Elastic               315 open,   0 match
 Lyft                  155 open,   0 match
 Roblox                256 open,   0 match
-LangChain              99 open,   7 match
-Abridge                36 open,   0 match
+LangChain              98 open,   7 match
+Abridge                37 open,   0 match
 Fetch Pet Insurance    46 open,   0 match
 Runway                  3 open,   0 match
 Rogo                   99 open,   5 match
 Kalshi                 28 open,   4 match
 Public.com              5 open,   0 match
-Baseten               116 open,  26 match
+Baseten               118 open,  26 match
 Fireworks AI          100 open,   9 match
 Together AI            81 open,   0 match
 Cognition             188 open,   5 match
@@ -107,25 +108,26 @@ Decagon                86 open,   4 match
 Suno                   44 open,   0 match
 Exa                    68 open,   1 match
 Column                 27 open,   0 match
-Faire                  68 open,   0 match
-Tailscale              99 open,   7 match
-Chainguard             87 open,   1 match
+Faire                  69 open,   0 match
+Tailscale             102 open,   8 match
+Chainguard             85 open,   1 match
 WorkOS                 29 open,   0 match
 Ironclad               27 open,   0 match
 Cresta                 57 open,   3 match
 Anyscale               21 open,   0 match
 Deepgram               35 open,   2 match
-Anthropic             735 open,  10 match
-OpenAI                888 open,  70 match
-Databricks            725 open,   0 match
+Anthropic             736 open,  10 match
+OpenAI                885 open,  70 match
+Databricks            721 open,   0 match
 Upstart                55 open,   5 match
 Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    23 open,   0 match
-Salesforce            385 open,   3 match
-Johnson & Johnson     184 open,   3 match
-Merck                 111 open,   0 match
-Disney                  3 open,   0 match
+Salesforce            384 open,   3 match
+Johnson & Johnson     185 open,   2 match
+Comcast                84 open,   5 match
+Arch Capital Group     47 open,   0 match
+Nationwide            116 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    80 open,   0 match
 Huntress               45 open,   0 match
@@ -139,19 +141,18 @@ Box                   131 open,   0 match
 The New York Times    120 open,   1 match
 Hudl                   56 open,   1 match
 Everlaw                36 open,   0 match
-Grow Therapy           35 open,   1 match
+Grow Therapy           34 open,   1 match
 Doximity               14 open,   2 match
 Thumbtack              32 open,   1 match
 Point72               195 open,   2 match
 Jump Trading           57 open,   0 match
 Fora Travel            18 open,   0 match
-Render                 47 open,   4 match
+Render                 48 open,   4 match
 Gong                   65 open,   0 match
 DRW                   138 open,   5 match
 Dataiku                33 open,   0 match
 ServiceNow              1 open,   0 match
 FactSet                66 open,   0 match
-Blackstone             23 open,   4 match
 Qualcomm                0 open,   0 match
 Tokio Marine North America Services    2 open,   1 match
 Philadelphia Insurance Companies    0 open,   0 match
@@ -176,11 +177,10 @@ Semgrep                16 open,   0 match
 Organon                 0 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  322 open,   5 match
-JPMorganChase         501 open,   9 match
-Nokia                 407 open,   0 match
+JPMorganChase         499 open,   9 match
+Nokia                 405 open,   0 match
 Jefferies             141 open,   0 match
-Jefferies             207 open,   1 match
-DraftKings              7 open,   0 match
+Jefferies             206 open,   1 match
 FanDuel               102 open,   1 match
 Nourish                79 open,   4 match
 Rho                    45 open,   1 match
@@ -201,7 +201,7 @@ Figma                 152 open,   5 match
 Pinterest             130 open,   2 match
 
 2 new match(es)
-  + [large] Johnson & Johnson: Sr AI Full Stack Engineer- FDE | fit 20 | Raritan, New Jersey, United States of America | $96K–$155K | posted 21h ago
-    https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/Sr-AI-Full-Stack-Engineer--FDE_R-116346-1
-  + [large] Johnson & Johnson: AI Full Stack Engineer- FDE | fit 18 | Raritan, New Jersey, United States of America | $81K–$131K | asks 4+ yrs | posted 21h ago
-    https://jj.wd5.myworkdayjobs.com/JJ/job/Raritan-New-Jersey-United-States-of-America/AI-Full-Stack-Engineer--FDE_R-116349-1
+  + [growth] Tailscale: Software Engineer, Infrastructure & Tooling | fit 11 | Remote (United States) | $163K–$204K | posted 1h ago
+    https://job-boards.greenhouse.io/tailscale/jobs/4766957005
+  + [large] Comcast: Comcast Cybersecurity: Sr. Software Engineer | fit 16 | PA - Philadelphia, 1701 John F Kennedy Blvd | asks 2+ yrs (stretch: senior title) | posted 26h ago
+    https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1701-John-F-Kennedy-Blvd/Comcast-Cybersecurity--Sr-Software-Engineer_R450776
