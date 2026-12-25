@@ -1,10 +1,8 @@
   ! Cribl: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Apollo.io: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Mastercard: HTTP 429
   ! NVIDIA: HTTP 429
   ! Johnson & Johnson: HTTP 429
-  ! Merck: HTTP 429
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
@@ -15,11 +13,13 @@
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
   ! Arch Capital Group: HTTP 429
+  ! Nationwide: HTTP 429
   ! CrowdStrike: HTTP 429
   ! Motorola Solutions: HTTP 429
   ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Synchrony: HTTP 429
   ! CME Group: HTTP 429
   ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
@@ -29,6 +29,7 @@
   ! Markel: HTTP 429
   ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
+  ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
   ! Red Hat: HTTP 429
@@ -46,6 +47,7 @@
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
   ! Etsy: HTTP 429
+  ! Prudential: HTTP 429
 Hebbia                 25 open,   1 match
 Mercury                54 open,   3 match
 Plaid                 126 open,   4 match
@@ -79,7 +81,7 @@ Brex                  283 open,   5 match
 Chime                  75 open,   2 match
 Perplexity            152 open,  20 match
 Sierra                195 open,  10 match
-ElevenLabs             69 open,   6 match
+ElevenLabs             68 open,   6 match
 Notion                174 open,   9 match
 Replit                 31 open,   2 match
 Harvey                329 open,   2 match
@@ -103,7 +105,7 @@ Runway                  3 open,   0 match
 Rogo                   99 open,   5 match
 Kalshi                 28 open,   4 match
 Public.com              5 open,   0 match
-Baseten               117 open,  26 match
+Baseten               118 open,  26 match
 Fireworks AI          101 open,   9 match
 Together AI            81 open,   0 match
 Cognition             188 open,   5 match
@@ -126,9 +128,10 @@ Upstart                55 open,   5 match
 Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    23 open,   0 match
+Mastercard            107 open,   0 match
 Adobe                 211 open,   0 match
-Salesforce            382 open,   3 match
-Nationwide            115 open,   0 match
+Salesforce            383 open,   3 match
+Merck                 101 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    80 open,   0 match
 Huntress               45 open,   0 match
@@ -138,10 +141,10 @@ Moloco                 45 open,   0 match
 EliseAI               120 open,   4 match
 Hightouch              82 open,   7 match
 Celonis               249 open,   0 match
-Box                   131 open,   0 match
+Box                   130 open,   0 match
 The New York Times    120 open,   1 match
 Hudl                   56 open,   1 match
-Everlaw                36 open,   0 match
+Everlaw                35 open,   0 match
 Grow Therapy           34 open,   1 match
 Doximity               14 open,   2 match
 Thumbtack              32 open,   1 match
@@ -149,15 +152,13 @@ Point72               202 open,   2 match
 Jump Trading           57 open,   0 match
 Fora Travel            18 open,   0 match
 Render                 48 open,   4 match
-Gong                   64 open,   0 match
+Gong                   63 open,   0 match
 DRW                   138 open,   5 match
 Dataiku                33 open,   0 match
 ServiceNow              1 open,   0 match
-Synchrony              10 open,   0 match
 FactSet                65 open,   0 match
 Qualcomm                0 open,   0 match
 Ladder                  4 open,   0 match
-AXIS Capital           57 open,   0 match
 Hudson River Trading   80 open,   8 match
 Tower Research Capital   89 open,   5 match
 AQR Capital Management   42 open,   0 match
@@ -177,7 +178,7 @@ Astronomer             19 open,   1 match
 Semgrep                16 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  322 open,   5 match
-Nokia                 406 open,   0 match
+Nokia                 405 open,   0 match
 Jefferies             138 open,   0 match
 Jefferies             206 open,   1 match
 FanDuel               102 open,   1 match
@@ -193,9 +194,8 @@ LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 63 open,   0 match
 Capital One           361 open,  38 match
-Prudential             28 open,   0 match
 Ramp                  178 open,  19 match
-Stripe                724 open,   7 match
+Stripe                722 open,   7 match
 Squarespace            28 open,   0 match
 Figma                 152 open,   5 match
 Pinterest             139 open,   2 match
