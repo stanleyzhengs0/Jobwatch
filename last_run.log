@@ -1,14 +1,15 @@
   ! Cribl: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Apollo.io: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Mastercard: HTTP 429
+  ! Adobe: HTTP 429
   ! NVIDIA: HTTP 429
   ! Johnson & Johnson: HTTP 429
+  ! Merck: HTTP 429
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
-  ! Comcast: HTTP 429
-  ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
@@ -27,7 +28,6 @@
   ! BD (Becton Dickinson): HTTP 429
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
-  ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
@@ -81,7 +81,7 @@ Brex                  283 open,   5 match
 Chime                  75 open,   2 match
 Perplexity            152 open,  20 match
 Sierra                195 open,  10 match
-ElevenLabs             68 open,   6 match
+ElevenLabs             66 open,   6 match
 Notion                174 open,   9 match
 Replit                 31 open,   2 match
 Harvey                329 open,   2 match
@@ -128,10 +128,9 @@ Upstart                55 open,   5 match
 Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    23 open,   0 match
-Mastercard            107 open,   0 match
-Adobe                 211 open,   0 match
-Salesforce            383 open,   3 match
-Merck                 101 open,   0 match
+Salesforce            382 open,   3 match
+Comcast                80 open,   5 match
+Nasdaq                  3 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    80 open,   0 match
 Huntress               45 open,   0 match
@@ -144,7 +143,7 @@ Celonis               249 open,   0 match
 Box                   130 open,   0 match
 The New York Times    120 open,   1 match
 Hudl                   56 open,   1 match
-Everlaw                35 open,   0 match
+Everlaw                34 open,   0 match
 Grow Therapy           34 open,   1 match
 Doximity               14 open,   2 match
 Thumbtack              32 open,   1 match
@@ -154,10 +153,11 @@ Fora Travel            18 open,   0 match
 Render                 48 open,   4 match
 Gong                   63 open,   0 match
 DRW                   138 open,   5 match
-Dataiku                33 open,   0 match
+Dataiku                32 open,   0 match
 ServiceNow              1 open,   0 match
-FactSet                65 open,   0 match
+FactSet                66 open,   0 match
 Qualcomm                0 open,   0 match
+Tokio Marine North America Services    2 open,   1 match
 Ladder                  4 open,   0 match
 Hudson River Trading   80 open,   8 match
 Tower Research Capital   89 open,   5 match
@@ -193,9 +193,9 @@ Warp                    3 open,   1 match
 LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 63 open,   0 match
-Capital One           361 open,  38 match
+Capital One           360 open,  38 match
 Ramp                  178 open,  19 match
-Stripe                722 open,   7 match
+Stripe                721 open,   7 match
 Squarespace            28 open,   0 match
 Figma                 152 open,   5 match
 Pinterest             139 open,   2 match
