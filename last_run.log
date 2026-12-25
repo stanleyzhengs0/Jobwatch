@@ -5,11 +5,12 @@
   ! Adobe: HTTP 429
   ! NVIDIA: HTTP 429
   ! Johnson & Johnson: HTTP 429
-  ! Merck: HTTP 429
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
+  ! Comcast: HTTP 429
+  ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
@@ -28,6 +29,7 @@
   ! BD (Becton Dickinson): HTTP 429
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
+  ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
@@ -53,7 +55,7 @@ Mercury                54 open,   3 match
 Plaid                 126 open,   4 match
 Glean                 111 open,   2 match
 Duolingo               61 open,   1 match
-Braze                 387 open,   3 match
+Braze                 386 open,   3 match
 Datadog               375 open,   1 match
 MongoDB               441 open,   8 match
 Affirm                202 open,   9 match
@@ -90,7 +92,7 @@ Grafana Labs           97 open,   5 match
 Airtable               10 open,   0 match
 Hinge Health           75 open,   8 match
 Airbnb                198 open,   0 match
-Samsara               308 open,   6 match
+Samsara               314 open,   6 match
 Twilio                111 open,   5 match
 Asana                 117 open,   0 match
 Dropbox                82 open,   2 match
@@ -129,8 +131,7 @@ Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    23 open,   0 match
 Salesforce            382 open,   3 match
-Comcast                80 open,   5 match
-Nasdaq                  3 open,   0 match
+Merck                  96 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    80 open,   0 match
 Huntress               45 open,   0 match
@@ -155,9 +156,8 @@ Gong                   63 open,   0 match
 DRW                   138 open,   5 match
 Dataiku                32 open,   0 match
 ServiceNow              1 open,   0 match
-FactSet                66 open,   0 match
+FactSet                67 open,   0 match
 Qualcomm                0 open,   0 match
-Tokio Marine North America Services    2 open,   1 match
 Ladder                  4 open,   0 match
 Hudson River Trading   80 open,   8 match
 Tower Research Capital   89 open,   5 match
@@ -198,6 +198,6 @@ Ramp                  178 open,  19 match
 Stripe                721 open,   7 match
 Squarespace            28 open,   0 match
 Figma                 152 open,   5 match
-Pinterest             139 open,   2 match
+Pinterest             136 open,   2 match
 
 0 new match(es)
