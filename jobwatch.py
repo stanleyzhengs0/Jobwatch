@@ -40,7 +40,7 @@ CONFIG_PATH = HERE / "config.toml"
 STATE_PATH = HERE / "seen.json"
 USER_AGENT = "jobwatch/1.0 (personal job alert script)"
 NOW = datetime.now(timezone.utc)
-DEADLINE = time.time() + float(os.environ.get("JOBWATCH_BUDGET_SECONDS", 25 * 60))  # stop fetching after this
+DEADLINE = time.time() + float(os.environ.get("JOBWATCH_BUDGET_SECONDS", 38 * 60))  # stop fetching after this
 
 
 # --------------------------------------------------------------------------- data
