@@ -10,6 +10,7 @@
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
   ! Disney: HTTP 429
+  ! Nasdaq: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
   ! Arch Capital Group: HTTP 429
@@ -21,7 +22,6 @@
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synchrony: HTTP 429
   ! CME Group: HTTP 429
-  ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
   ! BD (Becton Dickinson): HTTP 429
@@ -30,16 +30,15 @@
   ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
-  ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
   ! Red Hat: HTTP 429
   ! Hewlett Packard Enterprise: HTTP 429
   ! Thomson Reuters: HTTP 429
-  ! Organon: HTTP 429
   ! GSK: HTTP 429
   ! JPMorganChase: HTTP 302 (redirects to ?)
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
+  ! DraftKings: HTTP 429
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
@@ -128,8 +127,7 @@ Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    23 open,   0 match
 Salesforce            382 open,   3 match
-Comcast                75 open,   5 match
-Nasdaq                  3 open,   0 match
+Comcast                74 open,   4 match
 Zoetis                 11 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    80 open,   0 match
@@ -156,8 +154,10 @@ DRW                   138 open,   5 match
 Dataiku                32 open,   0 match
 ServiceNow              1 open,   0 match
 FactSet                67 open,   0 match
+Blackstone             23 open,   4 match
 Qualcomm                0 open,   0 match
 Ladder                  4 open,   0 match
+Northwestern Mutual    12 open,   0 match
 Hudson River Trading   80 open,   8 match
 Tower Research Capital   89 open,   5 match
 AQR Capital Management   42 open,   0 match
@@ -175,12 +175,12 @@ Watershed              39 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             19 open,   1 match
 Semgrep                16 open,   0 match
+Organon                 0 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  322 open,   5 match
 Nokia                 404 open,   0 match
 Jefferies             138 open,   0 match
 Jefferies             206 open,   1 match
-DraftKings              7 open,   0 match
 FanDuel               102 open,   1 match
 Nourish                79 open,   4 match
 Rho                    44 open,   1 match
@@ -193,11 +193,11 @@ Warp                    3 open,   1 match
 LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 63 open,   0 match
-Capital One           360 open,  38 match
+Capital One           359 open,  38 match
 Ramp                  178 open,  19 match
 Stripe                721 open,   7 match
 Squarespace            28 open,   0 match
 Figma                 152 open,   5 match
-Pinterest             136 open,   2 match
+Pinterest             135 open,   2 match
 
 0 new match(es)
