@@ -1,49 +1,42 @@
   ! Cribl: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Apollo.io: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Mastercard: HTTP 429
   ! Adobe: HTTP 429
   ! NVIDIA: HTTP 429
-  ! Johnson & Johnson: HTTP 429
+  ! Merck: HTTP 429
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
   ! Comcast: HTTP 429
-  ! Nasdaq: HTTP 429
-  ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
   ! Arch Capital Group: HTTP 429
   ! Nationwide: HTTP 429
-  ! CrowdStrike: HTTP 429
   ! Motorola Solutions: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Synchrony: HTTP 429
   ! CME Group: HTTP 429
+  ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
   ! BD (Becton Dickinson): HTTP 429
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
-  ! Tokio Marine North America Services: HTTP 429
-  ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Cisco: HTTP 429
-  ! Red Hat: HTTP 429
   ! Hewlett Packard Enterprise: HTTP 429
-  ! Thomson Reuters: HTTP 429
   ! Organon: HTTP 429
   ! GSK: HTTP 429
   ! JPMorganChase: HTTP 302 (redirects to ?)
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
+  ! DraftKings: HTTP 429
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
-  ! Etsy: HTTP 429
-  ! Prudential: HTTP 429
 Hebbia                 25 open,   1 match
 Mercury                54 open,   3 match
 Plaid                 126 open,   4 match
@@ -86,12 +79,12 @@ Grafana Labs           97 open,   5 match
 Airtable               10 open,   0 match
 Hinge Health           73 open,   7 match
 Airbnb                198 open,   0 match
-Samsara               319 open,   6 match
+Samsara               321 open,   6 match
 Twilio                111 open,   5 match
 Asana                 117 open,   0 match
 Dropbox                82 open,   2 match
 Reddit                170 open,  10 match
-Elastic               316 open,   0 match
+Elastic               315 open,   0 match
 Lyft                  154 open,   0 match
 Roblox                254 open,   0 match
 LangChain              99 open,   8 match
@@ -118,28 +111,30 @@ Cresta                 57 open,   3 match
 Anyscale               21 open,   0 match
 Deepgram               36 open,   2 match
 Anthropic             738 open,  10 match
-OpenAI                878 open,  70 match
-Databricks            717 open,   0 match
+OpenAI                877 open,  70 match
+Databricks            716 open,   0 match
 Upstart                55 open,   5 match
 Hippo                  24 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    23 open,   0 match
-Mastercard            107 open,   0 match
-Salesforce            382 open,   3 match
-Merck                  90 open,   0 match
+Salesforce            381 open,   3 match
+Johnson & Johnson     175 open,   3 match
 Disney                  3 open,   0 match
+Nasdaq                  3 open,   0 match
+Zoetis                 11 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    79 open,   0 match
 Huntress               45 open,   0 match
+CrowdStrike           209 open,  19 match
 Autodesk                2 open,   0 match
 DuckDuckGo              7 open,   0 match
 The Trade Desk        159 open,   3 match
 Moloco                 45 open,   0 match
 EliseAI               120 open,   4 match
 Hightouch              82 open,   7 match
-Celonis               252 open,   0 match
+Celonis               255 open,   0 match
 Box                   130 open,   0 match
-The New York Times    120 open,   1 match
+The New York Times    121 open,   1 match
 Hudl                   56 open,   1 match
 Everlaw                34 open,   0 match
 Grow Therapy           34 open,   1 match
@@ -153,9 +148,11 @@ Gong                   63 open,   0 match
 DRW                   138 open,   5 match
 Dataiku                32 open,   0 match
 ServiceNow              1 open,   0 match
+Synchrony              10 open,   0 match
 FactSet                66 open,   0 match
-Blackstone             23 open,   5 match
 Qualcomm                0 open,   0 match
+Tokio Marine North America Services    2 open,   1 match
+Philadelphia Insurance Companies    0 open,   0 match
 Ladder                  4 open,   0 match
 Northwestern Mutual    12 open,   0 match
 Hudson River Trading   80 open,   8 match
@@ -175,12 +172,13 @@ Watershed              39 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             19 open,   1 match
 Semgrep                16 open,   0 match
+Red Hat                93 open,   0 match
+Thomson Reuters       229 open,   6 match
 Bayer                   0 open,   0 match
 DTCC                  322 open,   5 match
 Nokia                 404 open,   0 match
 Jefferies             138 open,   0 match
 Jefferies             204 open,   1 match
-DraftKings              6 open,   0 match
 FanDuel               102 open,   1 match
 Nourish                79 open,   4 match
 Rho                    44 open,   1 match
@@ -191,13 +189,17 @@ Stytch                  0 open,   0 match
 Harness                60 open,   1 match
 Warp                    3 open,   1 match
 LogRocket               8 open,   0 match
+Etsy                   16 open,   1 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 63 open,   0 match
 Capital One           359 open,  38 match
+Prudential             28 open,   0 match
 Ramp                  178 open,  19 match
-Stripe                721 open,   7 match
+Stripe                722 open,   7 match
 Squarespace            28 open,   0 match
 Figma                 152 open,   5 match
 Pinterest             135 open,   2 match
 
-0 new match(es)
+1 new match(es)
+  + [large] CrowdStrike: Software Engineer, Product Security - Security Automation (Remote) | USA - Remote, MO | posted 3d ago
+    https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-MO/Software-Engineer--Product-Security---Security-Automation--Remote-_R31004
