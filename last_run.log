@@ -48,9 +48,7 @@
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Morgan Stanley: HTTP 429
   ! Etsy: HTTP 429
-  ! Prudential: HTTP 429
 Hebbia                 25 open,   1 match
 Mercury                54 open,   3 match
 Plaid                 126 open,   4 match
@@ -93,7 +91,7 @@ Grafana Labs           97 open,   5 match
 Airtable               10 open,   0 match
 Hinge Health           73 open,   7 match
 Airbnb                198 open,   0 match
-Samsara               313 open,   6 match
+Samsara               314 open,   6 match
 Twilio                111 open,   5 match
 Asana                 117 open,   0 match
 Dropbox                82 open,   2 match
@@ -191,9 +189,11 @@ Stytch                  0 open,   0 match
 Harness                60 open,   1 match
 Warp                    3 open,   1 match
 LogRocket               8 open,   0 match
+Morgan Stanley        146 open,   4 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 63 open,   0 match
 Capital One           359 open,  38 match
+Prudential             28 open,   0 match
 Ramp                  178 open,  19 match
 Stripe                721 open,   7 match
 Squarespace            28 open,   0 match
