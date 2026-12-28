@@ -1515,6 +1515,92 @@ slug = "pru/wd5/Careers"
 rating = 3.7
 size = "large"
 
+# ---- Unrated startups (too few Glassdoor reviews to rate; added Dec 2026) ----
+
+[[companies]]
+name = "Stainless"   # API SDK generator; NYC
+ats = "ashby"
+slug = "stainless"
+size = "startup"
+
+[[companies]]
+name = "Rillet"   # AI accounting; NYC
+ats = "ashby"
+slug = "rillet"
+size = "startup"
+
+[[companies]]
+name = "Modal"   # serverless compute; NYC/SF
+ats = "ashby"
+slug = "modal"
+size = "growth"
+
+[[companies]]
+name = "Tennr"   # healthcare AI; NYC
+ats = "ashby"
+slug = "tennr"
+size = "startup"
+
+[[companies]]
+name = "Comulate"   # insurance-agency AI; NYC
+ats = "ashby"
+slug = "comulate"
+size = "startup"
+
+[[companies]]
+name = "Sixfold"   # AI underwriting for insurers; NYC
+ats = "ashby"
+slug = "sixfold"
+size = "startup"
+
+[[companies]]
+name = "Federato"   # insurance underwriting platform; remote
+ats = "ashby"
+slug = "federato"
+size = "startup"
+
+[[companies]]
+name = "Openly"   # home insurance; remote
+ats = "greenhouse"
+slug = "openly"
+size = "growth"
+
+[[companies]]
+name = "Hippo"   # home insurance
+ats = "greenhouse"
+slug = "hippo"
+size = "growth"
+
+[[companies]]
+name = "Coalition"   # cyber insurance
+ats = "ashby"
+slug = "coalition"
+size = "growth"
+
+[[companies]]
+name = "Column Tax"   # tax APIs; NYC
+ats = "ashby"
+slug = "columntax"
+size = "startup"
+
+[[companies]]
+name = "Graphite"   # code review tooling; NYC
+ats = "ashby"
+slug = "graphite"
+size = "startup"
+
+[[companies]]
+name = "Profound"   # AI search analytics; NYC
+ats = "ashby"
+slug = "profound"
+size = "startup"
+
+[[companies]]
+name = "Basis"   # AI for accounting firms; NYC
+ats = "ashby"
+slug = "basis"
+size = "startup"
+
 # ---- Checked and below the bar (under 3.6) (kept so you know why they're excluded; never fetched) ----
 
 [[companies]]
