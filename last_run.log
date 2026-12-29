@@ -1,27 +1,20 @@
   ! Cribl: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Whatnot: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Apollo.io: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Mastercard: HTTP 429
-  ! Adobe: HTTP 429
-  ! NVIDIA: HTTP 429
   ! Johnson & Johnson: HTTP 429
   ! Merck: HTTP 429
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
-  ! Comcast: HTTP 429
+  ! Disney: HTTP 429
   ! Nasdaq: HTTP 429
-  ! Zoetis: HTTP 429
-  ! Marsh McLennan: HTTP 429
-  ! Guidewire: HTTP 429
-  ! Arch Capital Group: HTTP 429
   ! Nationwide: HTTP 429
   ! CrowdStrike: HTTP 429
   ! Motorola Solutions: HTTP 429
   ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
-  ! Synchrony: HTTP 429
+  ! CME Group: HTTP 429
   ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
@@ -29,16 +22,17 @@
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
   ! Tokio Marine North America Services: HTTP 429
+  ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
   ! Red Hat: HTTP 429
   ! Hewlett Packard Enterprise: HTTP 429
   ! Thomson Reuters: HTTP 429
-  ! Organon: HTTP 429
   ! GSK: HTTP 429
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
+  ! DraftKings: HTTP 429
   ! Substack: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Boost Insurance: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synctera: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
@@ -54,8 +48,8 @@ Plaid                 126 open,   4 match
 Glean                 111 open,   2 match
 Duolingo               61 open,   1 match
 Braze                 387 open,   3 match
-Datadog               374 open,   1 match
-MongoDB               436 open,   8 match
+Datadog               375 open,   1 match
+MongoDB               433 open,   8 match
 Affirm                197 open,   8 match
 Spotify                 0 open,   0 match
 Toast                 299 open,   0 match
@@ -76,7 +70,7 @@ LaunchDarkly           29 open,   0 match
 Ethos                  77 open,   0 match
 Openly                  8 open,   0 match
 At-Bay                 24 open,   0 match
-Wealthfront            12 open,   2 match
+Wealthfront            13 open,   2 match
 Brex                  283 open,   5 match
 Chime                  75 open,   2 match
 Perplexity            153 open,  20 match
@@ -90,7 +84,7 @@ Grafana Labs           92 open,   5 match
 Airtable               10 open,   0 match
 Hinge Health           71 open,   7 match
 Airbnb                198 open,   0 match
-Samsara               318 open,   6 match
+Samsara               317 open,   6 match
 Twilio                111 open,   5 match
 Asana                 117 open,   0 match
 Dropbox                84 open,   2 match
@@ -102,7 +96,7 @@ LangChain             100 open,   8 match
 Abridge                36 open,   0 match
 Fetch Pet Insurance    47 open,   0 match
 Runway                  3 open,   0 match
-Rogo                   99 open,   5 match
+Rogo                  100 open,   5 match
 Kalshi                 28 open,   4 match
 Public.com              5 open,   0 match
 Baseten               118 open,  26 match
@@ -123,13 +117,20 @@ Anyscale               21 open,   0 match
 Deepgram               37 open,   2 match
 Anthropic             737 open,  10 match
 OpenAI                874 open,  70 match
-Databricks            701 open,   0 match
+Databricks            696 open,   0 match
 Upstart                55 open,   5 match
 Hippo                  26 open,   0 match
 Zapier                  2 open,   0 match
 Greenhouse Software    23 open,   0 match
-Salesforce            377 open,   3 match
-Disney                  3 open,   0 match
+Mastercard            104 open,   0 match
+Adobe                 213 open,   0 match
+NVIDIA                634 open,   4 match
+Salesforce            376 open,   3 match
+Comcast                77 open,   6 match
+Zoetis                  9 open,   0 match
+Marsh McLennan        306 open,   0 match
+Guidewire             121 open,   2 match
+Arch Capital Group     47 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    78 open,   0 match
 Huntress               43 open,   0 match
@@ -154,35 +155,34 @@ Gong                   63 open,   0 match
 DRW                   137 open,   5 match
 Dataiku                32 open,   0 match
 ServiceNow              1 open,   0 match
+Synchrony               9 open,   0 match
 FactSet                63 open,   0 match
-CME Group              22 open,   0 match
 Qualcomm                0 open,   0 match
-Philadelphia Insurance Companies    0 open,   0 match
 Ladder                  4 open,   0 match
 Hudson River Trading   76 open,   8 match
-Tower Research Capital   89 open,   5 match
+Tower Research Capital   87 open,   5 match
 AQR Capital Management   42 open,   0 match
-IMC Trading           140 open,   1 match
+IMC Trading           141 open,   1 match
 PDT Partners           16 open,   1 match
 Five Rings             22 open,   0 match
 Squarepoint Capital    84 open,   0 match
 Engineers Gate          7 open,   0 match
 Graham Capital Management   13 open,   1 match
-Arcesium               42 open,   1 match
+Arcesium               44 open,   1 match
 Monarch Money           7 open,   0 match
 Discord                26 open,   0 match
 Sentry                 32 open,   3 match
-Watershed              39 open,   1 match
+Watershed              38 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             15 open,   0 match
 Semgrep                16 open,   0 match
+Organon                 0 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  322 open,   5 match
-JPMorganChase         507 open,  10 match
-Nokia                 404 open,   0 match
+JPMorganChase         506 open,  10 match
+Nokia                 405 open,   0 match
 Jefferies             138 open,   0 match
 Jefferies             203 open,   1 match
-DraftKings              7 open,   0 match
 FanDuel               102 open,   1 match
 Nourish                77 open,   4 match
 Rho                    42 open,   1 match
@@ -195,7 +195,7 @@ Warp                    3 open,   1 match
 LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 64 open,   0 match
-Capital One           357 open,  38 match
+Capital One           356 open,  38 match
 Rillet                 46 open,   2 match
 Modal                  73 open,   2 match
 Tennr                  29 open,   3 match
@@ -206,6 +206,10 @@ Squarespace            28 open,   0 match
 Figma                 152 open,   5 match
 Pinterest             135 open,   2 match
 
-1 new match(es)
-  + [large] Capital One: Full-stack Engineer 4 (Java, Scala, AWS) | fit 17 | New York, NY / McLean, VA | $197K–$225K | asks 1+ yrs | posted 25h ago
-    https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Java--Scala--AWS-_R1001303-1
+3 new match(es)
+  + [large] Comcast: Senior Cloud Platform Engineer | fit 10 | PA - Philadelphia, 1800 Arch St / PA - West Chester, 1354 Boot Rd / CO - Englewood, 183 Inverness Dr West | $119K–$179K | posted 32h ago
+    https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/PA---Philadelphia-1800-Arch-St/OpenStack-Platform-Engineer--Eng4-_R437621
+  + [large] NVIDIA: System Software Engineer | US, CA, Remote | posted 24h ago
+    https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/System-Software-Engineer_JR2032388
+  + [large] NVIDIA: Senior System Software Engineer | fit 2 | US, CA, Remote | posted 32h ago
+    https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-System-Software-Engineer_JR2032382
