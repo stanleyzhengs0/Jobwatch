@@ -9,6 +9,7 @@
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
+  ! Disney: HTTP 429
   ! Comcast: HTTP 429
   ! Nasdaq: HTTP 429
   ! Zoetis: HTTP 429
@@ -21,12 +22,15 @@
   ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Synchrony: HTTP 429
+  ! CME Group: HTTP 429
   ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
   ! Novartis: HTTP 429
   ! BD (Becton Dickinson): HTTP 429
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
+  ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
@@ -45,6 +49,7 @@
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
   ! Etsy: HTTP 429
+  ! Prudential: HTTP 429
   ! Openly: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Hippo: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
 Hebbia                 25 open,   1 match
@@ -53,8 +58,8 @@ Plaid                 123 open,   4 match
 Glean                 112 open,   2 match
 Duolingo               61 open,   1 match
 Braze                 384 open,   3 match
-Datadog               374 open,   1 match
-MongoDB               431 open,   8 match
+Datadog               373 open,   1 match
+MongoDB               430 open,   8 match
 Affirm                199 open,   8 match
 Spotify                 0 open,   0 match
 Toast                 298 open,   0 match
@@ -74,22 +79,22 @@ PostHog                 6 open,   0 match
 LaunchDarkly           28 open,   0 match
 Ethos                  76 open,   0 match
 Openly                  8 open,   0 match
-At-Bay                 25 open,   0 match
+At-Bay                 26 open,   0 match
 Wealthfront            13 open,   2 match
 Brex                  283 open,   5 match
 Chime                  75 open,   2 match
 Perplexity            153 open,  20 match
-Sierra                195 open,  10 match
+Sierra                196 open,  10 match
 ElevenLabs             67 open,   6 match
 Notion                174 open,   9 match
 Replit                 31 open,   2 match
-Harvey                324 open,   2 match
+Harvey                322 open,   2 match
 Vercel                 82 open,   4 match
 Grafana Labs           92 open,   5 match
 Airtable               10 open,   0 match
 Hinge Health           71 open,   7 match
 Airbnb                197 open,   0 match
-Samsara               315 open,   5 match
+Samsara               314 open,   5 match
 Twilio                111 open,   5 match
 Asana                 117 open,   0 match
 Dropbox                87 open,   2 match
@@ -122,13 +127,12 @@ Anyscale               21 open,   0 match
 Deepgram               37 open,   2 match
 Anthropic             735 open,  10 match
 OpenAI                875 open,  70 match
-Databricks            686 open,   0 match
+Databricks            685 open,   0 match
 Upstart                55 open,   5 match
 Hippo                  26 open,   0 match
 Zapier                  1 open,   0 match
 Greenhouse Software    23 open,   0 match
-Salesforce            378 open,   3 match
-Disney                  3 open,   0 match
+Salesforce            377 open,   3 match
 Insurify               16 open,   0 match
 Wiz                    78 open,   0 match
 Huntress               43 open,   0 match
@@ -137,8 +141,8 @@ The Trade Desk        157 open,   3 match
 Moloco                 45 open,   0 match
 EliseAI               119 open,   4 match
 Hightouch              82 open,   7 match
-Celonis               247 open,   0 match
-Box                   132 open,   0 match
+Celonis               245 open,   0 match
+Box                   131 open,   0 match
 The New York Times    121 open,   1 match
 Hudl                   56 open,   1 match
 Everlaw                34 open,   0 match
@@ -153,16 +157,13 @@ Gong                   63 open,   0 match
 DRW                   138 open,   5 match
 Dataiku                33 open,   0 match
 ServiceNow              1 open,   0 match
-Synchrony               8 open,   0 match
 FactSet                63 open,   0 match
-CME Group              19 open,   0 match
 Qualcomm                0 open,   0 match
-Tokio Marine North America Services    2 open,   1 match
 Ladder                  4 open,   0 match
 Hudson River Trading   76 open,   8 match
 Tower Research Capital   87 open,   5 match
 AQR Capital Management   42 open,   0 match
-IMC Trading           141 open,   1 match
+IMC Trading           142 open,   1 match
 PDT Partners           16 open,   1 match
 Five Rings             22 open,   0 match
 Squarepoint Capital    84 open,   0 match
@@ -178,12 +179,12 @@ Astronomer             14 open,   0 match
 Semgrep                16 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  322 open,   5 match
-JPMorganChase         503 open,  10 match
-Nokia                 404 open,   0 match
-Jefferies             137 open,   0 match
+JPMorganChase         499 open,  10 match
+Nokia                 403 open,   0 match
+Jefferies             136 open,   0 match
 Jefferies             202 open,   1 match
 FanDuel                97 open,   1 match
-Nourish                77 open,   4 match
+Nourish                76 open,   4 match
 Rho                    42 open,   1 match
 Middesk                15 open,   3 match
 Highnote                8 open,   0 match
@@ -195,7 +196,6 @@ LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 64 open,   0 match
 Capital One           354 open,  39 match
-Prudential             28 open,   0 match
 Rillet                 46 open,   2 match
 Modal                  73 open,   2 match
 Tennr                  29 open,   3 match
@@ -206,6 +206,4 @@ Squarespace            28 open,   1 match
 Figma                 152 open,   5 match
 Pinterest             135 open,   2 match
 
-1 new match(es)
-  + [large] Lyft: Software Engineer | fit 12 | New York, NY | $138K–$160K | posted 5h ago
-    https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002
+0 new match(es)
