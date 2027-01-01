@@ -1553,6 +1553,77 @@ ats = "ashby"
 slug = "profound"
 size = "startup"
 
+# ---- Travel companies (added Jan 2027) ----
+[[companies]]
+name = "KAYAK"   # travel search; Stamford/Cambridge
+ats = "greenhouse"
+slug = "kayak"
+rating = 4.4
+size = "large"
+
+[[companies]]
+name = "KAYAK (lever)"   # travel; alt board guess
+ats = "lever"
+slug = "kayak"
+rating = 4.4
+size = "large"
+
+[[companies]]
+name = "OpenTable"   # travel/dining; Booking Holdings
+ats = "greenhouse"
+slug = "opentable"
+rating = 4.1
+size = "large"
+
+[[companies]]
+name = "OpenTable (lever)"   # alt board guess
+ats = "lever"
+slug = "opentable"
+rating = 4.1
+size = "large"
+
+[[companies]]
+name = "Navan"   # business travel; NYC office
+ats = "greenhouse"
+slug = "navan"
+rating = 4.0
+size = "large"
+
+[[companies]]
+name = "Navan (tripactions)"   # alt board guess
+ats = "greenhouse"
+slug = "tripactions"
+rating = 4.0
+size = "large"
+
+[[companies]]
+name = "Priceline"   # travel; NYC + Norwalk
+ats = "greenhouse"
+slug = "priceline"
+rating = 3.7
+size = "large"
+
+[[companies]]
+name = "Priceline (workday)"   # alt board guess
+ats = "workday"
+slug = "priceline/wd1/Priceline"
+rating = 3.7
+size = "large"
+
+[[companies]]
+name = "Booking Holdings"   # Booking.com 4.1
+ats = "workday"
+slug = "bookingholdings/wd5/BookingHoldings"
+rating = 4.1
+size = "large"
+
+[[companies]]
+name = "Expedia Group"   # 3.9 from SWE reviews
+ats = "workday"
+slug = "expedia/wd108/search"
+rating = 3.9
+size = "large"
+
 # ---- Checked and below the bar (under 3.6) (kept so you know why they're excluded; never fetched) ----
 
 [[companies]]
