@@ -13,13 +13,17 @@
   ! Disney: HTTP 429
   ! Comcast: HTTP 429
   ! Nasdaq: HTTP 429
+  ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
+  ! Arch Capital Group: HTTP 429
   ! Nationwide: HTTP 429
   ! CrowdStrike: HTTP 429
   ! Motorola Solutions: HTTP 429
+  ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
+  ! Synchrony: HTTP 429
   ! CME Group: HTTP 429
   ! Blackstone: HTTP 429
   ! Sanofi: HTTP 429
@@ -27,12 +31,15 @@
   ! BD (Becton Dickinson): HTTP 429
   ! Booz Allen Hamilton: HTTP 429
   ! Markel: HTTP 429
+  ! Tokio Marine North America Services: HTTP 429
   ! Philadelphia Insurance Companies: HTTP 429
   ! AXIS Capital: HTTP 429
   ! Northwestern Mutual: HTTP 429
   ! Cisco: HTTP 429
+  ! Red Hat: HTTP 429
   ! Hewlett Packard Enterprise: HTTP 429
   ! Thomson Reuters: HTTP 429
+  ! Organon: HTTP 429
   ! GSK: HTTP 429
   ! Barclays: HTTP 429
   ! Broadridge: HTTP 429
@@ -43,6 +50,7 @@
   ! Mux: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Morgan Stanley: HTTP 429
   ! Etsy: HTTP 429
+  ! Prudential: HTTP 429
   ! Openly: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Hippo: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
 Hebbia                 25 open,   1 match
@@ -87,14 +95,14 @@ Grafana Labs           93 open,   5 match
 Airtable               10 open,   0 match
 Hinge Health           71 open,   7 match
 Airbnb                197 open,   0 match
-Samsara               306 open,   5 match
+Samsara               309 open,   5 match
 Twilio                111 open,   5 match
 Asana                 116 open,   0 match
 Dropbox                88 open,   2 match
 Reddit                167 open,  10 match
 Elastic               293 open,   0 match
 Lyft                  155 open,   1 match
-Roblox                251 open,   0 match
+Roblox                247 open,   0 match
 LangChain             100 open,   8 match
 Abridge                36 open,   0 match
 Fetch Pet Insurance    48 open,   0 match
@@ -125,12 +133,9 @@ Hippo                  25 open,   0 match
 Zapier                  1 open,   0 match
 Greenhouse Software    23 open,   0 match
 Salesforce            372 open,   3 match
-Zoetis                 10 open,   0 match
-Arch Capital Group     46 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    80 open,   0 match
 Huntress               41 open,   0 match
-Autodesk                2 open,   0 match
 DuckDuckGo              8 open,   0 match
 The Trade Desk        158 open,   3 match
 Moloco                 45 open,   0 match
@@ -152,10 +157,8 @@ Gong                   63 open,   0 match
 DRW                   139 open,   5 match
 Dataiku                32 open,   0 match
 ServiceNow              1 open,   0 match
-Synchrony               8 open,   0 match
 FactSet                65 open,   0 match
 Qualcomm                0 open,   0 match
-Tokio Marine North America Services    2 open,   1 match
 Ladder                  4 open,   0 match
 Hudson River Trading   76 open,   8 match
 Tower Research Capital   86 open,   5 match
@@ -174,11 +177,9 @@ Watershed              39 open,   1 match
 Codecademy              0 open,   0 match
 Astronomer             13 open,   0 match
 Semgrep                16 open,   0 match
-Red Hat                78 open,   0 match
-Organon                 0 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  321 open,   5 match
-JPMorganChase         514 open,  12 match
+JPMorganChase         513 open,  12 match
 Nokia                 391 open,   0 match
 Jefferies             135 open,   0 match
 Jefferies             203 open,   1 match
@@ -195,7 +196,6 @@ LogRocket               8 open,   0 match
 Cockroach Labs          7 open,   1 match
 Zocdoc                 64 open,   0 match
 Capital One           351 open,  38 match
-Prudential             28 open,   0 match
 Rillet                 46 open,   2 match
 Modal                  73 open,   2 match
 Tennr                  29 open,   3 match
