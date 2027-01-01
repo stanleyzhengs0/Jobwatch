@@ -1555,15 +1555,8 @@ size = "startup"
 
 # ---- Travel companies (added Jan 2027) ----
 [[companies]]
-name = "KAYAK"   # travel search; Stamford/Cambridge
-ats = "greenhouse"
-slug = "kayak"
-rating = 4.4
-size = "large"
-
-[[companies]]
-name = "KAYAK (lever)"   # travel; alt board guess
-ats = "lever"
+name = "KAYAK"   # travel search; Cambridge/Concord/Stamford; moved to Ashby
+ats = "ashby"
 slug = "kayak"
 rating = 4.4
 size = "large"
@@ -1576,45 +1569,17 @@ rating = 4.1
 size = "large"
 
 [[companies]]
-name = "OpenTable (lever)"   # alt board guess
-ats = "lever"
-slug = "opentable"
-rating = 4.1
-size = "large"
-
-[[companies]]
 name = "Navan"   # business travel; NYC office
-ats = "greenhouse"
-slug = "navan"
-rating = 4.0
-size = "large"
-
-[[companies]]
-name = "Navan (tripactions)"   # alt board guess
 ats = "greenhouse"
 slug = "tripactions"
 rating = 4.0
 size = "large"
 
 [[companies]]
-name = "Priceline"   # travel; NYC + Norwalk
-ats = "greenhouse"
-slug = "priceline"
-rating = 3.7
-size = "large"
-
-[[companies]]
-name = "Priceline (workday)"   # alt board guess
+name = "Priceline"   # travel; NYC (Park Ave S) + Norwalk
 ats = "workday"
 slug = "priceline/wd1/Priceline"
 rating = 3.7
-size = "large"
-
-[[companies]]
-name = "Booking Holdings"   # Booking.com 4.1
-ats = "workday"
-slug = "bookingholdings/wd5/BookingHoldings"
-rating = 4.1
 size = "large"
 
 [[companies]]
