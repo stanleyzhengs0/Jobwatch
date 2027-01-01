@@ -9,14 +9,16 @@
   ! Bank of America: HTTP 429
   ! Fidelity Investments: HTTP 429
   ! S&P Global: HTTP 429
-  ! Disney: HTTP 429
   ! Comcast: HTTP 429
+  ! Nasdaq: HTTP 429
+  ! Zoetis: HTTP 429
   ! Marsh McLennan: HTTP 429
   ! Guidewire: HTTP 429
   ! Arch Capital Group: HTTP 429
   ! Nationwide: HTTP 429
   ! CrowdStrike: HTTP 429
   ! Motorola Solutions: HTTP 429
+  ! Autodesk: HTTP 429
   ! Cedar: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Thoughtworks: HTTP 404 (board slug is probably wrong; check the company's careers page URL)
   ! Synchrony: HTTP 429
@@ -55,10 +57,10 @@ Glean                 112 open,   2 match
 Duolingo               61 open,   1 match
 Braze                 379 open,   3 match
 Datadog               373 open,   1 match
-MongoDB               431 open,   8 match
+MongoDB               427 open,   7 match
 Affirm                194 open,   7 match
 Spotify                 0 open,   0 match
-Toast                 288 open,   0 match
+Toast                 283 open,   0 match
 Alloy                  26 open,   0 match
 Clay                   54 open,   4 match
 Paxos                  23 open,   1 match
@@ -81,19 +83,19 @@ Brex                  283 open,   5 match
 Chime                  75 open,   2 match
 Perplexity            155 open,  20 match
 Sierra                196 open,  10 match
-ElevenLabs             66 open,   6 match
+ElevenLabs             64 open,   4 match
 Notion                174 open,   9 match
 Replit                 31 open,   2 match
 Harvey                324 open,   2 match
-Vercel                 81 open,   4 match
+Vercel                 80 open,   4 match
 Grafana Labs           93 open,   5 match
 Airtable               10 open,   0 match
 Hinge Health           71 open,   7 match
 Airbnb                197 open,   0 match
-Samsara               304 open,   5 match
+Samsara               306 open,   5 match
 Twilio                111 open,   5 match
 Asana                 116 open,   0 match
-Dropbox                87 open,   2 match
+Dropbox                88 open,   2 match
 Reddit                167 open,  10 match
 Elastic               294 open,   0 match
 Lyft                  155 open,   1 match
@@ -108,7 +110,7 @@ Public.com              5 open,   0 match
 Baseten               116 open,  26 match
 Fireworks AI          102 open,   9 match
 Together AI            84 open,   0 match
-Cognition             188 open,   5 match
+Cognition             189 open,   5 match
 Decagon                86 open,   4 match
 Suno                   43 open,   0 match
 Exa                    67 open,   1 match
@@ -121,27 +123,25 @@ Ironclad               26 open,   0 match
 Cresta                 56 open,   3 match
 Anyscale               21 open,   0 match
 Deepgram               37 open,   2 match
-Anthropic             735 open,  10 match
+Anthropic             736 open,  10 match
 OpenAI                875 open,  70 match
-Databricks            682 open,   0 match
+Databricks            683 open,   0 match
 Upstart                55 open,   5 match
-Hippo                  26 open,   0 match
+Hippo                  25 open,   0 match
 Zapier                  1 open,   0 match
 Greenhouse Software    23 open,   0 match
-Salesforce            375 open,   3 match
-Nasdaq                  3 open,   0 match
-Zoetis                 10 open,   0 match
+Salesforce            374 open,   3 match
+Disney                  3 open,   0 match
 Insurify               16 open,   0 match
 Wiz                    80 open,   0 match
 Huntress               41 open,   0 match
-Autodesk                2 open,   0 match
 DuckDuckGo              8 open,   0 match
 The Trade Desk        158 open,   3 match
 Moloco                 45 open,   0 match
 EliseAI               119 open,   4 match
 Hightouch              81 open,   7 match
 Celonis               238 open,   0 match
-Box                   125 open,   0 match
+Box                   126 open,   0 match
 The New York Times    122 open,   1 match
 Hudl                   56 open,   1 match
 Everlaw                34 open,   0 match
@@ -174,12 +174,12 @@ Discord                26 open,   0 match
 Sentry                 32 open,   3 match
 Watershed              39 open,   1 match
 Codecademy              0 open,   0 match
-Astronomer             14 open,   0 match
+Astronomer             13 open,   0 match
 Semgrep                16 open,   0 match
 Organon                 0 open,   0 match
 Bayer                   0 open,   0 match
 DTCC                  322 open,   5 match
-JPMorganChase         515 open,  12 match
+JPMorganChase         519 open,  12 match
 Nokia                 390 open,   0 match
 Jefferies             135 open,   0 match
 Jefferies             203 open,   1 match
